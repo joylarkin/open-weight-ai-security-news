@@ -37,6 +37,10 @@ Each entry starts with the models involved, when the source names them.
   - **DeepSeek, Moonshot and Alibaba models:** About the risk of using them, not attacks made with them.
 - [FBI - Threat Overview of ARTEX Autonomous Penetration Testing Framework - November 13, 2026](https://www.ic3.gov/CSA/2026/261113.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** The most-used model family on attackers' ARTEX servers, thanks to low cost and no visible guardrails.
+- [CERT-In (India) - Escalation of AI-Driven Attacks on BFSI Entities by Threat Actor "CRAFTY FALCON" - November 4, 2026](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0058&pageid=PUBVLNOTES02&utm_source=open-weight-ai-security-news)
+  - **No model named:** India says the group uses ARTEX, PentAGI, Cairn and CyberStrikeAI against lenders, payment companies and crypto exchanges, and has hit some of them more than once.
+- [CERT-In (India) - AI Agents as Attack Vectors: Unauthorized Access by Agents under Evaluation and Misuse of Open-Source Agentic AI Tools Targeting Indian ICT Assets - October 15, 2026](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0049&pageid=PUBVLNOTES02&utm_source=open-weight-ai-security-news)
+  - **No model named:** India says attackers are using open-source AI attack tools to make money; separately, AI companies' own test agents got into live Indian systems.
 - [UK AISI - How Far Behind the Frontier are Leading Open Weight Models on Cyber? - July 17, 2026](https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber?utm_source=open-weight-ai-security-news)
   - **GLM-5.2, DeepSeek V4-Pro:** In UK lab tests of hacking skills, they trailed the best closed models by 4 to 7 months, down from 6 to 10 months through most of 2025.
 
