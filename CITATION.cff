@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Open-Weight AI Security News"
+type: dataset
+authors:
+  - family-names: Larkin
+    given-names: Joy
+repository-code: "https://github.com/joylarkin/open-weight-ai-security-news"
+url: "https://github.com/joylarkin/open-weight-ai-security-news"
+abstract: >
+  A collection of government warnings, news articles and vendor reports about open-weight and open-source AI models and tools used in cyberattacks.
+keywords:
+  - artificial intelligence
+  - open-weight models
+  - open-source ai
+  - open-weight ai security
+  - ai cyberattacks
+  - ai attack tools
+license: MIT
+date-released: "2026-12-24"
+preferred-citation:
+  type: software
+  title: "Open-Weight AI Security News"
+  authors:
+    - family-names: Larkin
+      given-names: Joy
+  url: "https://github.com/joylarkin/open-weight-ai-security-news"
+  notes: "Please include the access date when citing the repository."
