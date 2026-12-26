@@ -66,7 +66,7 @@ Each entry starts with the models involved, when the source names them.
 
 ### 2026-12-23
 - [ABC News (Australia) - How Chinese-developed online platform ARTEX became a hacking tool for criminal gangs - December 23, 2026](https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438?utm_source=open-weight-ai-security-news)
-  - **DeepSeek Flash:** ARTEX was used against at least 60 Australian organizations.
+  - **DeepSeek Flash:** The most used model on 10 ARTEX systems that Check Point studied. Australia's cyber minister calls ARTEX "the principal vector" in the recent attacks there.
 - [TechCentral.ie - AI models such as DeepSeek can hack some web applications in under five minutes, research finds - December 23, 2026](https://www.techcentral.ie/ai-models-such-as-deepseek-can-hack-some-web-applications-in-under-five-minutes-research-finds/?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash, Qwen4 Max:** The best at breaking in during a lab test.
 
