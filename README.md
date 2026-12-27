@@ -4,7 +4,7 @@ A collection of government warnings, news articles and vendor reports about **op
 
 Each entry starts with the models involved, when the source names them.
 
-🟥 **[Live Trackers](#live-trackers)** ··· **[Government Warnings](#government-warnings)** ··· **[News Articles](#news-articles)** ··· **[Vendor Reports and Research](#vendor-reports-and-research)**    
+🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[News Articles](#news-articles)** ··· **[Vendor Reports and Research](#vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
 
 **Good to know**
@@ -13,21 +13,6 @@ Each entry starts with the models involved, when the source names them.
 - There are additional articles not listed in this repo that describe open-weight or open-source models as being used in cyberattacks but don't name the specific model.
 - Some entries are lab tests, not real attacks.
 - OpenClaw stories are in a separate repo: [OpenClaw Security News](https://github.com/joylarkin/openclaw-security-news). For malicious models and malware on Hugging Face, see [Hugging Face Security News](https://github.com/joylarkin/huggingface-security-news).
-
----
-
-## Live Trackers
-
-These sites are updated regularly and run by other people. They count different things, so their numbers won't match.
-
-- [AI Honeypot](https://ai-honeypot.reworr.com/?utm_source=open-weight-ai-security-news)
-  - **Shows which models attackers use:** Decoy servers catch AI agents and get them to say which model they run on. The page lists the DeepSeek, Qwen, GLM and other models they named.
-- [AI Threat Watch (Sekoia)](https://ai-threat.watch/?utm_source=open-weight-ai-security-news)
-  - **News feed:** Collects reports of attackers using AI and of attacks on AI systems, with a page that follows ARTEX, Cairn and other attack tools. Entries are picked and summarized automatically.
-- [OpenAttacks (MagicSword)](https://openattacks.ai/?utm_source=open-weight-ai-security-news)
-  - **Catalog of AI attacks:** Can be filtered by attack tool, including ARTEX, Cairn, CyberStrikeAI and PentAGI. Some entries are research demos, not real attacks.
-- [AI Hacking Incidents](https://hackingincidents.ai/?utm_source=open-weight-ai-security-news)
-  - **List of reported attacks:** Grades each one by how strong the evidence is that attackers used AI.
 
 ---
 
@@ -95,6 +80,21 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** India says attackers are using open-source AI attack tools to make money; separately, AI companies' own test agents got into live Indian systems.
 - [UK AISI - How Far Behind the Frontier are Leading Open Weight Models on Cyber? - July 17, 2026](https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber?utm_source=open-weight-ai-security-news)
   - **GLM-5.2, DeepSeek V4-Pro:** In UK lab tests of hacking skills, they trailed the best closed models by 4 to 7 months, down from 6 to 10 months through most of 2025.
+
+---
+
+## Live Trackers
+
+These sites are updated regularly and run by other people. They count different things, so their numbers won't match.
+
+- [AI Honeypot](https://ai-honeypot.reworr.com/?utm_source=open-weight-ai-security-news)
+  - **Shows which models attackers use:** Decoy servers catch AI agents and get them to say which model they run on. The page lists the DeepSeek, Qwen, GLM and other models they named.
+- [AI Threat Watch (Sekoia)](https://ai-threat.watch/?utm_source=open-weight-ai-security-news)
+  - **News feed:** Collects reports of attackers using AI and of attacks on AI systems, with a page that follows ARTEX, Cairn and other attack tools. Entries are picked and summarized automatically.
+- [OpenAttacks (MagicSword)](https://openattacks.ai/?utm_source=open-weight-ai-security-news)
+  - **Catalog of AI attacks:** Can be filtered by attack tool, including ARTEX, Cairn, CyberStrikeAI and PentAGI. Some entries are research demos, not real attacks.
+- [AI Hacking Incidents](https://hackingincidents.ai/?utm_source=open-weight-ai-security-news)
+  - **List of reported attacks:** Grades each one by how strong the evidence is that attackers used AI.
 
 ---
 
