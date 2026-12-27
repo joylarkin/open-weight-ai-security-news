@@ -18,6 +18,8 @@ Each entry starts with the models involved, when the source names them.
 
 ## Government Warnings
 
+- [CSA (Singapore) - Open Letter from the Commissioner of Cybersecurity to Leaders of Organisations in Singapore on the Cyber Threat - December 23, 2026](https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Singapore's cyber agency asks boards and CEOs to act now, saying AI lets attackers find weaknesses faster and at lower cost.
 - [JPCERT/CC (Japan) - Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748) - December 22, 2026](https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Pro:** Attackers used AI agents, including Strix running this model, to break into Japanese servers through the NemesIIS bug.
 - [CERT-FR (France) - Menace associée aux environnements agentiques offensifs et recommandations - December 21, 2026](https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/?utm_source=open-weight-ai-security-news)
@@ -118,6 +120,8 @@ Each entry starts with the models involved, when the source names them.
   - **DeepSeek Flash:** The most used model on 10 ARTEX systems that Check Point studied. Australia's cyber minister calls ARTEX "the principal vector" in the recent attacks there.
 - [TechCentral.ie - AI models such as DeepSeek can hack some web applications in under five minutes, research finds - December 23, 2026](https://www.techcentral.ie/ai-models-such-as-deepseek-can-hack-some-web-applications-in-under-five-minutes-research-finds/?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash, Qwen4 Max:** The best at breaking in during a lab test.
+- [The Straits Times - Singapore's Cyber Security Agency raises threat alert level, calls for reinforcing of cyberdefences - December 23, 2026](https://www.straitstimes.com/singapore/csa-tells-singapore-leaders-to-shore-up-cyberdefences-now-as-it-raises-alert-threat-level?utm_source=open-weight-ai-security-news)
+  - **No model named:** Singapore raised its national cyber alert level after a surge in attacks likely fueled by AI, and told leaders to fix weak spots now.
 
 ### 2026-12-22
 - [South China Morning Post - DeepSeek's new open-weight AI model beats rivals, is able to hack systems for 23 US cents - December 22, 2026](https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents?utm_source=open-weight-ai-security-news)
