@@ -114,6 +114,8 @@ Each entry starts with the models involved, when the source names them.
   - **Unnamed open-weight models:** Lab test of two open-weight and two closed models. They completed 37% of their goals on their own, but about 20% when run through ARTEX.
 - [Spectrum News 13 (Orlando) - Orlando Health confirms it took systems offline to defend against cyberattack - December 24, 2026](https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack?utm_source=open-weight-ai-security-news)
   - **No model named:** The Florida hospital system says it took systems offline while defending against ARTEX, which it calls "an AI-enabled hacking tool."
+- [Global News (Canada) - HelloFresh says some customer information accessed in AI cyberattack - December 24, 2026](https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/?utm_source=open-weight-ai-security-news)
+  - **No model named:** The meal-kit company says attackers used AI to get some customer information, which may include names, addresses and orders.
 
 ### 2026-12-23
 - [ABC News (Australia) - How Chinese-developed online platform ARTEX became a hacking tool for criminal gangs - December 23, 2026](https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438?utm_source=open-weight-ai-security-news)
@@ -154,6 +156,10 @@ Each entry starts with the models involved, when the source names them.
 ### 2026-12-10
 - [Forbes - Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks - December 10, 2026](https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** Attackers are using ARTEX and CyberStrikeAI, often with Chinese models; victims include Chainalysis and a South American lender.
+
+### 2026-12-09
+- [WSB-TV (Associated Press) - AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - December 9, 2026](https://www.wsbtv.com/news/technology/ai-attacks-hit-least/L7OF25F7G44MPD7JEGWC4TU2SI/?utm_source=open-weight-ai-security-news)
+  - **No model named:** An unnamed government official says AI attacks hit US state unemployment systems over six days, forcing at least seven states to take their sites offline.
 
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
