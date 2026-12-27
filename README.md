@@ -193,7 +193,7 @@ These sites are updated regularly and run by other people. They count different 
 
 ### 2026-12-15
 - [TechCentral.ie - OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - December 15, 2026](https://www.techcentral.ie/openai-identifies-chinese-ai-models-as-a-possible-source-of-cyberattacks-in-australia/?utm_source=open-weight-ai-security-news)
-  - **Open-weight models from China (unnamed):** OpenAI told Australia's prime minister that attackers were likely using these models; keep in mind they're competitors.
+  - **Open-weight models from China (unnamed):** OpenAI told Australia's prime minister that attackers were likely using these models.
 - [Krebs on Security - AI Attack Tools are Making Margin Calls on Tech Debt - December 15, 2026](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX, Cairn and CyberStrikeAI mostly exploit old, known weaknesses, and an estimated 5 to 10% of ARTEX targets are breached.
 
