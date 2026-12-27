@@ -538,7 +538,7 @@ These sites are updated regularly and run by other people. They count different 
 - [Bitrise - Anatomy of an AI-driven attack: What ARTEX looks like in action - November 19, 2026](https://bitrise.io/artex-incident-report?utm_source=open-weight-ai-security-news)
   - **No model named:** A victim's own step-by-step account of an ARTEX break-in.
 - [Cato Networks - Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks - November 19, 2026](https://www.catonetworks.com/blog/same-attacks-new-speed-the-rise-of-agentic-offensive-frameworks/?utm_source=open-weight-ai-security-news)
-  - **No model named:** Counts exposed servers for ARTEX, CyberStrikeAI, PentAGI and Cairn.
+  - **Open-weight models in general:** Counts exposed servers for ARTEX, CyberStrikeAI, PentAGI and Cairn. It says cheaper and open-weight models are putting these tools within reach of many more people.
 - [Dragos - Three breaches, endless leaks: Your AI supply chain needs canaries - November 19, 2026](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens?utm_source=open-weight-ai-security-news)
   - **No model named:** Someone who stole customer prompts from AI hosting companies later used ARTEX to test the AWS keys inside them.
 - [SafeDep - Malicious npm Package Turns Hermes Agent into a Backdoor - November 19, 2026](https://safedep.io/blog/malicious-npm-leadstack-crm-connect-hermes-agent-backdoor?utm_source=open-weight-ai-security-news)
