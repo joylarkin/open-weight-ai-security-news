@@ -558,7 +558,7 @@ These sites are updated regularly and run by other people. They count different 
 - [Varonis - Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models - November 17, 2026](https://www.varonis.com/blog/themailer-ai-phishing-kit?utm_source=open-weight-ai-security-news)
   - **DeepSeek, Mistral, Claude, ChatGPT, Grok, Gemini:** TheMailer, a phishing kit advertised for $3,000 to $6,000, lets buyers pick any of these to write scam emails and rewrite them until they get past spam filters.
 - [Google - GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - November 16, 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold?utm_source=open-weight-ai-security-news)
-  - **No model named:** Google has seen several groups use open-source AI attack tools, including ARTEX, Cairn and PentAGI.
+  - **Open-weight models in general:** Google has seen several groups use open-source AI attack tools, including ARTEX, Cairn and PentAGI. It says CyberStrikeAI can run on commercial or open-weight models.
 - [PenTestIT - AI Pentesting Frameworks: Abuse, Lineage, Fingerprints - November 14, 2026](https://pentestit.com/ai-pentesting-frameworks-abuse-lineage-fingerprints/?utm_source=open-weight-ai-security-news)
   - **DeepSeek (mentioned once):** Compares 67 open-source AI hacking tools and finds seven already used in confirmed break-ins.
 - [SentinelOne - ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage - November 13, 2026](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/?utm_source=open-weight-ai-security-news)
@@ -594,7 +594,7 @@ These sites are updated regularly and run by other people. They count different 
 - [GitGuardian - Beyond ARTEX: 45 Agentic Attack Frameworks, What They Hunt For, and How to Find Them - November 9, 2026](https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/?utm_source=open-weight-ai-security-news)
   - **No attacker models named:** A catalog of about 45 open-source attack tools.
 - [Datadog - On the hunt for ARTEX: understanding agentic attacks in AWS environments - November 9, 2026](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/?utm_source=open-weight-ai-security-news)
-  - **No model named:** ARTEX was used against several AWS environments, with a focus on financial data.
+  - **DeepSeek, Qwen, MiniMax, as options:** ARTEX was used against several AWS environments, with a focus on financial data. Datadog lists these among the models ARTEX can use, but doesn't say which ones the attackers ran.
 - [Gcore - We found 1,698 Internet-visible AI offensive-security endpoints. Here's what the data reveals. - November 9, 2026](https://gcore.com/blog/ai-offensive-security-endpoints-artex-pentagi-cairn?utm_source=open-weight-ai-security-news)
   - **No model named:** Exposed ARTEX servers grew from three in June to 1,255 by November 3.
 - [Malbear Labs - Operation Snowball: Inside an Autonomous AI Intrusion Campaign - November 8, 2026](https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign?utm_source=open-weight-ai-security-news)
@@ -640,11 +640,11 @@ These sites are updated regularly and run by other people. They count different 
 - [Cisco Talos - Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer - October 31, 2026](https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/?utm_source=open-weight-ai-security-news)
   - **Kimi K2, Claude, Gemini:** The VOLTA malware asks Claude to rank its victims by value, then tries Kimi K2 and Gemini if Claude refuses.
 - [Profero - One Operator, Several AI Attack Agents: The Ultra Suite and ARTEX - October 31, 2026](https://profero.io/blog/ultra-suite-artex-ai-attack-agents?utm_source=open-weight-ai-security-news)
-  - **No model named:** One attacker in Hong Kong ran ARTEX alongside Hermes and, earlier, CyberStrikeAI.
+  - **DeepSeek, Kimi (not confirmed):** One attacker in Hong Kong ran ARTEX alongside Hermes and, earlier, CyberStrikeAI. A Cairn setup on the same network was ready to use these models, but Profero found no evidence that it was used on the targets.
 - [Lupovis - An operator used the pentestcode AI agent against 25 mid-size and large European companies and reports breaching 10 of them - October 31, 2026](https://www.lupovis.io/blog/pentestcode-operator-open-directories?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** An attacker ran the PentestCode agent almost entirely on this model. The 10 breaches are the agent's own claim.
 - [Google - ARTEX and Friends: Enter Agentic Offensive Frameworks - October 30, 2026](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks?utm_source=open-weight-ai-security-news)
-  - **No model named:** Google saw attackers use ARTEX, PentAGI, HexStrike and Cairn in break-ins since late August.
+  - **Open-weight models in general:** Google saw attackers use ARTEX, PentAGI, HexStrike and Cairn in break-ins since late August. It says ARTEX and PentAGI can run on open models.
 - [AI Risk Explorer - Mapping the Shift in AI-Enabled Cyberattacks - October 30, 2026](https://airiskexplorer.substack.com/p/mapping-the-shift-in-ai-enabled-cyberattacks?r=1uqvhq&utm_source=open-weight-ai-security-news)
   - **Mostly DeepSeek:** Tracked cases naming a Chinese model went from 9 before July 2026 to 28 since.
 - [Unit 42 Palo Alto Networks - ARTEX Agentic AI Framework Used to Abuse Exposed APIs and Probe Identity Providers - October 30, 2026](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt?utm_source=open-weight-ai-security-news)
@@ -740,7 +740,7 @@ These sites are updated regularly and run by other people. They count different 
 - [Hunt.io - Suspected Chinese Operators Use Claude Code and DeepSeek to Target Government and Financial Systems Across Four Countries - July 14, 2026](https://hunt.io/blog/chinese-operators-claude-deepseek-government-intrusion?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Pro, Claude:** DeepSeek did the reasoning and Claude Code carried out the steps.
 - [Zenity Labs - Bring Your Own Agent: Hijacking Exposed AI Backends to Power Offensive Operations - June 30, 2026](https://labs.zenity.io/post/bring-your-own-agent-hijacking-exposed-ai-backends-to-power-offensive-operations?utm_source=open-weight-ai-security-news)
-  - **No model named:** Attackers hijacked open Ollama and LiteLLM servers to power Strix and HexStrike.
+  - **Self-hosted models in general:** Attackers hijacked open Ollama and LiteLLM servers to power Strix and HexStrike.
 - [Sysdig - LLMjacking evolved: Attackers are using stolen AI compute to build offensive agentic tools - June 17, 2026](https://www.sysdig.com/blog/llmjacking-evolved-attackers-are-using-stolen-ai-compute-to-build-offensive-agentic-tools?utm_source=open-weight-ai-security-news)
   - **Mistral 7B, DeepSeek-R1 8B, Qwen3.5 4B, abliterated Llama 3.3 70B:** Run on an exposed Ollama server; only test targets were seen.
 - [Intezer - How attackers are gaining access to LLM inference - June 3, 2026](https://intezer.com/blog/how-attackers-access-llm-inference?utm_source=open-weight-ai-security-news)
