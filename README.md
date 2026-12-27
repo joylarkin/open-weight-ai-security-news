@@ -101,7 +101,7 @@ Each entry starts with the models involved, when the source names them.
 - [SBS News - Three Chinese Open-Weight Models Behind Rampant AI Hacking - December 24, 2026](https://news.sbs.co.kr/english/article.do?news_id=N1008908333&utm_source=open-weight-ai-security-news)
   - **DeepSeek, Kimi, GLM:** Relays the FT report linking these models to a rise in attacks using Cairn, ARTEX and Hermes.
 - [ChosunBiz - Hackers increasingly exploit Chinese open-weight AI models for cyberattacks - December 24, 2026](https://biz.chosun.com/en/en-it/2026/12/24/BTK65MOFSBDXRLFNORZDLMWXPI/?utm_source=open-weight-ai-security-news)
-  - **Chinese open-weight models:** A rewrite of the same FT report.
+  - **DeepSeek, Kimi, GLM:** Covers a Financial Times report that cyberattacks using these Chinese models are rising as the models improve.
 - [CyberScoop - Exposed servers reveal how AI agents are going after the US government - December 24, 2026](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX agents attacked or probed 51 US government organizations and broke into defense suppliers.
 - [CSO Online - Attackers 'sacrificing stealth for speed' by using noisy ARTEX in AI-powered attacks - December 24, 2026](https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html?utm_source=open-weight-ai-security-news)
