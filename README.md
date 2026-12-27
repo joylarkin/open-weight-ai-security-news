@@ -100,6 +100,8 @@ These sites are updated regularly and run by other people. They count different 
 <!-- HEADLINES_START -->
 
 ### 2026-12-27
+- [South China Morning Post - AI hacks target Chinese corporate payment links to banks, causing millions in losses: report - December 27, 2026](https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report?utm_source=open-weight-ai-security-news)
+  - **No model named:** Hackers using AI tools went after the systems that connect Chinese companies to their banks, and at least one company lost millions of yuan.
 - [AsiaOne - AI tools used in recent data breaches; police identify linked suspects - December 27, 2026](https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa?utm_source=open-weight-ai-security-news)
   - **No model named:** Singapore police and its cyber agency say attackers based overseas used ARTEX and similar tools.
 - [RNZ (New Zealand) - New Zealand cybersecurity breaches: Tracking the hacks - December 27, 2026](https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks?utm_source=open-weight-ai-security-news)
@@ -107,7 +109,7 @@ These sites are updated regularly and run by other people. They count different 
 
 ### 2026-12-26
 - [Caixin (China) - 黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元 - December 26, 2026](https://finance.caixin.com/2026-12-26/102519369.html?utm_source=open-weight-ai-security-news)
-  - **No model named:** Hackers used AI tools to break into accounts at more than 50 Chinese payment firms, and some companies lost millions of yuan.
+  - **No model named:** Hackers used AI tools to break into accounts at more than 50 Chinese payment firms, and at least one company lost millions of yuan.
 - [The Express Tribune - Banks face surge in cyberattacks powered by artificial intelligence: Report - December 26, 2026](https://tribune.com.pk/story/2647492/banks-face-surge-in-cyberattacks-powered-by-artificial-intelligence-report?utm_source=open-weight-ai-security-news)
   - **No open model named:** Relays the Financial Times on AI-assisted attacks against banks, including ARTEX in South Korea.
 
