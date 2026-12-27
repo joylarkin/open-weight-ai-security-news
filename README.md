@@ -137,6 +137,10 @@ Each entry starts with the models involved, when the source names them.
 - [Information Age (ACS) - Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank - December 21, 2026](https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Australia's recent wave of attacks is believed to be linked to ARTEX, and the cyber minister expects more over the summer.
 
+### 2026-12-20
+- [SiliconReport - AI tool Artex is now a primary attack weapon, WSJ reports - December 20, 2026](https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports?utm_source=open-weight-ai-security-news)
+  - **No model named:** Covers a Wall Street Journal report on how ARTEX spread from a Chinese security researcher to criminals, and says CrowdStrike went from five AI-driven attacks in July to 457 in November.
+
 ### 2026-12-19
 - [Caixin (China) - AI攻防战兵临城下 解密ARTEX来龙去脉 - December 19, 2026](https://wenews.caixin.com/2026-12-19/102517313.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Traces how ARTEX went from an open-source project to a tool used by hackers worldwide.
@@ -153,9 +157,15 @@ Each entry starts with the models involved, when the source names them.
 - [Krebs on Security - AI Attack Tools are Making Margin Calls on Tech Debt - December 15, 2026](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX, Cairn and CyberStrikeAI mostly exploit old, known weaknesses, and an estimated 5 to 10% of ARTEX targets are breached.
 
+### 2026-12-13
+- [Lowyat.NET - NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack - December 13, 2026](https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron?utm_source=open-weight-ai-security-news)
+  - **No model named:** After a cyberattack on Petron Malaysia's fuel card system, the country's cyber agency warned that attackers are using AI to strike faster and at larger scale.
+
 ### 2026-12-10
 - [Forbes - Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks - December 10, 2026](https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** Attackers are using ARTEX and CyberStrikeAI, often with Chinese models; victims include Chainalysis and a South American lender.
+- [ForkLog - CrowdStrike Reports Nearly 100-Fold Increase in AI-Driven Hacks Since July - December 10, 2026](https://forklog.com/en/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july?utm_source=open-weight-ai-security-news)
+  - **No model named:** CrowdStrike counted 91 times as many AI-driven attacks in November as in July and says attackers adapted ARTEX, while Palo Alto Networks says more than 700 organizations have been targeted since September.
 
 ### 2026-12-09
 - [WSB-TV (Associated Press) - AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - December 9, 2026](https://www.wsbtv.com/news/technology/ai-attacks-hit-least/L7OF25F7G44MPD7JEGWC4TU2SI/?utm_source=open-weight-ai-security-news)
@@ -165,9 +175,15 @@ Each entry starts with the models involved, when the source names them.
 - [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
   - **No model named:** India's cybercrime center warns banks and payment companies that attacks are rising, and that AI agents could let hackers make huge numbers of fraudulent transfers in seconds.
 
+### 2026-12-06
+- [TNW - China-linked hackers used AI tool Artex to breach US agencies, NYT reports - December 6, 2026](https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt?utm_source=open-weight-ai-security-news)
+  - **No model named:** Covers a New York Times report in which US officials say hackers using ARTEX most likely got into systems used by the CIA, the FBI and the Agriculture Department.
+
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
   - **DeepSeek's future models:** The most advanced ones may be held back from public download over risks that include cyberattacks.
+- [eBuilder Security - DWP Cyberattack Was AI-Enabled, UK Prime Minister Confirms - December 3, 2026](https://ebuildersecurity.se/en/cyber-news/dwp-cyberattack-ai-enabled-uk-government?utm_source=open-weight-ai-security-news)
+  - **No model named:** The UK prime minister told Parliament that AI tools were used in the attack that took the country's pension and benefit services offline.
 
 ### 2026-12-01
 - [Irish Examiner - State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks - December 1, 2026](https://www.irishexaminer.com/news/arid-41945076.html?utm_source=open-weight-ai-security-news)
@@ -381,6 +397,8 @@ Each entry starts with the models involved, when the source names them.
   - **DeepSeek Flash:** One French-speaking operator with a jailbroken Hermes agent took over 1,093 Metabase servers for about $27 in model costs.
 - [Previdian - Uncovering an ARTEX-Linked Offensive Operation in the Wild - November 27, 2026](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/?utm_source=open-weight-ai-security-news)
   - **No model named:** An ARTEX-linked operation broke into a decoy medical imaging server, which led researchers to the attacker's files.
+- [Triskele Labs - We Did Not Cry Wolf: ARTEX and AI Attacks - November 27, 2026](https://www.triskelelabs.com/resources/we-did-not-cry-wolf-artex-and-ai-attacks-triskele-labs?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** The company's CEO argues that ARTEX puts skilled hacking in anyone's hands, and cites research that found DeepSeek was the main model behind ARTEX attacks.
 - [Microsoft - What defenders need to know about ARTEX, the agentic AI framework threat actors abuse - November 25, 2026](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/?utm_source=open-weight-ai-security-news)
   - **Open-weight and abliterated models in general:** Says ARTEX can run on either.
 - [A Security - Chinese Open-Weight Models Make Better AI Attackers - November 25, 2026](https://a.security/blog/chinese-model-comparison?utm_source=open-weight-ai-security-news)
@@ -389,6 +407,8 @@ Each entry starts with the models involved, when the source names them.
   - **Open-weight and Chinese models in general:** Lab test: when Bridewell rebuilt ARTEX, top Western models refused, and these did the job just as well.
 - [Shadowserver - Agentic AI Attack Frameworks in the Wild: What Our Scans and Honeypots Show - November 25, 2026](https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/?utm_source=open-weight-ai-security-news)
   - **No model named:** Daily scans for 15 AI attack tools found around 4,200 exposed copies.
+- [CounterCraft - Back Through the Same Door: Following an AI-Assisted Operator in a Deception Environment - November 25, 2026](https://www.countercraftsec.com/blog/exposed-docker-api-ai-assisted-attacker-back-through-same-door?utm_source=open-weight-ai-security-news)
+  - **No model named:** An attacker who appeared to be working with an AI model spent three days inside a decoy server, stealing stored keys and writing a SharePoint exploit from scratch.
 - [DIVD - Project Fazant: Investigating the breach of DIVD's internal network - November 24, 2026](https://www.divd.nl/documents/DIVD-2026-00014-forensics-report.pdf?utm_source=open-weight-ai-security-news)
   - **No model named:** The Dutch security nonprofit was breached by an attacker likely using ARTEX; its investigators used GLM-5.3 for their own analysis.
 - [Eye Security - AI vs AI: The Autonomous ARTEX Attack and Our Incident Response with AI Agents - November 24, 2026](https://eye.security/blog/ai-vs-ai-artex-autonomous-attack-incident-response/?utm_source=open-weight-ai-security-news)
