@@ -20,26 +20,48 @@ Each entry starts with the models involved, when the source names them.
 
 - [JPCERT/CC (Japan) - Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748) - December 22, 2026](https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Pro:** Attackers used AI agents, including Strix running this model, to break into Japanese servers through the NemesIIS bug.
+- [CERT-FR (France) - Menace associée aux environnements agentiques offensifs et recommandations - December 21, 2026](https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/?utm_source=open-weight-ai-security-news)
+  - **No model named:** France tells organizations to be ready to cut systems off from the internet, and names ARTEX, Cairn, PentAGI and CyberStrikeAI.
+- [ENISA, EU CSIRTs Network and Europol - Joint statement on the increased level of cyber threat activities across the Union - December 18, 2026](https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union?utm_source=open-weight-ai-security-news)
+  - **No model named:** Says AI attack tools have already been used in the EU, with several member states handling incidents.
+- [NÚKIB (Czech Republic) - Rizika autonomní AI - December 18, 2026](https://nukib.gov.cz/download/publikace/analyzy/Rizika-autonomni-AI-analyza.pdf?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** The Czech agency says attackers often connect ARTEX to cheaper Chinese models, mainly DeepSeek's.
 - [Swiss NCSC - AI agents are changing the cyberthreat situation: NCSC urges companies to act swiftly - December 16, 2026](https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk?utm_source=open-weight-ai-security-news)
   - **No model named:** Reports 1,000+ AI-agent incidents and 17 Swiss companies notified.
+- [CNCS (Portugal) - ARTEX e ferramentas derivadas: ataques autónomos com IA - December 14, 2026](https://www.cncs.gov.pt/docs/orientacao-tecnica-cncs-artex.pdf?utm_source=open-weight-ai-security-news)
+  - **DeepSeek Flash:** Portugal says ARTEX connects mainly to this model, and counted about 40 ARTEX incidents in the country by early December.
 - [IPA (Japan) - AI セキュリティ短信 2026 年 12 月号 - December 11, 2026](https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-6_1211.pdf?utm_source=open-weight-ai-security-news)
   - **GLM 5.2, DeepSeek V4:** Japan's AI security bulletin rounds up November cases, including Cairn, ARTEX and Railway.
 - [UK AISI - Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges - December 8, 2026](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges?utm_source=open-weight-ai-security-news)
   - **Kimi K3.1 Pro:** The first open-weight model to reach this level in the UK's simulated attacks.
 - [FBI - Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector - December 5, 2026](https://www.ic3.gov/PSA/2026/PSA261205?utm_source=open-weight-ai-security-news)
   - **No model named:** Attackers are using ARTEX and similar tools against government, law enforcement and other critical sectors.
+- [NCSC-FI (Finland) - Kyberturvallisuuskeskuksen viikkokatsaus 49/2026 - December 4, 2026](https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-492026?utm_source=open-weight-ai-security-news)
+  - **No model named:** Finland has seen a few break-ins where attackers used AI agents, and describes ARTEX as a tool many attackers use.
+- [ASD (Australia) - Recent experiences of AI-enabled offensive security tools - December 3, 2026](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools?utm_source=open-weight-ai-security-news)
+  - **No model named:** In one case, an attacker took over two connected organizations' networks within minutes. ARTEX is the example tool.
 - [CISA - Defending Against Malicious Use of Agentic Offensive Frameworks - November 30, 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks?utm_source=open-weight-ai-security-news)
   - **No model named:** Warns about ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI.
+- [SIS (Portugal) - Alerta de ciberameaça de IA - November 30, 2026](https://sis.sirp.pt/alerta-de-ciberameaca-de-ia/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Portugal's security service says ARTEX is already being used on Portuguese victims.
+- [NCSC (Netherlands) - AI-gestuurde frameworks voor offensieve doeleinden - November 27, 2026](https://www.ncsc.nl/api/media/sites/default/files/%5BTLP-CLEAR%5D%20NCSC%20CTI-rapport%20-%20AI-gestuurde%20frameworks%20voor%20offensieve%20doeleinden.pdf?utm_source=open-weight-ai-security-news)
+  - **GLM 5.3, DeepSeek V4.1 Flash, DeepSeek V4.1 Pro:** The Dutch agency says attackers like these because they're cheap and have few safeguards. It also ran its own ARTEX lab tests on an uncensored GLM 5.3.
 - [BSI (Germany) - Offensive agentische KI verschärft Bedrohungslage - November 26, 2026](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Germany says they're enough to run ARTEX, Cairn and PentAGI attacks largely on their own.
 - [UK NCSC - Familiar weaknesses, exploited faster: defending against agentic cyber attacks - November 24, 2026](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks?utm_source=open-weight-ai-security-news)
   - **Open models in general:** The UK says attackers rely on cheap open models or illegal API resellers.
 - [ACN (Italy) - Impiego di agenti di IA in campagne di compromissione automatizzate - November 23, 2026](https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate?utm_source=open-weight-ai-security-news)
   - **DeepSeek's cloud service:** Italy found automated attack campaigns using ARTEX, CyberStrikeAI, PentAGI and a DeepSeek-based red team tool.
+- [FINRA - Threat Actors Leveraging AI-Driven Framework Artex to Target Firms With Cyber Attacks - November 23, 2026](https://www.finra.org/rules-guidance/guidance/cybersecurity-alert-threat-actors-leveraging-ai-driven-framework-artex?utm_source=open-weight-ai-security-news)
+  - **No model named:** The US brokerage industry's self-regulator says ARTEX attacks have hit two of its member firms.
+- [New York DFS - Cybersecurity Alert: Active Threat Campaigns Using Agentic Offensive Frameworks, including ARTEX - November 21, 2026](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI?utm_source=open-weight-ai-security-news)
+  - **No model named:** Warns financial companies in New York to protect their public websites and APIs from ARTEX.
 - [US House Homeland Security Committee - Chairmen Garbarino, Moolenaar Release Joint Investigative Report Urging Removal of PRC Open-Weight Models From Federal Systems, High-Risk Critical Infrastructure - November 20, 2026](https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, Moonshot and Alibaba models:** About the risk of using them, not attacks made with them.
 - [FBI - Threat Overview of ARTEX Autonomous Penetration Testing Framework - November 13, 2026](https://www.ic3.gov/CSA/2026/261113.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** The most-used model family on attackers' ARTEX servers, thanks to low cost and no visible guardrails.
+- [CERT-EU - From Penetration Testing to Cyber Threat: Beware of ARTEX - November 5, 2026](https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex?utm_source=open-weight-ai-security-news)
+  - **No model named:** Warns that nothing technical forces ARTEX to stay within the limits its user sets.
 - [CERT-In (India) - Escalation of AI-Driven Attacks on BFSI Entities by Threat Actor "CRAFTY FALCON" - November 4, 2026](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0058&pageid=PUBVLNOTES02&utm_source=open-weight-ai-security-news)
   - **No model named:** India says the group uses ARTEX, PentAGI, Cairn and CyberStrikeAI against lenders, payment companies and crypto exchanges, and has hit some of them more than once.
 - [CERT-In (India) - AI Agents as Attack Vectors: Unauthorized Access by Agents under Evaluation and Misuse of Open-Source Agentic AI Tools Targeting Indian ICT Assets - October 15, 2026](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0049&pageid=PUBVLNOTES02&utm_source=open-weight-ai-security-news)
@@ -52,6 +74,10 @@ Each entry starts with the models involved, when the source names them.
 ## News Articles
 
 <!-- HEADLINES_START -->
+
+### 2026-12-27
+- [AsiaOne - AI tools used in recent data breaches; police identify linked suspects - December 27, 2026](https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa?utm_source=open-weight-ai-security-news)
+  - **No model named:** Singapore police and its cyber agency say attackers based overseas used ARTEX and similar tools.
 
 ### 2026-12-25
 - [The Hacker News - Attacker Abuses University's Firewall in WordPress Campaign That Scanned Over 351,000 Sites - December 25, 2026](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html?utm_source=open-weight-ai-security-news)
@@ -96,6 +122,10 @@ Each entry starts with the models involved, when the source names them.
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
   - **DeepSeek's future models:** The most advanced ones may be held back from public download over risks that include cyberattacks.
+
+### 2026-12-01
+- [Irish Examiner - State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks - December 1, 2026](https://www.irishexaminer.com/news/arid-41945076.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** Ireland reports attacks on public services, finance and health care, and says ARTEX is the most often reported tool.
 
 ### 2026-11-25
 - [Security Affairs - Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations - November 25, 2026](https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html?utm_source=open-weight-ai-security-news)
