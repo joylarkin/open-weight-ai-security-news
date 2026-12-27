@@ -4,7 +4,7 @@ A collection of government warnings, news articles and vendor reports about **op
 
 Each entry starts with the models involved, when the source names them.
 
-🟥 [Government Warnings](#government-warnings) · [News Articles](#news-articles) · [Vendor Reports and Research](#vendor-reports-and-research)    
+🟥 **[Government Warnings](#government-warnings)** ··· **[News Articles](#news-articles)** ··· **[Vendor Reports and Research](#vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
 
 **Good to know**
