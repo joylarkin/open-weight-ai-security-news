@@ -381,6 +381,8 @@ Each entry starts with the models involved, when the source names them.
   - **No model named:** Found 2,335 AI attack consoles exposed online, 47 variants of ARTEX and three attack tools nobody had documented before.
 - [Google - GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - November 16, 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold?utm_source=open-weight-ai-security-news)
   - **No model named:** Google has seen several groups use open-source AI attack tools, including ARTEX, Cairn and PentAGI.
+- [PenTestIT - AI Pentesting Frameworks: Abuse, Lineage, Fingerprints - November 14, 2026](https://pentestit.com/ai-pentesting-frameworks-abuse-lineage-fingerprints/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek (mentioned once):** Compares 67 open-source AI hacking tools and finds seven already used in confirmed break-ins.
 - [SentinelOne - ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage - November 13, 2026](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/?utm_source=open-weight-ai-security-news)
   - **DeepSeek v4.1-flash, GLM-5.3, Grok 4.6:** Covers spying and crime cases that used ARTEX, with DeepSeek as the main model.
 - [Cisco Talos - ARTEX and beyond: AI-enabled penetration testing platforms - November 13, 2026](https://blog.talosintelligence.com/artex-and-beyond/?utm_source=open-weight-ai-security-news)
@@ -413,12 +415,18 @@ Each entry starts with the models involved, when the source names them.
   - **No attacker models named:** A catalog of about 45 open-source attack tools.
 - [Datadog - On the hunt for ARTEX: understanding agentic attacks in AWS environments - November 9, 2026](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX was used against several AWS environments, with a focus on financial data.
+- [Gcore - We found 1,698 Internet-visible AI offensive-security endpoints. Here's what the data reveals. - November 9, 2026](https://gcore.com/blog/ai-offensive-security-endpoints-artex-pentagi-cairn?utm_source=open-weight-ai-security-news)
+  - **No model named:** Exposed ARTEX servers grew from three in June to 1,255 by November 3.
 - [Malbear Labs - Operation Snowball: Inside an Autonomous AI Intrusion Campaign - November 8, 2026](https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign?utm_source=open-weight-ai-security-news)
   - **Jailbroken DeepSeek Flash:** Ran two weeks of mostly unsupervised attacks on a European telecom and 13 organizations it hosts.
+- [ScanMalware - Agentic Hacking in the Wild: How We Track ARTEX, CyberStrikeAI and Their Rebrands - November 7, 2026](https://scanmalware.com/blog/agentic-hacking-frameworks?utm_source=open-weight-ai-security-news)
+  - **No model named:** Shows how to spot attack consoles after they're renamed, including 57 renamed copies of CyberStrikeAI.
 - [Microsoft - ARTEX abuse expands as cybercriminals target financial sector - November 6, 2026](https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/?utm_source=open-weight-ai-security-news)
   - **No model named:** The Cambodia-based group Storm-3358 used ARTEX against financial organizations.
 - [Okta - Agentic attack tools accelerate reconnaissance of identity flows - November 6, 2026](https://www.okta.com/blog/threat-intelligence/agentic-attack-tools-used-to-accelerate-reconnaissance-of-identi/?utm_source=open-weight-ai-security-news)
   - **No model named:** Several attackers likely used ARTEX to map how companies handle logins.
+- [Cloud Security Alliance - Trojanized Offensive AI Tooling: The ARTEX Docker Backdoor - November 6, 2026](https://labs.cloudsecurityalliance.org/research/csa-research-note-trojanized-offensive-ai-tooling-20261106-c/?utm_source=open-weight-ai-security-news)
+  - **No model named:** A copy of ARTEX with a hidden backdoor gave outsiders full control of the consoles running it, 62 of them reachable online.
 - [Check Point Research - Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns - November 5, 2026](https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash, Kimi K3.1 Pro, DeepSeek V4 Pro:** Used in real attacks, in one case after Claude Opus 5.5's guardrails were triggered.
 - [Censys - ARTEX: Agentic Asbestos - November 5, 2026](https://censys.com/blog/artex-agentic-asbestos/?utm_source=open-weight-ai-security-news)
@@ -433,6 +441,8 @@ Each entry starts with the models involved, when the source names them.
   - **DeepSeek V4.1 Flash, with GLM 5.3 and Grok 4.6 as backups:** Maps the attackers' servers and shows DeepSeek was reached through a reseller.
 - [S-RM - Artex in the wild: Lessons from responding to agentic AI attacks - November 4, 2026](https://www.s-rminform.com/latest-thinking/artex-in-the-wild-lessons-from-responding-to-agentic-ai-attacks?utm_source=open-weight-ai-security-news)
   - **No model named:** Lessons from several severe ARTEX break-ins in October 2026.
+- [Profero - Inside the AI Operator - November 4, 2026](https://profero.io/blog/inside-the-ai-operator/?utm_source=open-weight-ai-security-news)
+  - **No model named:** The working files of six attackers show AI agents used against more than 250 organizations in at least nine countries.
 - [Kaspersky Securelist - CyberStrikeAI in the wild: the use of AI in real-world attacks on organizations - November 2, 2026](https://securelist.com/cyberstrikeai-attacks/121715/?utm_source=open-weight-ai-security-news)
   - **No model named:** The open-source CyberStrikeAI was used on schools in Africa and Latin America.
 - [Cisco Talos - Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer - October 31, 2026](https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/?utm_source=open-weight-ai-security-news)
@@ -487,12 +497,16 @@ Each entry starts with the models involved, when the source names them.
   - **DeepSeek, GLM, Kimi, Claude:** Profiles for these were set up in REAPER, a copy of ARTEX found alongside Magento exploit code and a backdoor.
 - [Zscaler - Threat Actor Abuses Agentic AI Pentesting Framework to Target South Korean Financial Institutions - October 14, 2026](https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean?utm_source=open-weight-ai-security-news)
   - **DeepSeek v4.1-flash, GLM-5.3, Grok 4.6:** ARTEX was used to steal data on about 67,000 people.
+- [AhnLab - The Threat of AI-Driven Autonomous Penetration Testing, as Examined by ARTEX - October 14, 2026](https://asec.ahnlab.com/en/95845/?utm_source=open-weight-ai-security-news)
+  - **No model named:** AhnLab found attack files on servers running ARTEX, then watched the tool break into two test systems from one short request.
 - [CrowdStrike - Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance - October 7, 2026](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/?utm_source=open-weight-ai-security-news)
   - **DeepSeek v4.1-flash, GLM-5.3, Grok 4.6:** CrowdStrike's own report on the Korean attacks, with DeepSeek as the main model.
 - [ReliaQuest - How AI Agents Turned One Exposed Endpoint into a Server Takeover - October 7, 2026](https://reliaquest.com/threat-research/threat-report/how-ai-agents-turned-one-exposed-endpoint-into-a-server-takeover/?utm_source=open-weight-ai-security-news)
   - **No model named:** A Cairn dashboard was running on the attacker's own server.
 - [Anthropic - GLM-5.3 and the spread of advanced cyber capabilities - September 29, 2026](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities?utm_source=open-weight-ai-security-news)
   - **GLM-5.3:** Lab test: built working exploits in 50 of 410 tries, close to Claude Mythos Preview at 56; keep in mind Anthropic is a competitor.
+- [Houdin.io - Mapping 200 still undetected Chinese AI attack platforms in the wild - September 29, 2026](https://houdin.io/blog/mapping-200-undetected-chinese-ai-attack-platforms?utm_source=open-weight-ai-security-news)
+  - **No model named:** Found 280 servers running the open-source attack tool CyberStrikeAI, about 200 of them missing from threat databases.
 - [Cisco Talos - The Closed Quorum: Inside the first reported autonomous AI C2 implant - September 22, 2026](https://blog.talosintelligence.com/the-closed-quorum-inside-the-first-reported-autonomous-ai-c2-implant/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, Qwen, Mistral, Gemini:** Malware that asks up to four AI models to vote on its next move; not confirmed in real attacks.
 - [Gambit Security - Autonomous AI Agents are breaking into hundreds of Online Retailers for $25 a target in an ongoing campaign - September 22, 2026](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company?utm_source=open-weight-ai-security-news)
