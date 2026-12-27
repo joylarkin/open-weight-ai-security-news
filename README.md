@@ -161,6 +161,10 @@ Each entry starts with the models involved, when the source names them.
 - [WSB-TV (Associated Press) - AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - December 9, 2026](https://www.wsbtv.com/news/technology/ai-attacks-hit-least/L7OF25F7G44MPD7JEGWC4TU2SI/?utm_source=open-weight-ai-security-news)
   - **No model named:** An unnamed government official says AI attacks hit US state unemployment systems over six days, forcing at least seven states to take their sites offline.
 
+### 2026-12-07
+- [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
+  - **No model named:** India's cybercrime center warns banks and payment companies that attacks are rising, and that AI agents could let hackers make huge numbers of fraudulent transfers in seconds.
+
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
   - **DeepSeek's future models:** The most advanced ones may be held back from public download over risks that include cyberattacks.
