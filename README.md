@@ -28,8 +28,6 @@ These sites are updated regularly and run by other people. They count different 
   - **Catalog of AI attacks:** Can be filtered by attack tool, including ARTEX, Cairn, CyberStrikeAI and PentAGI. Some entries are research demos, not real attacks.
 - [AI Hacking Incidents](https://hackingincidents.ai/?utm_source=open-weight-ai-security-news)
   - **List of reported attacks:** Grades each one by how strong the evidence is that attackers used AI.
-- [Shadowserver Dashboard](https://dashboard.shadowserver.org/statistics/iot-devices/time-series/?date_range=30&type=ai-attack-framework&utm_source=open-weight-ai-security-news)
-  - **Daily scan:** Charts how many AI attack tool servers can be found on the open internet. Being on the chart doesn't mean a server was used in an attack.
 
 ---
 
