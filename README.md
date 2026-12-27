@@ -188,6 +188,8 @@ These sites are updated regularly and run by other people. They count different 
   - **Freely available models in general:** A plain-language guide to how ARTEX works, who has used it, and why it can run on either paid or free AI models.
 - [ABC News (Australia) - Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported - December 18, 2026](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394?utm_source=open-weight-ai-security-news)
   - **No model named:** Two unnamed sources say AI was used in the November attack on the supermarket chain, which took three stores off its network and disrupted deliveries.
+- [BBC News - We have never seen this many cyber-attacks. This is why they're happening - December 18, 2026](https://www.bbc.com/news/articles/cm879zv1v791o?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** Says ARTEX appears to be the main reason for the global surge in attacks, and describes an attacker who used ARTEX and DeepSeek against organizations in three countries.
 
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
@@ -230,6 +232,8 @@ These sites are updated regularly and run by other people. They count different 
 ### 2026-12-04
 - [Cybersecurity Dive - DoorDash uncovered cyberattack that employed automated AI tools - December 4, 2026](https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/?utm_source=open-weight-ai-security-news)
   - **No model named:** DoorDash says hackers used AI tools in a November attack that took customers' names, contact details and delivery locations.
+- [India Today - DeepSeek may stop giving away its smartest AI models for free over cyberattack fears - December 4, 2026](https://www.indiatoday.in/technology/news/story/deepseek-ai-model-download-restrictions-cyberattack-safety-policy-3053592-2026-12-04?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** A new company policy could stop public downloads of future models that pose serious risks, including helping with cyberattacks.
 
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
@@ -540,7 +544,7 @@ These sites are updated regularly and run by other people. They count different 
 - [Lupovis - Told it was a capture-the-flag game, an AI agent took 24,451 actions against real registrars and hosting firms - November 20, 2026](https://www.lupovis.io/blog/fake-ctf-ai-coding-agent-35-real-domains?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash, DeepSeek V4 Pro:** An attacker ran OpenAI's Codex agent on DeepSeek and told it that 35 real websites were part of a hacking game. Flash did all of the attacking, while V4 Pro refused for nine and a half hours.
 - [SOCRadar - BabidiGhost: An AI-Augmented Cybercrime Operation - November 20, 2026](https://socradar.io/blog/babidighost-ai-augmented-cybercrime/?utm_source=open-weight-ai-security-news)
-  - **DeepSeek:** A French-speaking attacker spent nine days targeting European banks, insurers and town governments by giving plain-language orders to a jailbroken Hermes Agent.
+  - **DeepSeek:** A French-speaking attacker spent nine days targeting European banks, insurers and town governments by giving plain-language orders to a jailbroken Hermes Agent, and took data on about 1.2 million people in Belgium.
 - [Lupovis - Your open admin panel is on this list: 443,706 targets queued by a single exploitation factory - November 20, 2026](https://www.lupovis.io/blog/dadian1000-mass-exploitation-quota-honeypot-filter?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash, DeepSeek V4 Pro:** An attacker's server held a list of 443,706 targets and ran scheduled ARTEX jobs. These models were set up there too, but only test messages to them were found.
 - [Bitrise - Anatomy of an AI-driven attack: What ARTEX looks like in action - November 19, 2026](https://bitrise.io/artex-incident-report?utm_source=open-weight-ai-security-news)
