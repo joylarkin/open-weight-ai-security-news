@@ -63,7 +63,7 @@ Each entry starts with the models involved, when the source names them.
 - [New York DFS - Cybersecurity Alert: Active Threat Campaigns Using Agentic Offensive Frameworks, including ARTEX - November 21, 2026](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI?utm_source=open-weight-ai-security-news)
   - **No model named:** Warns financial companies in New York to protect their public websites and APIs from ARTEX.
 - [US House Homeland Security Committee - Chairmen Garbarino, Moolenaar Release Joint Investigative Report Urging Removal of PRC Open-Weight Models From Federal Systems, High-Risk Critical Infrastructure - November 20, 2026](https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure/?utm_source=open-weight-ai-security-news)
-  - **DeepSeek, Moonshot and Alibaba models:** About the risk of using them, not attacks made with them.
+  - **DeepSeek, Moonshot and Alibaba models**
 - [FBI - Threat Overview of ARTEX Autonomous Penetration Testing Framework - November 13, 2026](https://www.ic3.gov/CSA/2026/261113.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** The most-used model family on attackers' ARTEX servers, thanks to low cost and no visible guardrails.
 - [CERT-EU - From Penetration Testing to Cyber Threat: Beware of ARTEX - November 5, 2026](https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex?utm_source=open-weight-ai-security-news)
