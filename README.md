@@ -24,6 +24,8 @@ Each entry starts with the models involved, when the source names them.
   - **No model named:** France tells organizations to be ready to cut systems off from the internet, and names ARTEX, Cairn, PentAGI and CyberStrikeAI.
 - [New York DFS - Cybersecurity Risks Associated with Application Programming Interfaces (APIs) - December 21, 2026](https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261221-Cyber-Alert-APIs?utm_source=open-weight-ai-security-news)
   - **No model named:** Warns that AI attack tools such as ARTEX help attackers find and exploit weak APIs.
+- [MyCERT (Malaysia) - Heightened Cyber Alert for the Year-End Holiday Period Against Emerging Agentic AI Threats - December 19, 2026](https://www.mycert.org.my/portal/advisory?id=MA-1519.122026&utm_source=open-weight-ai-security-news)
+  - **No model named:** Malaysia raised its cyber threat level on December 24, citing attacks abroad and AI tools that can run attacks with little human help.
 - [ENISA, EU CSIRTs Network and Europol - Joint statement on the increased level of cyber threat activities across the Union - December 18, 2026](https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union?utm_source=open-weight-ai-security-news)
   - **No model named:** Says AI attack tools have already been used in the EU, with several member states handling incidents.
 - [NÚKIB (Czech Republic) - Rizika autonomní AI - December 18, 2026](https://nukib.gov.cz/download/publikace/analyzy/Rizika-autonomni-AI-analyza.pdf?utm_source=open-weight-ai-security-news)
@@ -32,6 +34,8 @@ Each entry starts with the models involved, when the source names them.
   - **No model named:** Reports 1,000+ AI-agent incidents and 17 Swiss companies notified.
 - [CNCS (Portugal) - ARTEX e ferramentas derivadas: ataques autónomos com IA - December 14, 2026](https://www.cncs.gov.pt/docs/orientacao-tecnica-cncs-artex.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** Portugal says ARTEX connects mainly to this model, and counted about 40 ARTEX incidents in the country by early December.
+- [JPCERT/CC (Japan) - Challenges in Developing a Long-Term Response to AI-Assisted Cyber Attacks: Lessons from Tracking Attack Infrastructure - December 14, 2026](https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** Japan says servers running ARTEX and similar tools usually go dark within two to three days, so sharing their addresses does little good.
 - [IPA (Japan) - AI セキュリティ短信 2026 年 12 月号 - December 11, 2026](https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-6_1211.pdf?utm_source=open-weight-ai-security-news)
   - **GLM 5.2, DeepSeek V4:** Japan's AI security bulletin rounds up November cases, including Cairn, ARTEX and Railway.
 - [MyCERT (Malaysia) - Agentic AI Attack Frameworks Exploiting Vulnerabilities in Internet-Facing Products - December 10, 2026](https://www.mycert.org.my/portal/advisory?id=MA-1517.122026&utm_source=open-weight-ai-security-news)
