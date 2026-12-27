@@ -88,6 +88,8 @@ Each entry starts with the models involved, when the source names them.
 ### 2026-12-27
 - [AsiaOne - AI tools used in recent data breaches; police identify linked suspects - December 27, 2026](https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa?utm_source=open-weight-ai-security-news)
   - **No model named:** Singapore police and its cyber agency say attackers based overseas used ARTEX and similar tools.
+- [RNZ (New Zealand) - New Zealand cybersecurity breaches: Tracking the hacks - December 27, 2026](https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks?utm_source=open-weight-ai-security-news)
+  - **No model named:** A running list of attacks on New Zealand organizations, including its two main supermarket groups and the police, with a warning from the country's cyber agency that AI is speeding up threats.
 
 ### 2026-12-26
 - [Caixin (China) - 黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元 - December 26, 2026](https://finance.caixin.com/2026-12-26/102519369.html?utm_source=open-weight-ai-security-news)
@@ -130,6 +132,10 @@ Each entry starts with the models involved, when the source names them.
 ### 2026-12-19
 - [Caixin (China) - AI攻防战兵临城下 解密ARTEX来龙去脉 - December 19, 2026](https://wenews.caixin.com/2026-12-19/102517313.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Traces how ARTEX went from an open-source project to a tool used by hackers worldwide.
+
+### 2026-12-18
+- [1News (New Zealand) - Cybersecurity expert explains ARTEX – hackers' new AI-powered tool - December 18, 2026](https://www.1news.co.nz/2026/12/18/cybersecurity-expert-explains-artex-hackers-new-aipowered-tool/?utm_source=open-weight-ai-security-news)
+  - **No open model named:** A plain-language guide to how ARTEX works, who has used it, and why it can run on either paid or free AI models.
 
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
@@ -243,6 +249,8 @@ Each entry starts with the models involved, when the source names them.
   - **No model named:** KELA thinks two teenagers used AI attack tools and purchased access to go after big brands.
 - [Microsoft - Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access - December 22, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/?utm_source=open-weight-ai-security-news)
   - **No model named:** An attacker used an AI attack tool and stolen Ivanti credentials to search Microsoft 365 mailboxes.
+- [Cloudflare - Lessons from the front lines: Defending against AI-powered cyber attacks - December 22, 2026](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Nation-state hackers are using AI attack tools to break into government targets, and calls for Cloudflare's help after attacks are up 3,000% since December 1.
 - [Hunt.io - AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers - December 21, 2026](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers?utm_source=open-weight-ai-security-news)
   - **DeepSeek, Grok:** These ran the Hermes and ARTEX agents that did most of the work.
 - [Microsoft - Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX - December 21, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/?utm_source=open-weight-ai-security-news)
