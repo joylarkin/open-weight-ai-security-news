@@ -125,7 +125,7 @@ Each entry starts with the models involved, when the source names them.
 
 ### 2026-12-19
 - [Caixin (China) - AI攻防战兵临城下 解密ARTEX来龙去脉 - December 19, 2026](https://wenews.caixin.com/2026-12-19/102517313.html?utm_source=open-weight-ai-security-news)
-  - **No model named in the free preview:** Traces how ARTEX went from an open-source project to a tool used by hackers worldwide. The full article is paywalled.
+  - **No model named:** Traces how ARTEX went from an open-source project to a tool used by hackers worldwide.
 
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
