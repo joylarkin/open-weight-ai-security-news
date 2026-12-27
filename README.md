@@ -4,7 +4,7 @@ A collection of government warnings, news articles and vendor reports about **op
 
 Each entry starts with the models involved, when the source names them.
 
-🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[News Articles](#news-articles)** ··· **[Vendor Reports and Research](#vendor-reports-and-research)**    
+🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
 
 **Good to know**
@@ -288,7 +288,7 @@ These sites are updated regularly and run by other people. They count different 
 
 ---
 
-## Vendor Reports and Research
+## Security Vendor Reports and Research
 
 - [Hudson Rock - How Infostealer Credentials Fuel ARTEX Attacks - December 25, 2026](https://www.infostealers.com/article/how-infostealer-credentials-fuel-artex-attacks/?utm_source=open-weight-ai-security-news)
   - **No model named:** Two exposed servers show ARTEX being used to test stolen passwords, with logins working across 344 email domains.
