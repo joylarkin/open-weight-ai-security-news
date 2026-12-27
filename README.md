@@ -185,7 +185,7 @@ These sites are updated regularly and run by other people. They count different 
 
 ### 2026-12-18
 - [1News (New Zealand) - Cybersecurity expert explains ARTEX – hackers' new AI-powered tool - December 18, 2026](https://www.1news.co.nz/2026/12/18/cybersecurity-expert-explains-artex-hackers-new-aipowered-tool/?utm_source=open-weight-ai-security-news)
-  - **No open model named:** A plain-language guide to how ARTEX works, who has used it, and why it can run on either paid or free AI models.
+  - **Freely available models in general:** A plain-language guide to how ARTEX works, who has used it, and why it can run on either paid or free AI models.
 
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
@@ -195,7 +195,7 @@ These sites are updated regularly and run by other people. They count different 
 - [TechCentral.ie - OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - December 15, 2026](https://www.techcentral.ie/openai-identifies-chinese-ai-models-as-a-possible-source-of-cyberattacks-in-australia/?utm_source=open-weight-ai-security-news)
   - **Open-weight models from China (unnamed):** OpenAI told Australia's prime minister that attackers were likely using these models.
 - [Krebs on Security - AI Attack Tools are Making Margin Calls on Tech Debt - December 15, 2026](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/?utm_source=open-weight-ai-security-news)
-  - **No model named:** ARTEX, Cairn and CyberStrikeAI mostly exploit old, known weaknesses, and an estimated 5 to 10% of ARTEX targets are breached.
+  - **China-based models in general:** Krebs says attackers connect tools like ARTEX, Cairn and CyberStrikeAI to AI models, particularly China-based ones with fewer guardrails. The tools mostly exploit old, known weaknesses.
 
 ### 2026-12-14
 - [The Kyiv Independent - Inside the AI-driven Russian cyberattack on Kyiv Independent, other targets - December 14, 2026](https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/?utm_source=open-weight-ai-security-news)
@@ -410,7 +410,7 @@ These sites are updated regularly and run by other people. They count different 
 - [Infrawatch - ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers - December 11, 2026](https://infrawatch.com/blog/artex-us-government-servers-nemesiis?utm_source=open-weight-ai-security-news)
   - **No model named:** A Chinese-speaking attacker using ARTEX, or a version of it, got into 81 US government servers in under 13 hours.
 - [ONYPHE - AI Agents Targeting Crypto Platforms: Anatomy of an Exposed Operation - December 11, 2026](https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/?utm_source=open-weight-ai-security-news)
-  - **No model named:** Cairn agents went after crypto exchanges; their labels mention GLM and DeepSeek, but ONYPHE couldn't confirm which models ran.
+  - **GLM, DeepSeek (not confirmed):** Cairn agents went after crypto exchanges. Their labels mention these models, but ONYPHE couldn't confirm which ones ran.
 - [Microsoft - Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance - December 11, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/?utm_source=open-weight-ai-security-news)
   - **No model named:** Microsoft saw attackers use ARTEX in many of the attacks on a serious flaw in its ASP.NET web software, then search the servers they broke into for secret keys.
 - [Elastic - 36 hours, no isolation: Automating containment for agentic attacks - December 11, 2026](https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection?utm_source=open-weight-ai-security-news)
