@@ -342,7 +342,7 @@ These sites are updated regularly and run by other people. They count different 
 - [Lupovis - 111 travellers about to fly: how an AI agent built a phone list from four Hong Kong travel systems - December 23, 2026](https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list?utm_source=open-weight-ai-security-news)
   - **No model named:** An ARTEX agent spent four days inside the systems of four Hong Kong travel companies, building a call list of people about to fly with their names, phone numbers and routes.
 - [OpenAI - Inside AI-Powered Cyber Attacks - December 22, 2026](https://openaiglobalaffairs.substack.com/p/inside-ai-powered-cyber-attacks?r=1uqvhq&utm_source=open-weight-ai-security-news)
-  - **DeepSeek, Qwen:** OpenAI says they're more willing to help with attacks than its own models; keep in mind they're competitors.
+  - **DeepSeek, Qwen:** OpenAI says they're more willing to help with attacks than its own models.
 - [KELA - Unmasking The Cabal: How AI Helps Teenagers Break Into Global Brands - December 22, 2026](https://www.kelacyber.com/blog/the-cabal-teenage-hackers-ai/?utm_source=open-weight-ai-security-news)
   - **No model named:** KELA thinks two teenagers used AI attack tools and purchased access to go after big brands.
 - [Microsoft - Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access - December 22, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/?utm_source=open-weight-ai-security-news)
@@ -708,7 +708,7 @@ These sites are updated regularly and run by other people. They count different 
 - [ReliaQuest - How AI Agents Turned One Exposed Endpoint into a Server Takeover - October 7, 2026](https://reliaquest.com/threat-research/threat-report/how-ai-agents-turned-one-exposed-endpoint-into-a-server-takeover/?utm_source=open-weight-ai-security-news)
   - **No model named:** A Cairn dashboard was running on the attacker's own server.
 - [Anthropic - GLM-5.3 and the spread of advanced cyber capabilities - September 29, 2026](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities?utm_source=open-weight-ai-security-news)
-  - **GLM-5.3:** Lab test: built working exploits in 50 of 410 tries, close to Claude Mythos Preview at 56; keep in mind Anthropic is a competitor.
+  - **GLM-5.3:** Lab test: built working exploits in 50 of 410 tries, close to Claude Mythos Preview at 56.
 - [Houdin.io - Mapping 200 still undetected Chinese AI attack platforms in the wild - September 29, 2026](https://houdin.io/blog/mapping-200-undetected-chinese-ai-attack-platforms?utm_source=open-weight-ai-security-news)
   - **No model named:** Found 280 servers running the open-source attack tool CyberStrikeAI, about 200 of them missing from threat databases.
 - [Cisco Talos - The Closed Quorum: Inside the first reported autonomous AI C2 implant - September 22, 2026](https://blog.talosintelligence.com/the-closed-quorum-inside-the-first-reported-autonomous-ai-c2-implant/?utm_source=open-weight-ai-security-news)
