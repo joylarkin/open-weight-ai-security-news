@@ -108,6 +108,8 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** Singapore police and its cyber agency say attackers based overseas used ARTEX and similar tools.
 - [RNZ (New Zealand) - New Zealand cybersecurity breaches: Tracking the hacks - December 27, 2026](https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks?utm_source=open-weight-ai-security-news)
   - **No model named:** A running list of attacks on New Zealand organizations, including its two main supermarket groups and the police, with a warning from the country's cyber agency that AI is speeding up threats.
+- [Security Affairs - Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage - December 27, 2026](https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** The Florida hospital system says it was attacked with ARTEX and shut down some systems on December 20, leaving staff to work on paper. It believes the attack is contained.
 
 ### 2026-12-26
 - [Caixin (China) - 黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元 - December 26, 2026](https://finance.caixin.com/2026-12-26/102519369.html?utm_source=open-weight-ai-security-news)
@@ -140,8 +142,6 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** ARTEX agents attacked or probed 51 US government organizations and broke into defense suppliers.
 - [CSO Online - Attackers 'sacrificing stealth for speed' by using noisy ARTEX in AI-powered attacks - December 24, 2026](https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html?utm_source=open-weight-ai-security-news)
   - **Unnamed open-weight models:** Lab test of two open-weight and two closed models. They completed 37% of their goals on their own, but about 20% when run through ARTEX.
-- [Spectrum News 13 (Orlando) - Orlando Health confirms it took systems offline to defend against cyberattack - December 24, 2026](https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack?utm_source=open-weight-ai-security-news)
-  - **No model named:** The Florida hospital system says it took systems offline while defending against ARTEX, which it calls "an AI-enabled hacking tool."
 - [Global News (Canada) - HelloFresh says some customer information accessed in AI cyberattack - December 24, 2026](https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/?utm_source=open-weight-ai-security-news)
   - **No model named:** The meal-kit company says attackers used AI to get some customer information, which may include names, addresses and orders.
 
