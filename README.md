@@ -35,7 +35,7 @@ Each entry starts with the models involved, when the source names them.
 - [CNCS (Portugal) - ARTEX e ferramentas derivadas: ataques autónomos com IA - December 14, 2026](https://www.cncs.gov.pt/docs/orientacao-tecnica-cncs-artex.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** Portugal says ARTEX connects mainly to this model, and counted about 40 ARTEX incidents in the country by early December.
 - [JPCERT/CC (Japan) - Challenges in Developing a Long-Term Response to AI-Assisted Cyber Attacks: Lessons from Tracking Attack Infrastructure - December 14, 2026](https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html?utm_source=open-weight-ai-security-news)
-  - **No model named:** Japan says servers running ARTEX and similar tools usually go dark within two to three days, so sharing their addresses does little good.
+  - **No model named:** Japan says sharing the addresses of ARTEX and similar attack servers now does little good, because there are so many and attackers switch to VPNs and proxies when blocked.
 - [IPA (Japan) - AI セキュリティ短信 2026 年 12 月号 - December 11, 2026](https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-6_1211.pdf?utm_source=open-weight-ai-security-news)
   - **GLM 5.2, DeepSeek V4:** Japan's AI security bulletin rounds up November cases, including Cairn, ARTEX and Railway.
 - [MyCERT (Malaysia) - Agentic AI Attack Frameworks Exploiting Vulnerabilities in Internet-Facing Products - December 10, 2026](https://www.mycert.org.my/portal/advisory?id=MA-1517.122026&utm_source=open-weight-ai-security-news)
@@ -377,6 +377,8 @@ Each entry starts with the models involved, when the source names them.
   - **DeepSeek V4.1:** Self-hosted on rented GPUs to run 39 AI workers at once; 404 servers were confirmed compromised.
 - [ReversingLabs - Threat Researcher’s Notebook: Detection Strategies for ARTEX and Related Forks - November 18, 2026](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks?utm_source=open-weight-ai-security-news)
   - **No model named:** Maps 11 families of ARTEX copies and more than 3,000 IP addresses.
+- [Spectrum - Swarm Chasing: Hunting ARTEX and Other Agentic Offensive Frameworks in the Wild - November 18, 2026](https://www.spectrum.security/blog/offensive-ai-tools-in-the-wild?utm_source=open-weight-ai-security-news)
+  - **No model named:** Found 2,335 AI attack consoles exposed online, 47 variants of ARTEX and three attack tools nobody had documented before.
 - [Google - GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - November 16, 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold?utm_source=open-weight-ai-security-news)
   - **No model named:** Google has seen several groups use open-source AI attack tools, including ARTEX, Cairn and PentAGI.
 - [SentinelOne - ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage - November 13, 2026](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/?utm_source=open-weight-ai-security-news)
