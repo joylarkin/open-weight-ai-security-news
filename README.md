@@ -186,6 +186,8 @@ These sites are updated regularly and run by other people. They count different 
 ### 2026-12-18
 - [1News (New Zealand) - Cybersecurity expert explains ARTEX – hackers' new AI-powered tool - December 18, 2026](https://www.1news.co.nz/2026/12/18/cybersecurity-expert-explains-artex-hackers-new-aipowered-tool/?utm_source=open-weight-ai-security-news)
   - **Freely available models in general:** A plain-language guide to how ARTEX works, who has used it, and why it can run on either paid or free AI models.
+- [ABC News (Australia) - Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported - December 18, 2026](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394?utm_source=open-weight-ai-security-news)
+  - **No model named:** Two unnamed sources say AI was used in the November attack on the supermarket chain, which took three stores off its network and disrupted deliveries.
 
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
@@ -214,6 +216,8 @@ These sites are updated regularly and run by other people. They count different 
 ### 2026-12-09
 - [WSB-TV (Associated Press) - AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - December 9, 2026](https://www.wsbtv.com/news/technology/ai-attacks-hit-least/L7OF25F7G44MPD7JEGWC4TU2SI/?utm_source=open-weight-ai-security-news)
   - **No model named:** An unnamed government official says AI attacks hit US state unemployment systems over six days, forcing at least seven states to take their sites offline.
+- [Al Jazeera - Cyberattacks hit Australia's top grocer as AI-enabled hacks mount - December 9, 2026](https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?utm_source=open-weight-ai-security-news)
+  - **No model named:** Woolworths and Australia Post were both breached, and Australia's home affairs minister says the attacks are part of a global rise in AI-enabled hacking.
 
 ### 2026-12-07
 - [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
@@ -232,6 +236,10 @@ These sites are updated regularly and run by other people. They count different 
   - **DeepSeek's future models:** The most advanced ones may be held back from public download over risks that include cyberattacks.
 - [eBuilder Security - DWP Cyberattack Was AI-Enabled, UK Prime Minister Confirms - December 3, 2026](https://ebuildersecurity.se/en/cyber-news/dwp-cyberattack-ai-enabled-uk-government?utm_source=open-weight-ai-security-news)
   - **No model named:** The UK prime minister told Parliament that AI tools were used in the attack that took the country's pension and benefit services offline.
+
+### 2026-12-02
+- [The Star (Malaysia) - Ghana says cyber attack on banking industry 'largely contained' - December 2, 2026](https://www.thestar.com.my/tech/tech-news/2026/12/02/ghana-says-cyber-attack-on-banking-industry-largely-contained?utm_source=open-weight-ai-security-news)
+  - **No model named:** Ghana's central bank says AI was used in attacks that disrupted several banks' apps and mobile money services, and it set temporary withdrawal limits.
 
 ### 2026-12-01
 - [Irish Examiner - State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks - December 1, 2026](https://www.irishexaminer.com/news/arid-41945076.html?utm_source=open-weight-ai-security-news)
