@@ -393,6 +393,8 @@ Each entry starts with the models involved, when the source names them.
   - **No model named:** Compares ARTEX, CyberStrikeAI, Cairn, PentAGI and HexStrike, and how to detect them.
 - [Elastic - 56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion - November 13, 2026](https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion?utm_source=open-weight-ai-security-news)
   - **No model named:** A CyberStrikeAI server spent 16 days in four AWS accounts; Elastic can't prove an AI agent made the decisions.
+- [MalwareMustDie - MMD-072-2026 - ARTEX detection signature pack - from IOC w/playbook process - November 13, 2026](https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4.1 Flash, GLM-5.3, Grok 4.6:** A guide to detecting ARTEX that lists these from the South Korean bank attacks.
 - [Unit 42 Palo Alto Networks - Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors - November 12, 2026](https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/?utm_source=open-weight-ai-security-news)
   - **GLM 5.2, DeepSeek V4 Flash, DeepSeek V4 Pro:** Cairn hit at least 19 organizations and got into 10.
 - [StepSecurity - ARTEX: Attackers Adopted This AI Pentesting Tool in Three Months. Leaked Secrets Are Its Fastest Way In. - November 12, 2026](https://www.stepsecurity.io/blog/artex-ai-pentesting-tool-attackers-leaked-secrets?utm_source=open-weight-ai-security-news)
@@ -455,6 +457,8 @@ Each entry starts with the models involved, when the source names them.
   - **No model confirmed:** Covers the ConnectWise attack that Microsoft tied to ARTEX.
 - [Flare - Who Pays When AI Makes Cybercrime Cheaper? Inside the New Economics of Ransomware and Extortion - October 26, 2026](https://flare.io/learn/resources/blog/ai-cybercrime-economics-ransomware-extortion?utm_source=open-weight-ai-security-news)
   - **Open-weight and abliterated models in general:** Criminals mix them with commercial models such as Claude instead of picking one.
+- [NEC (Japan) - LLM搭載の自律型ペネトレーションテストツールによる国内外企業への攻撃を観測 - October 23, 2026](https://group.nec/jp/ja/solutions/cybersecurity/cyioc-intelligence-blog/261023?utm_source=open-weight-ai-security-news)
+  - **No model named:** NEC found Cairn panels left open online, with 34 targets tied to Japanese companies, mostly online shops.
 - [Microsoft - AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise - October 21, 2026](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/?utm_source=open-weight-ai-security-news)
   - **No model named:** The China-linked group Storm-0940 used ARTEX to target more than 2,250 Microsoft cloud customers.
 - [CrowdStrike - CrowdStrike Uncovers New Agentic AI Campaigns - October 21, 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/?utm_source=open-weight-ai-security-news)
