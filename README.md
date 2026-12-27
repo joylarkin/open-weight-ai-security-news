@@ -10,8 +10,8 @@ Each entry starts with the models involved, when the source names them.
 **Good to know**
 - **Abliterated** means a model's safety refusals have been stripped out.
 - Many of these attackers used DeepSeek through an API or a reseller. They didn't always download and run the model themselves.
-- There are additional articles that refer to open-weight or open-source models but don't name the specific model. Some are on this list, and their summaries say so.
-- Some entries are lab tests, not real attacks. Their summaries say so.
+- There are additional articles not listed here that refer to open-weight or open-source models but don't name the specific model.
+- Some entries are lab tests, not real attacks.
 - OpenClaw stories are in a separate repo: [OpenClaw Security News](https://github.com/joylarkin/openclaw-security-news). For malicious models and malware on Hugging Face, see [Hugging Face Security News](https://github.com/joylarkin/huggingface-security-news).
 
 ---
