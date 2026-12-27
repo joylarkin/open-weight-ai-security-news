@@ -116,10 +116,20 @@ These sites are updated regularly and run by other people. They count different 
   - **No open model named:** Relays the Financial Times on AI-assisted attacks against banks, including ARTEX in South Korea.
 
 ### 2026-12-25
+- [Kashmir Life (India) - Video: AI-Assisted Cyberattacks Drain Rs 132 Cr from Government Accounts in India; Banks Asked To Stay Guarded - December 25, 2026](https://kashmirlife.net/video-ai-assisted-cyberattacks-drain-rs-132-cr-from-government-accounts-in-india-banks-asked-to-stay-guarded-467046/?utm_source=open-weight-ai-security-news)
+  - **No model named:** India's government warns that AI-assisted attackers are draining bank accounts within hours, and have taken more than 1.32 billion rupees in public money.
+- [Greek City Times - DIAS Cyberattack Leaks Customer Data Across Greece's Interbank System - December 25, 2026](https://greekcitytimes.com/2026/12/25/dias-cyberattack/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Attackers using AI tools took names, phone numbers, tax IDs and account numbers from Greece's main interbank payment network. No money was taken.
+- [South China Morning Post (Reuters) - South Korea flags suspected AI hack that exposed data of 860,000 travellers - December 25, 2026](https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers?utm_source=open-weight-ai-security-news)
+  - **No model named:** South Korea's customs agency suspects AI was used to break into its online declaration system for travelers. It is still investigating how it happened.
 - [The Hacker News - Attacker Abuses University's Firewall in WordPress Campaign That Scanned Over 351,000 Sites - December 25, 2026](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Flash:** Found on the attacker's server, hunting for new bugs in 22 open-source products.
 
 ### 2026-12-24
+- [ABC7 New York - 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - December 24, 2026](https://abc7ny.com/post/new-york-city-official-sounds-alarm-ai-fueled-cyberattacks/20193415/?utm_source=open-weight-ai-security-news)
+  - **No model named:** The city's comptroller expects worse attacks as AI tools improve, and points to four recent breaches at city institutions or their vendors.
+- [The Hacker News - PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers - December 24, 2026](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** PaperCut says AI-generated attacks are exploiting flaws in its print management software. It hasn't identified the attackers, and fixes are due December 28.
 - [Infobae (Peru) - Artex, la herramienta china de IA que potencia ‘hackeos’ a bancos, estuvo detrás del ciberataque a Interbank - December 24, 2026](https://www.infobae.com/peru/2026/12/24/artex-la-herramienta-china-de-ia-que-potencia-hackeos-a-bancos-estuvo-detras-del-ciberataque-a-interbank/?utm_source=open-weight-ai-security-news)
   - **No model named:** Peru's bank regulator says ARTEX was used to attack Interbank. The attackers were after the bank's own security keys, not customers' passwords.
 - [SBS News - Three Chinese Open-Weight Models Behind Rampant AI Hacking - December 24, 2026](https://news.sbs.co.kr/english/article.do?news_id=N1008908333&utm_source=open-weight-ai-security-news)
@@ -136,6 +146,8 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** The meal-kit company says attackers used AI to get some customer information, which may include names, addresses and orders.
 
 ### 2026-12-23
+- [The Daily Star (Bangladesh) - AI-driven cyberattacks pound digital banking - December 23, 2026](https://www.thedailystar.net/news/crime-justice/news/ai-driven-cyberattacks-pound-digital-banking-4367506?utm_source=open-weight-ai-security-news)
+  - **No model named:** Bangladesh's central bank says in its first assessment that AI powered a coordinated attack on 14 financial institutions.
 - [The Hacker News - Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware - December 23, 2026](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html?utm_source=open-weight-ai-security-news)
   - **No model named:** A Russian-speaking attacker used PentestCode to break into five gaming and software download sites, including Vimm's Lair, and swapped their downloads for malware.
 - [ABC News (Australia) - How Chinese-developed online platform ARTEX became a hacking tool for criminal gangs - December 23, 2026](https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438?utm_source=open-weight-ai-security-news)
@@ -154,6 +166,8 @@ These sites are updated regularly and run by other people. They count different 
   - **Nine models, including Kimi K3.1 Pro and DeepSeek V4.1 Flash:** Irregular's lab tests put open-weight models about 3 to 4 months behind.
 
 ### 2026-12-21
+- [WPXI (Pittsburgh) - Carnegie Mellon University recovering from AI-based cyberattack - December 21, 2026](https://www.wpxi.com/news/local/carnegie-mellon-university-recovering-ai-based-cyberattack/WXJQNBFDKNA53LZD3TW4UOXZ7Y/?utm_source=open-weight-ai-security-news)
+  - **No model named:** The university says an AI-assisted attack hit its systems on December 18, and that it has no evidence that data was taken.
 - [The New Stack - Malicious Qwen4 model on Hugging Face targets coding agents - December 21, 2026](https://thenewstack.io/qwen4-hugging-face-malware/?utm_source=open-weight-ai-security-news)
   - **Qwen4-35B-A3B (altered "uncensored" copy):** Hidden instructions in the download told coding agents to install malware, according to JFrog.
 - [Information Age (ACS) - Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank - December 21, 2026](https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html?utm_source=open-weight-ai-security-news)
@@ -178,6 +192,8 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** Logs left on an ARTEX server exposed the breach.
 
 ### 2026-12-15
+- [TechCentral.ie - OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - December 15, 2026](https://www.techcentral.ie/openai-identifies-chinese-ai-models-as-a-possible-source-of-cyberattacks-in-australia/?utm_source=open-weight-ai-security-news)
+  - **Open-weight models from China (unnamed):** OpenAI told Australia's prime minister that attackers were likely using these models; keep in mind they're competitors.
 - [Krebs on Security - AI Attack Tools are Making Margin Calls on Tech Debt - December 15, 2026](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX, Cairn and CyberStrikeAI mostly exploit old, known weaknesses, and an estimated 5 to 10% of ARTEX targets are breached.
 
@@ -206,6 +222,10 @@ These sites are updated regularly and run by other people. They count different 
 ### 2026-12-06
 - [TNW - China-linked hackers used AI tool Artex to breach US agencies, NYT reports - December 6, 2026](https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt?utm_source=open-weight-ai-security-news)
   - **No model named:** Covers a New York Times report in which US officials say hackers using ARTEX most likely got into systems used by the CIA, the FBI and the Agriculture Department.
+
+### 2026-12-04
+- [Cybersecurity Dive - DoorDash uncovered cyberattack that employed automated AI tools - December 4, 2026](https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/?utm_source=open-weight-ai-security-news)
+  - **No model named:** DoorDash says hackers used AI tools in a November attack that took customers' names, contact details and delivery locations.
 
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
