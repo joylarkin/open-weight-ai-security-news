@@ -204,6 +204,8 @@ Status as of December 27, 2026.
   - **DeepSeek V4.1 Flash, Qwen4 Max:** The best at breaking in during a lab test.
 - [The Straits Times - Singapore's Cyber Security Agency raises threat alert level, calls for reinforcing of cyberdefences - December 23, 2026](https://www.straitstimes.com/singapore/csa-tells-singapore-leaders-to-shore-up-cyberdefences-now-as-it-raises-alert-threat-level?utm_source=open-weight-ai-security-news)
   - **No model named:** Singapore raised its national cyber alert level after a surge in attacks likely fueled by AI, and told leaders to fix weak spots now.
+- [CommonWealth Magazine - Taiwan Becomes a Proving Ground for Autonomous AI Cyberattacks, With Its Chip Sector Now the Top Target - December 23, 2026](https://english.cw.com.tw/article/article.action?id=5220&utm_source=open-weight-ai-security-news)
+  - **No model named:** Calls the open-source release of ARTEX in July the turning point, with attacks fully automated by September. Hardware and chip companies are now Taiwan's most-attacked industry.
 
 ### 2026-12-22
 - [Tproger (Russia) - F6: 11 APT-групп применяли ИИ в атаках на Россию и СНГ в 2026 году - December 22, 2026](https://tproger.ru/news/f6-naschitala-11-apt-grupp-primenyavwih-ii-v-atakah-na-rossiyu-i-s?utm_source=open-weight-ai-security-news)
@@ -256,6 +258,8 @@ Status as of December 27, 2026.
 ### 2026-12-13
 - [Lowyat.NET - NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack - December 13, 2026](https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron?utm_source=open-weight-ai-security-news)
   - **No model named:** After a cyberattack on Petron Malaysia's fuel card system, the country's cyber agency warned that attackers are using AI to strike faster and at larger scale.
+- [Liberty Times (Taiwan) - 林宜敬：微軟公布漏洞後48小時內 台灣至少60個政府網站遭AI攻擊 - December 13, 2026](https://ai.ltn.com.tw/article/breakingnews/5671744?utm_source=open-weight-ai-security-news)
+  - **No model named:** Taiwan's digital minister says hackers used ARTEX and similar tools to attack at least 60 government websites within 48 hours of Microsoft disclosing a serious ASP.NET flaw.
 
 ### 2026-12-10
 - [Forbes - Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks - December 10, 2026](https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/?utm_source=open-weight-ai-security-news)
