@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **330+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **340+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -49,6 +49,8 @@ A collection of global government warnings, news articles and vendor reports abo
   - **No model named:** Finland has seen a few break-ins where attackers used AI agents, and describes ARTEX as a tool many attackers use.
 - [ASD (Australia) - Recent experiences of AI-enabled offensive security tools - December 3, 2026](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools?utm_source=open-weight-ai-security-news)
   - **No model named:** In one case, an attacker took over two connected organizations' networks within minutes. ARTEX is the example tool.
+- [NICS (Taiwan) - AI工具加速掃描與漏洞利用，資安院籲企業縮減對外攻擊面、加快漏洞修補 - December 3, 2026](https://www.nics.nat.gov.tw/latest_news/announcements/News/81b50c09-1986-43c8-8f80-18c3bd1ef98d/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Says attackers have used AI tools since mid-2026 to scan and attack agencies and companies without picking targets first.
 - [CISA - Defending Against Malicious Use of Agentic Offensive Frameworks - November 30, 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks?utm_source=open-weight-ai-security-news)
   - **No model named:** Warns about ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI.
 - [SIS (Portugal) - Alerta de ciberameaça de IA - November 30, 2026](https://sis.sirp.pt/alerta-de-ciberameaca-de-ia/?utm_source=open-weight-ai-security-news)
@@ -503,6 +505,8 @@ Status as of December 27, 2026.
   - **No model named:** Attackers had an ARTEX-style setup running about four and a half hours after the first attack on NemesIIS, a flaw in Microsoft web servers.
 - [TrendAI - Mapping the Dark Forest: A Cross-Framework Analysis of Agentic Offensive Frameworks - December 10, 2026](https://www.trendaisecurity.com/en/resources-insights/research/mapping-the-dark-forest-a-cross-framework-analysis-of-agentic-offensive-frameworks?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Compares nine AI attack tools and how much criminals talk about them. The tools rely on techniques that have been known since 2017 or earlier, and can run on open-weight models.
+- [TrendAI - Tracking ARTEX: What Threat Actors Targeted at Japanese Companies—Stolen Data and the Role of AI Revealed by Comparing Two Servers - December 10, 2026](https://www.trendaisecurity.com/en/resources-insights/research/tracking-artex-targeting-japan?utm_source=open-weight-ai-security-news)
+  - **No model named:** One of two attacker servers with traces of ARTEX held about 136,000 emails from at least three Japanese companies. It's unclear whether AI was used to steal them.
 - [Zscaler - China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack - December 9, 2026](https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack?utm_source=open-weight-ai-security-news)
   - **DeepSeek-Flash-Cyber (not publicly available):** Cairn was used against 50+ organizations, mainly in Taiwan and Southeast Asia.
 - [ReliaQuest - Why AI Pen-Testing Tool ARTEX Leaves a Huntable Naming Pattern - December 9, 2026](https://reliaquest.com/threat-research/threat-report/why-ai-pen-testing-tool-artex-leaves-a-huntable-naming-pattern/?utm_source=open-weight-ai-security-news)
@@ -537,6 +541,8 @@ Status as of December 27, 2026.
   - **DeepSeek-V4-Flash, GPT-4o-mini, GPT-5-mini:** All three were offered on the ARTEX server behind attacks on about 100 organizations.
 - [Have I Been Squatted - Inside the ARTEX threat actor targeting Japan and China's public sector - December 2, 2026](https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Flash, DeepSeek V4.1 Flash:** One Chinese-speaking attacker ran them alongside ARTEX to probe Japanese and Nigerian government sites and Chinese universities.
+- [TrendAI - Inside a Modified CyberStrikeAI: 44 AI Agents and Expanded Attack Capabilities - December 2, 2026](https://www.trendaisecurity.com/en/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities?utm_source=open-weight-ai-security-news)
+  - **No model named:** Takes apart an altered version of CyberStrikeAI, found on an attacker's server, that can split work among 44 kinds of AI agents.
 - [Okta - Analyzing how attackers use agentic offensive frameworks - December 1, 2026](https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, plus abliterated DeepSeek v4.1 Flash and GLM 5.3:** Found in attackers' settings, which may not match what actually ran.
 - [Microsoft - Threat actors use AI-assisted framework to target Linux systems - December 1, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/?utm_source=open-weight-ai-security-news)
