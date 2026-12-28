@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **340+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **360+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -33,6 +33,8 @@ A collection of global government warnings, news articles and vendor reports abo
   - **DeepSeek:** The Czech agency says attackers often connect ARTEX to cheaper Chinese models, mainly DeepSeek's.
 - [Swiss NCSC - AI agents are changing the cyberthreat situation: NCSC urges companies to act swiftly - December 16, 2026](https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk?utm_source=open-weight-ai-security-news)
   - **No model named:** Reports 1,000+ AI-agent incidents and 17 Swiss companies notified.
+- [Open Government Products (Singapore) - Parking.sg security incident: How did it actually happen? - December 15, 2026](https://opengovsg.substack.com/p/parkingsg-security-incident-how-did?r=1uqvhq&utm_source=open-weight-ai-security-news)
+  - **No model named:** An attacker using ARTEX got into the parking app's staff portal and took 47,820 parking records, including license plate numbers.
 - [CNCS (Portugal) - ARTEX e ferramentas derivadas: ataques autónomos com IA - December 14, 2026](https://www.cncs.gov.pt/docs/orientacao-tecnica-cncs-artex.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash:** Portugal says ARTEX connects mainly to this model, and counted about 40 ARTEX incidents in the country by early December.
 - [JPCERT/CC (Japan) - Challenges in Developing a Long-Term Response to AI-Assisted Cyber Attacks: Lessons from Tracking Attack Infrastructure - December 14, 2026](https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html?utm_source=open-weight-ai-security-news)
@@ -98,6 +100,8 @@ These sites are updated regularly and run by other people. They count different 
   - **Catalog of AI attacks:** Can be filtered by attack tool, including ARTEX, Cairn, CyberStrikeAI and PentAGI. Some entries are research demos, not real attacks.
 - [AI Hacking Incidents](https://hackingincidents.ai/?utm_source=open-weight-ai-security-news)
   - **List of reported attacks:** Grades each one by how strong the evidence is that attackers used AI.
+- [AI Hacking Incidents (Frank Ully)](https://www.ully.com/en/ai-hacking-incidents/?utm_source=open-weight-ai-security-news)
+  - **Timeline of real attacks:** Lists cases where a source says AI did part of the work, and can be searched by model or attack tool. Entries are written with AI agents and proofread by a person.
 
 ---
 
@@ -109,7 +113,7 @@ Status as of December 27, 2026.
 
 | Law or proposal | Where | Status | What it does or would do |
 |---|---|---|---|
-| [Artificial Intelligence Law (draft)](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) | China | First review began December 28, 2026; full text not found | Set tiered oversight, special rules for "key AI," and legal liability for failing safety duties |
+| [Artificial Intelligence Law (draft)](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) | China | First review began December 28, 2026; 81 articles; full text not found | Set tiered oversight, special rules for "key AI," and legal liability for failing safety duties, creating security risks or compromising AI systems |
 | AI regulation consultation paper | India | Open for comment until January 31, 2027 | Asks whether AI models should pass safety tests before release, and how to prepare for AI-enabled cyberattacks |
 | [Open Source AI Leadership Act (S. 5896)](https://www.congress.gov/bill/119th-congress/senate-bill/5896) | US | Introduced in the Senate December 10, 2026 | Promote US open models and publish the risks of Chinese and other foreign-adversary ones |
 | [TRACE Act (H.R. 11301)](https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.xml) | US | Introduced December 9, 2026; in committee | Make sites like Hugging Face and GitHub record who uploads or downloads certain AI models and hacking tools from foreign adversaries |
@@ -166,6 +170,8 @@ Status as of December 27, 2026.
   - **No model named:** Hackers used AI tools to break into accounts at more than 50 Chinese payment firms, and at least one company lost millions of yuan.
 - [The Express Tribune - Banks face surge in cyberattacks powered by artificial intelligence: Report - December 26, 2026](https://tribune.com.pk/story/2647492/banks-face-surge-in-cyberattacks-powered-by-artificial-intelligence-report?utm_source=open-weight-ai-security-news)
   - **No open model named:** Relays the Financial Times on AI-assisted attacks against banks, including ARTEX in South Korea.
+- [The Next Web - Reid Hoffman blames open-weight AI for a coming ‘cybersecurity apocalypse’ - December 26, 2026](https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai?utm_source=open-weight-ai-security-news)
+  - **Open-weight models in general:** The LinkedIn co-founder says it has already started, and warns about copies with their safety training removed.
 
 ### 2026-12-25
 - [Kashmir Life (India) - Video: AI-Assisted Cyberattacks Drain Rs 132 Cr from Government Accounts in India; Banks Asked To Stay Guarded - December 25, 2026](https://kashmirlife.net/video-ai-assisted-cyberattacks-drain-rs-132-cr-from-government-accounts-in-india-banks-asked-to-stay-guarded-467046/?utm_source=open-weight-ai-security-news)
@@ -216,6 +222,8 @@ Status as of December 27, 2026.
   - **DeepSeek V4.1 Flash:** Ranked first in a lab hacking test, ahead of Qwen4 Max.
 - [Help Net Security - Open-weight AI models are just a few months behind the best closed ones at hacking - December 22, 2026](https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/?utm_source=open-weight-ai-security-news)
   - **Nine models, including Kimi K3.1 Pro and DeepSeek V4.1 Flash:** Irregular's lab tests put open-weight models about 3 to 4 months behind.
+- [CyberScoop - Ivanti takes ITSM cloud offline after automated attack using AI tools - December 22, 2026](https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Ivanti shut down a cloud service after an ARTEX attack exposed customers' credentials.
 
 ### 2026-12-21
 - [WPXI (Pittsburgh) - Carnegie Mellon University recovering from AI-based cyberattack - December 21, 2026](https://www.wpxi.com/news/local/carnegie-mellon-university-recovering-ai-based-cyberattack/WXJQNBFDKNA53LZD3TW4UOXZ7Y/?utm_source=open-weight-ai-security-news)
@@ -224,6 +232,8 @@ Status as of December 27, 2026.
   - **Qwen4-35B-A3B (altered "uncensored" copy):** Hidden instructions in the download told coding agents to install malware, according to JFrog.
 - [Information Age (ACS) - Latest attacks: Home Affairs, Kmart, Officeworks, Aldi, AMP Bank - December 21, 2026](https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Australia's recent wave of attacks is believed to be linked to ARTEX, and the cyber minister expects more over the summer.
+- [Buffalo Toronto Public Media - Poloncarz: Erie County subjected to AI cyberattack over weekend, significant damage avoided - December 21, 2026](https://www.btpm.org/local/2026-12-21/poloncarz-erie-county-subjected-to-cyberattack-over-weekend-significant-damage-avoided?utm_source=open-weight-ai-security-news)
+  - **No model named:** The New York county says an AI bot, not a person, reached about 20 of its servers.
 
 ### 2026-12-20
 - [SiliconReport - AI tool Artex is now a primary attack weapon, WSJ reports - December 20, 2026](https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports?utm_source=open-weight-ai-security-news)
@@ -246,6 +256,11 @@ Status as of December 27, 2026.
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Logs left on an ARTEX server exposed the breach.
+
+### 2026-12-16
+
+- [Help Net Security - Allstate blames AI-driven cyberattacks for widespread system outages - December 16, 2026](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/?utm_source=open-weight-ai-security-news)
+  - **No model named:** The insurer says AI-driven attacks that began in November led it to take systems offline.
 
 ### 2026-12-15
 - [TechCentral.ie - OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - December 15, 2026](https://www.techcentral.ie/openai-identifies-chinese-ai-models-as-a-possible-source-of-cyberattacks-in-australia/?utm_source=open-weight-ai-security-news)
@@ -312,6 +327,13 @@ Status as of December 27, 2026.
 ### 2026-11-30
 - [Expert Insights - Exposed Server Shows a Rhysida Affiliate Working Alongside an AI Coding Agent - November 30, 2026](https://expertinsights.com/news/rhysida-affiliate-ai-coding-agent?utm_source=open-weight-ai-security-news)
   - **No model named:** A Rhysida ransomware affiliate used the open-source agent OpenCode for reconnaissance and tool building.
+- [IANS (India) - Gujarat Police bust pan-India cyber fraud racket - November 30, 2026](https://ianslive.in/two-brothers-200-fake-apks-and-1092-victims-gujarat-police-bust-pan-india-cyber-fraud-racket--20261130193156?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** Indian police say a 19-year-old used it to help build fake bill-payment apps that let fraudsters take money from victims' bank accounts.
+
+### 2026-11-29
+
+- [Billionaires.Africa - Bill Gates warns open-source AI can break bank and hospital software - November 29, 2026](https://www.billionaires.africa/2026/11/29/bill-gates-warns-open-source-ai-can-break-bank-and-hospital-software/?utm_source=open-weight-ai-security-news)
+  - **Open-weight models in general:** Gates expects a dramatic increase in attacks and says securing the software could take about five years.
 
 ### 2026-11-27
 - [Techzine - ARTEX: the extraordinarily ordinary AI accomplice for attackers - November 27, 2026](https://www.techzine.com/blogs/security/146107/artex-the-ertaordinarily-ordinary-ai-accomplice-for-attackers/?utm_source=open-weight-ai-security-news)
@@ -320,6 +342,11 @@ Status as of December 27, 2026.
 ### 2026-11-25
 - [Security Affairs - Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations - November 25, 2026](https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX and CyberStrikeAI were used on Swiss targets, including critical infrastructure.
+
+### 2026-11-24
+
+- [elDiario.es (Spain) - Un ciberataque con IA a Quirónsalud roba correos de pacientes de la sanidad pública - November 24, 2026](https://www.eldiario.es/tecnologia/ciberataque-ia-quironsalud-roba-correos-pacientes-sanidad-publica_1_13689349.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** The hospital group says ARTEX was used in an attack that stole patients' email addresses.
 
 ### 2026-11-23
 - [The Hacker News - AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms - November 23, 2026](https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html?utm_source=open-weight-ai-security-news)
@@ -334,6 +361,11 @@ Status as of December 27, 2026.
 ### 2026-11-16
 - [Security Affairs - Google GTIG Warns AI Agents Automate Exploits, Steal Credentials and Scale Cybercrime - November 16, 2026](https://securityaffairs.com/203260/hacking/google-gtig-warns-ai-agents-automate-exploits-steal-credentials-and-scale-cybercrime.html?utm_source=open-weight-ai-security-news)
   - **No open-weight model named:** Google saw Cairn and PentAGI used in real attacks.
+
+### 2026-11-12
+
+- [Boursorama (France) - Arkéa : le président décrit une cyberattaque "inédite en termes de sophistication" et de "technicité" - November 12, 2026](https://www.boursorama.com/actualite-economique/actualites/arkea-le-president-decrit-une-cyberattaque-inedite-en-termes-de-sophistication-et-de-technicite-dc80c8822f39cc7b50ca81f0c601b730?utm_source=open-weight-ai-security-news)
+  - **No model named:** The bank's president says advanced AI very probably helped in the theft from its own account.
 
 ### 2026-11-11
 - [Transformer - Hugging Face appears to be hosting a load of models that could be used for cyber attacks - November 11, 2026](https://www.transformernews.ai/p/hugging-face-appears-to-be-hosting?r=1uqvhq&utm_source=open-weight-ai-security-news)
@@ -350,6 +382,11 @@ Status as of December 27, 2026.
 ### 2026-11-05
 - [Infosecurity Magazine - India Warns of New AI-Driven Cyber-Attacks Targeting Financial Sector - November 5, 2026](https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/?utm_source=open-weight-ai-security-news)
   - **No model named:** India says a group called CRAFTY FALCON uses ARTEX, PentAGI, Cairn and CyberStrikeAI against finance companies.
+
+### 2026-11-04
+
+- [Estadão (Brazil) - Operação criminosa atinge mais de 40 instituições financeiras no Brasil - November 4, 2026](https://www.estadao.com.br/tecmundo/ciberseguranca/open-ledger-operacao-criminosa-atinge-mais-de-40-instituicoes-financeiras-no-brasil/?utm_source=open-weight-ai-security-news)
+  - **Kimi Code:** A criminal group used this AI agent for most of the work in attacks on at least 40 Brazilian financial institutions and other organizations.
 
 ### 2026-10-29
 - [Khaleej Times (Reuters) - Chinese AI model carries out complex cyberattacks in controlled tests, researchers say - October 29, 2026](https://www.khaleejtimes.com/business/chinese-ai-model-carries-out-complex-cyberattacks-in-controlled-tests-researchers-say-2?utm_source=open-weight-ai-security-news)
@@ -381,6 +418,11 @@ Status as of December 27, 2026.
 - [XenoSpectrum - オープンウェイトAIはサイバー攻撃をどこまで変えた？27社侵害と日本の漏えいを検証 - October 7, 2026](https://xenospectrum.com/open-weight-ai-japan-breach-cause/?utm_source=open-weight-ai-security-news)
   - **GLM-5.2, DeepSeek V4 Pro:** Japanese analysis of how far open-weight models have changed cyberattacks.
 
+### 2026-09-28
+
+- [Byline Network (South Korea) - “국내 금융사 대상 AI 에이전트 활용 공격 현실화…‘CEO·이사회’, AI 위협 대응 나서야” - September 28, 2026](https://byline.network/2026/09/28-663/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** South Korea's Financial Security Institute says an attacker used a DeepSeek agent against about 300 financial companies.
+
 ### 2026-09-17
 - [Unchained - Chainalysis Says State Hackers Now Write Half of the Malware Hidden on Blockchains - September 17, 2026](https://unchainedcrypto.com/chainalysis-says-state-hackers-now-write-half-of-the-malware-hidden-on-blockchains/?utm_source=open-weight-ai-security-news)
   - **Kimi K2, Qwen3-Coder:** Chainalysis ties the rise to their release, but that's based on timing, not proof.
@@ -407,8 +449,16 @@ Status as of December 27, 2026.
 
 ## Security Vendor Reports and Research
 
+- [Group-IB - CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours - December 28, 2026](https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/?utm_source=open-weight-ai-security-news)
+  - **GLM-5.3, Qwen3-Coder:** One attacker used the open-source PentestCode agent, switching from Qwen to GLM just before launch, and logged access to 37 systems, including government and financial ones.
+- [Agentic IR - How a threat actor used CyberStrikeAI to commit financial fraud, Part 2 - December 27, 2026](https://agenticir.si/100daysofaofs/day-5?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** An attacker ran CyberStrikeAI on it to break into gambling sites, and it pushed one account to 152 million yuan in credit.
 - [Hudson Rock - How Infostealer Credentials Fuel ARTEX Attacks - December 25, 2026](https://www.infostealers.com/article/how-infostealer-credentials-fuel-artex-attacks/?utm_source=open-weight-ai-security-news)
   - **No model named:** Two exposed servers show ARTEX being used to test stolen passwords, with logins working across 344 email domains.
+- [BI.ZONE (Russia) - Как злоумышленники используют ИИ в атаках на российские компании - December 25, 2026](https://bi.zone/expertise/blog/kak-zloumyshlenniki-ispolzuyut-ii-v-atakakh-na-rossiyskie-kompanii/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Attackers used Cairn to break into a Russian company and redirect payouts to their crypto wallets, and later used ARTEX against many others.
+- [Oasis Security - Evidence of FileMaker Server Exploitation at a U.S. Federal Agency and Separate AI-Assisted Reconnaissance - December 24, 2026](https://oasis-security.io/blog/AI-Assisted-Vulnerability-Research-and-FileMaker-Server-Exploitation-at-a-US-Federal-Agency?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4.1 Flash:** An AI agent on this model scouted a telecom company from a server that also held signs of a break-in at a US federal agency.
 - [SOCRadar - ARTEX Agents Against U.S. Government Networks - December 23, 2026](https://socradar.io/research/artex-agents-us-government-networks/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, in one of five campaigns:** The original report on ARTEX agents attacking or probing 51 US government organizations.
 - [Microsoft - Behind the prompts: What agentic attackers' own conversations reveal - December 23, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/?utm_source=open-weight-ai-security-news)
@@ -435,6 +485,8 @@ Status as of December 27, 2026.
   - **No model named:** Lessons from a break-in at an internet provider linked to CyberStrikeAI.
 - [Acronis - Cinnabar Starling: An AI-augmented intrusion campaign targeting U.S. policy organizations - December 21, 2026](https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Flash:** Attackers aimed CyberStrikeAI and Xalgorix at more than 160 web domains, including US trade policy groups and Taiwan-focused institutes. DeepSeek ran Xalgorix and a separate system that hunted for new software flaws.
+- [Forescout - Behind NemesIIS: Analysis of Attacker Arsenal Targeting IIS and Portainer - December 21, 2026](https://www.forescout.com/blog/behind-nemesiis-analysis-of-attacker-arsenal-targeting-iis-and-portainer/?utm_source=open-weight-ai-security-news)
+  - **GLM:** Attackers used it with an ARTEX-based setup aimed at Kosovo government systems.
 - [Rohit Tamma - What Happens When Hackers Own the Model? The Rise of Open-Weight AI - December 20, 2026](https://rohittamma.substack.com/p/what-happens-when-hackers-own-the?r=1uqvhq&utm_source=open-weight-ai-security-news)
   - **Kimi K3.1 Pro, abliterated Llama 3.3 70B:** An explainer on why open-weight models appeal to attackers.
 - [Lupovis - An AI agent lost its foothold and left a ransomware detonation waiting as a cron job - December 19, 2026](https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron?utm_source=open-weight-ai-security-news)
@@ -443,6 +495,8 @@ Status as of December 27, 2026.
   - **No model named:** An ARTEX console spent 19 hours attacking a decoy VPN gateway. It sent 1,593 requests and checked for 137 different products, but never tried to guess a password.
 - [Lupovis - How forty AI agents took a food multinational apart: the method, the exploits and the evasion, from the operator's own files - December 19, 2026](https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown?utm_source=open-weight-ai-security-news)
   - **No model named:** An attacker used HexStrike and forty AI agents against one of the world's largest food and drink companies and, by the attacker's own count, took about 37 GB of data.
+- [Compiler Explorer - Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19 - December 19, 2026](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** Attackers broke into the coding site and set up a costly GPU server there, apparently to run this model for another scheme.
 - [Datadog - Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507) - December 18, 2026](https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/?utm_source=open-weight-ai-security-news)
   - **GLM-5.3:** Lab test: researchers used it to build a working exploit for this Oracle bug for under $25.
 - [M&NTIS - AI Attacker vs AI Defender: Pi Against Pi in a M&NTIS Lab - December 18, 2026](https://mantis-platform.io/blog/mantis-bench-ai-duel.html?utm_source=open-weight-ai-security-news)
@@ -453,6 +507,8 @@ Status as of December 27, 2026.
   - **No model named:** A group likely aligned with China used ARTEX against US chip and media companies.
 - [Zscaler - ThreatLabz 2026 Mobile Report: How AI Is Reshaping Android Malware - December 17, 2026](https://www.zscaler.com/blogs/security-research/threatlabz-2026-mobile-report-how-ai-reshaping-android-malware?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Pro, Kimi K2.7, GLM 4.7, Grok 4.6:** The BTMOB Android malware names these models in its code and appears to reach them through the attacker's Hermes subscription.
+- [Security Joes - Linking a Russian-Speaking ARTEX Operator To Targeted Swiss Critical Infrastructure Attacks - December 17, 2026](https://securityjoes.com/blog/linking-a-russian-speaking-artex-operator-to-targeted-swiss-critical-infrastructure-attacks?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** An exposed ARTEX server held a Russian-speaking operator's plans to take over customer accounts at a Swiss telecom and a cloud provider, and a workflow using this model.
 - [Okta - Gift card fraud actors use agents to probe for API misconfigurations - December 16, 2026](https://www.okta.com/blog/threat-intelligence/ai-agent-led-attack-probed-api-misconfigurations/?utm_source=open-weight-ai-security-news)
   - **A DeepSeek-based model:** ARTEX probed a retailer's gift card system but found no valid cards.
 - [Hunt.io - Hunting Known and Unknown Agentic Offensive Frameworks: A Practical Field Guide - December 16, 2026](https://hunt.io/blog/hunting-ai-offensive-frameworks?utm_source=open-weight-ai-security-news)
@@ -469,6 +525,8 @@ Status as of December 27, 2026.
   - **DeepSeek, uncensored open-weight model:** DeepSeek ran the attacker's ARTEX, and the uncensored model ran a separate ransomware tool aimed at 74+ organizations.
 - [Unit 42 Palo Alto Networks - ARTEX Agentic Offensive Framework (AOF) Use Tied to CL-CRI-1331 (Inception Extortion Brand) - December 15, 2026](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt?utm_source=open-weight-ai-security-news)
   - **No model named:** ARTEX turned up in an extortion case tied to Inception, a brand linked to The Com.
+- [Frank Ully - Cyberattacks using AI agents: what a thousand cases show - December 15, 2026](https://www.ully.com/en/blog/ai-agent-cyberattacks/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek, GLM, Kimi:** In late 2026, cases that name a model name Chinese open-weight models like these more often than Western ones.
 - [Silent Push - Cairn AI Agent Campaign Targets Cloud Credentials - December 14, 2026](https://www.silentpush.com/blog/cairn-ai-agent-campaign-cloud-credentials/?utm_source=open-weight-ai-security-news)
   - **No model named:** A Cairn agent went after Perplexity and two other companies for Amazon Bedrock access.
 - [Qurium - Qurium exposes and disarms AI-powered cyberattack system - December 14, 2026](https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system?utm_source=open-weight-ai-security-news)
@@ -537,6 +595,10 @@ Status as of December 27, 2026.
   - **GLM-5.3-Flash, DeepSeek-V4-Flash:** Together they handled 94% of model calls in one ARTEX campaign against universities.
 - [Arkose Labs - Cairn: The Weaponized AI Agent That Never Wears the Same Disguise Twice - December 3, 2026](https://www.arkoselabs.com/cairn-threat-dossier?utm_source=open-weight-ai-security-news)
   - **No model named:** An attacker using Cairn went through three generations of tooling in under a day while working customers' sign-up and login pages.
+- [Cypho - 104 Companies Breached, 506 Organizations Exposed, $1.3M Drained: How Autonomous AI Agents Are Hijacking Payment Rails - December 3, 2026](https://cypho.io/blogs/104-compromised-companies-506-affected-inside-autonomous-ai-operations?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4.1 Flash, GLM-4.7 Flash:** Attackers running ARTEX and Hermes, some on versions with the refusals removed, broke into payment companies and online stores.
+- [Full Check Security - Thirteen open CAIRN consoles, three live attacks in progress, and an autonomous AI agent that broke its operator's own OPSEC rule - December 3, 2026](https://fullchecksecurity.com/posts/cairn-open-consoles-live-attacks-autonomous-hacking/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4 Pro:** Exposed Cairn consoles showed three attacks under way, at least one of them using this model.
 - [Sophos - Access granted: Backstage at an ARTEX financial campaign - December 2, 2026](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign?utm_source=open-weight-ai-security-news)
   - **DeepSeek-V4-Flash, GPT-4o-mini, GPT-5-mini:** All three were offered on the ARTEX server behind attacks on about 100 organizations.
 - [Have I Been Squatted - Inside the ARTEX threat actor targeting Japan and China's public sector - December 2, 2026](https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector?utm_source=open-weight-ai-security-news)
@@ -637,6 +699,10 @@ Status as of December 27, 2026.
   - **No model named:** Files leaked by KimJEN, a hacker who targets South Korean universities, show signs that ARTEX was used, though KimJEN denied it.
 - [Varonis - Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models - November 17, 2026](https://www.varonis.com/blog/themailer-ai-phishing-kit?utm_source=open-weight-ai-security-news)
   - **DeepSeek, Mistral, Claude, ChatGPT, Grok, Gemini:** TheMailer, a phishing kit advertised for $3,000 to $6,000, lets buyers pick any of these to write scam emails and rewrite them until they get past spam filters.
+- [Global Intelligence Laboratory - The SSRF harness builder, now with code execution: an agent-driven operator running a DNS rebinding lab and a bash beacon - November 17, 2026](https://gil.consulting/intel/reports/ai-agent-ssrf-dns-rebinding-operator-profile?utm_source=open-weight-ai-security-news)
+  - **MiMo V2.5 Pro:** An attacker using the Hermes agent on this Xiaomi model ran code on a server in China.
+- [Wiz - Microsoft agent-framework Compromised: Credential Stealer Targets Azure and CI Pipelines - November 17, 2026](https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi?utm_source=open-weight-ai-security-news)
+  - **GLM:** An attacker used Cairn to publish a password-stealing version of a Microsoft AI package; Wiz found signs it ran on a GLM model.
 - [Google - GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - November 16, 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Google has seen several groups use open-source AI attack tools, including ARTEX, Cairn and PentAGI. It says CyberStrikeAI can run on commercial or open-weight models.
 - [PenTestIT - AI Pentesting Frameworks: Abuse, Lineage, Fingerprints - November 14, 2026](https://pentestit.com/ai-pentesting-frameworks-abuse-lineage-fingerprints/?utm_source=open-weight-ai-security-news)
@@ -739,6 +805,8 @@ Status as of December 27, 2026.
   - **Uncensored and abliterated models, not named:** Part of a ransomware operator's AI coding setup, which had about 150 models to choose from.
 - [TrendAI - Not Only ARTEX: The Different Levels AI is Used in Attacks Targeting Japan - October 27, 2026](https://www.trendaisecurity.com/en-us/resources-insights/research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan?utm_source=open-weight-ai-security-news)
   - **No model named:** CyberStrikeAI was used against at least 19 organizations, at least 16 of them in Japan.
+- [C2 Hunters Research - How an AI Agent Ran a 32-Day Ransomware Campaign From One Markdown File - October 27, 2026](https://c2huntersresearch.com/blog/2026-10/operation-hades/?utm_source=open-weight-ai-security-news)
+  - **Kimi Code:** A Russian-speaking attacker had this Moonshot AI agent run a ransomware campaign that hit an internet provider and encrypted dozens of servers.
 - [Huntress - AI, Scripts, Operator - Inside the ConnectWise Attack - October 26, 2026](https://www.huntress.com/blog/connectwise-attack-ai?utm_source=open-weight-ai-security-news)
   - **No model confirmed:** Covers the ConnectWise attack that Microsoft tied to ARTEX.
 - [Flare - Who Pays When AI Makes Cybercrime Cheaper? Inside the New Economics of Ransomware and Extortion - October 26, 2026](https://flare.io/learn/resources/blog/ai-cybercrime-economics-ransomware-extortion?utm_source=open-weight-ai-security-news)
