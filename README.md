@@ -156,6 +156,8 @@ Status as of December 27, 2026.
   - **No model named:** The Florida hospital system says it was attacked with ARTEX and shut down some systems on December 20, leaving staff to work on paper. It believes the attack is contained.
 - [ETNews - 전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아 - December 27, 2026](https://www.etnews.com/20261227000054?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** In tests with ARTEX by the Korean security firm Logpresso, DeepSeek broke in well at the lowest cost and had looser guardrails than the other models tested.
+- [CNA (Taiwan) - AI駭客掀數位大疫 企業「清零」無望、危機中練出資安韌性 - December 27, 2026](https://www.cna.com.tw/news/afe/202612270028.aspx?utm_source=open-weight-ai-security-news)
+  - **No model named:** Taiwan's listed companies reported 171 security incidents by December 20, up from about 74 in all of 2025. The article says ARTEX made the wave of attacks much worse.
 
 ### 2026-12-26
 - [Caixin (China) - 黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元 - December 26, 2026](https://finance.caixin.com/2026-12-26/102519369.html?utm_source=open-weight-ai-security-news)
@@ -282,6 +284,8 @@ Status as of December 27, 2026.
   - **No model named:** DoorDash says hackers used AI tools in a November attack that took customers' names, contact details and delivery locations.
 - [India Today - DeepSeek may stop giving away its smartest AI models for free over cyberattack fears - December 4, 2026](https://www.indiatoday.in/technology/news/story/deepseek-ai-model-download-restrictions-cyberattack-safety-policy-3053592-2026-12-04?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** A new company policy could stop public downloads of future models that pose serious risks, including helping with cyberattacks.
+- [Business Today (Taiwan) - 連中華電信非核心設施都被駭…AI助攻駭客到處竄，中國開源模型滲透率大增、資安風險更高：小心助手變間諜 - December 4, 2026](https://tw.news.yahoo.com/%E9%80%A3%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E9%9D%9E%E6%A0%B8%E5%BF%83%E8%A8%AD%E6%96%BD%E9%83%BD%E8%A2%AB%E9%A7%AD-ai%E5%8A%A9%E6%94%BB%E9%A7%AD%E5%AE%A2%E5%88%B0%E8%99%95%E7%AB%84-%E4%B8%AD%E5%9C%8B%E9%96%8B%E6%BA%90%E6%A8%A1%E5%9E%8B%E6%BB%B2%E9%80%8F%E7%8E%87%E5%A4%A7%E5%A2%9E-%E8%B3%87%E5%AE%89%E9%A2%A8%E9%9A%AA%E6%9B%B4%E9%AB%98-%E5%B0%8F%E5%BF%83%E5%8A%A9%E6%89%8B%E8%AE%8A%E9%96%93%E8%AB%9C-060002412.html?utm_source=open-weight-ai-security-news)
+  - **Open-weight models in general:** TeamT5 warns that hackers could hide malicious instructions in downloadable models. The article also says hackers used AI against Chunghwa Telecom, where about 46,000 old prize-draw records may have been taken.
 
 ### 2026-12-03
 - [Reuters - China's DeepSeek sets limits on open-source models as global AI safety fears mount - December 3, 2026](https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966?utm_source=open-weight-ai-security-news)
@@ -330,6 +334,8 @@ Status as of December 27, 2026.
   - **Uncensored GLM-5.3, Kimi K3.1 and DeepSeek 4.1 variants:** At least one was marketed for hacking.
 - [The Hacker News - AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets - November 11, 2026](https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html?utm_source=open-weight-ai-security-news)
   - **DeepSeek (stolen API keys):** Mostly about AntiFox, a tool built on ARTEX. Also covers a separate campaign that stole DeepSeek and OpenAI API keys to get free AI access.
+- [Focus Taiwan - Nearly half of recent cyberattacks on Taiwan firms AI-linked: MODA - November 11, 2026](https://focustaiwan.tw/sci-tech/202611110020?utm_source=open-weight-ai-security-news)
+  - **No model named:** Officials linked nearly half of the recent attacks on more than 10 businesses and platforms to AI, and some involved ARTEX.
 
 ### 2026-11-06
 - [WIRED - Free Chinese AI Models Are Getting Scary Good at Hacking - November 6, 2026](https://www.wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking/?utm_source=open-weight-ai-security-news)
@@ -346,6 +352,10 @@ Status as of December 27, 2026.
 ### 2026-10-27
 - [eSecurity Planet - South Korean Hacker Used AI Tools to Breach 60 Organizations in 44 Days, Police Say - October 27, 2026](https://www.esecurityplanet.com/news/news-south-korea-ai-hacking-8m-records-apac/?utm_source=open-weight-ai-security-news)
   - **No model named:** Seoul police say one man used ARTEX and an AI coding assistant to break into 60 organizations.
+
+### 2026-10-23
+- [BankInfoSecurity - Artex AI Hacking Tool Used to Breach Taiwan's 91APP - October 23, 2026](https://www.bankinfosecurity.asia/artex-ai-hacking-tool-used-to-breach-taiwans-91app-a-33188?utm_source=open-weight-ai-security-news)
+  - **No model named:** An attacker used ARTEX to break into the e-commerce provider 91APP through an unpatched internal app and copy shoppers' order data.
 
 ### 2026-10-21
 - [Fortune - Powerful new AI models are fueling a growing wave of cyberattacks, experts say - October 21, 2026](https://fortune.com/2026/10/21/powerful-new-ai-models-are-powering-a-growing-wave-of-cyber-attacks-experts-say/?utm_source=open-weight-ai-security-news)
