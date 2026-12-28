@@ -258,7 +258,6 @@ Status as of December 27, 2026.
   - **No model named:** Logs left on an ARTEX server exposed the breach.
 
 ### 2026-12-16
-
 - [Help Net Security - Allstate blames AI-driven cyberattacks for widespread system outages - December 16, 2026](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/?utm_source=open-weight-ai-security-news)
   - **No model named:** The insurer says AI-driven attacks that began in November led it to take systems offline.
 
@@ -331,7 +330,6 @@ Status as of December 27, 2026.
   - **DeepSeek:** Indian police say a 19-year-old used it to help build fake bill-payment apps that let fraudsters take money from victims' bank accounts.
 
 ### 2026-11-29
-
 - [Billionaires.Africa - Bill Gates warns open-source AI can break bank and hospital software - November 29, 2026](https://www.billionaires.africa/2026/11/29/bill-gates-warns-open-source-ai-can-break-bank-and-hospital-software/?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Gates expects a dramatic increase in attacks and says securing the software could take about five years.
 
@@ -344,7 +342,6 @@ Status as of December 27, 2026.
   - **No model named:** ARTEX and CyberStrikeAI were used on Swiss targets, including critical infrastructure.
 
 ### 2026-11-24
-
 - [elDiario.es (Spain) - Un ciberataque con IA a Quirónsalud roba correos de pacientes de la sanidad pública - November 24, 2026](https://www.eldiario.es/tecnologia/ciberataque-ia-quironsalud-roba-correos-pacientes-sanidad-publica_1_13689349.html?utm_source=open-weight-ai-security-news)
   - **No model named:** The hospital group says ARTEX was used in an attack that stole patients' email addresses.
 
@@ -363,7 +360,6 @@ Status as of December 27, 2026.
   - **No open-weight model named:** Google saw Cairn and PentAGI used in real attacks.
 
 ### 2026-11-12
-
 - [Boursorama (France) - Arkéa : le président décrit une cyberattaque "inédite en termes de sophistication" et de "technicité" - November 12, 2026](https://www.boursorama.com/actualite-economique/actualites/arkea-le-president-decrit-une-cyberattaque-inedite-en-termes-de-sophistication-et-de-technicite-dc80c8822f39cc7b50ca81f0c601b730?utm_source=open-weight-ai-security-news)
   - **No model named:** The bank's president says advanced AI very probably helped in the theft from its own account.
 
@@ -384,7 +380,6 @@ Status as of December 27, 2026.
   - **No model named:** India says a group called CRAFTY FALCON uses ARTEX, PentAGI, Cairn and CyberStrikeAI against finance companies.
 
 ### 2026-11-04
-
 - [Estadão (Brazil) - Operação criminosa atinge mais de 40 instituições financeiras no Brasil - November 4, 2026](https://www.estadao.com.br/tecmundo/ciberseguranca/open-ledger-operacao-criminosa-atinge-mais-de-40-instituicoes-financeiras-no-brasil/?utm_source=open-weight-ai-security-news)
   - **Kimi Code:** A criminal group used this AI agent for most of the work in attacks on at least 40 Brazilian financial institutions and other organizations.
 
@@ -419,7 +414,6 @@ Status as of December 27, 2026.
   - **GLM-5.2, DeepSeek V4 Pro:** Japanese analysis of how far open-weight models have changed cyberattacks.
 
 ### 2026-09-28
-
 - [Byline Network (South Korea) - “국내 금융사 대상 AI 에이전트 활용 공격 현실화…‘CEO·이사회’, AI 위협 대응 나서야” - September 28, 2026](https://byline.network/2026/09/28-663/?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** South Korea's Financial Security Institute says an attacker used a DeepSeek agent against about 300 financial companies.
 
