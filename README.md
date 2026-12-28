@@ -103,9 +103,9 @@ These sites are updated regularly and run by other people. They count different 
 
 Status as of December 27, 2026.
 
-### Proposed Bills and Rules
+### Laws, Bills and Proposed Rules
 
-| Proposal | Where | Status | What it would do |
+| Law or proposal | Where | Status | What it does or would do |
 |---|---|---|---|
 | [Artificial Intelligence Law (draft)](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) | China | First review began December 28, 2026; full text not found | Set tiered oversight, special rules for "key AI," and legal liability for failing safety duties |
 | AI regulation consultation paper | India | Open for comment until January 31, 2027 | Asks whether AI models should pass safety tests before release, and how to prepare for AI-enabled cyberattacks |
@@ -115,6 +115,8 @@ Status as of December 27, 2026.
 | [AI Promotion Act amendment](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_3kai/shiryo1.pdf) | Japan | Being drafted; reportedly planned for parliament in 2027 | Make providers of the most capable AI services guard against misuse in cyberattacks and report serious harm, with penalties for defying orders |
 | [Guardrails for Growth report](https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/689/report.html) | UK | Committee recommendation, November 18, 2026; no bill yet | Criminalize harmful misuse of AI models and allow action against sites that host them |
 | [Export controls on AI (draft)](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html) | China | Proposed October 16, 2026; no final version found | Ban exports of AI that writes malicious code on its own, and limit exports of AI that finds software flaws and of future models above set performance levels. Technology already released as open source is exempt. |
+| [AI Act](https://artificialintelligenceact.eu/en/cop-safety/) | EU | In force; enforcement for general-purpose models began August 2, 2026 | Make providers of the most advanced models assess and reduce the risk of large-scale cyberattacks. Open-source models are exempt from some duties, but not if they pose systemic risk. |
+| [Action Plan on Cybersecurity and AI](https://www.brusselstimes.com/2220955/eu-action-plan-targets-ai-misuse-while-leveraging-its-potential-for-cyber-defence) | EU | Published July 7, 2026; not a law | Set up EU testing of advanced models' cyber skills by 2027, and encourage the use of open-source models to find and fix flaws |
 
 ### Legislation News
 
