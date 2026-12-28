@@ -2,9 +2,9 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **320+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **330+ items** listed so far.
 
-🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
+🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
 
 **Good to know**
@@ -96,6 +96,46 @@ These sites are updated regularly and run by other people. They count different 
   - **Catalog of AI attacks:** Can be filtered by attack tool, including ARTEX, Cairn, CyberStrikeAI and PentAGI. Some entries are research demos, not real attacks.
 - [AI Hacking Incidents](https://hackingincidents.ai/?utm_source=open-weight-ai-security-news)
   - **List of reported attacks:** Grades each one by how strong the evidence is that attackers used AI.
+
+---
+
+## Legislation and Regulation
+
+Status as of December 27, 2026.
+
+### Proposed Bills and Rules
+
+| Proposal | Where | Status | What it would do |
+|---|---|---|---|
+| [Artificial Intelligence Law (draft)](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) | China | First review began December 28, 2026; full text not found | Set tiered oversight, special rules for "key AI," and legal liability for failing safety duties |
+| AI regulation consultation paper | India | Open for comment until January 31, 2027 | Asks whether AI models should pass safety tests before release, and how to prepare for AI-enabled cyberattacks |
+| [Open Source AI Leadership Act (S. 5896)](https://www.congress.gov/bill/119th-congress/senate-bill/5896) | US | Introduced in the Senate December 10, 2026 | Promote US open models and publish the risks of Chinese and other foreign-adversary ones |
+| [TRACE Act (H.R. 11301)](https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.xml) | US | Introduced December 9, 2026; in committee | Make sites like Hugging Face and GitHub record who uploads or downloads certain AI models and hacking tools from foreign adversaries |
+| [SAFE AI Act](https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation) | US | Discussion draft, December 2, 2026 | Require tests for cyberattack skills before the largest models are released, and block the release of weights while a safety finding is open |
+| [AI Promotion Act amendment](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_3kai/shiryo1.pdf) | Japan | Being drafted; reportedly planned for parliament in 2027 | Make providers of the most capable AI services guard against misuse in cyberattacks and report serious harm, with penalties for defying orders |
+| [Guardrails for Growth report](https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/689/report.html) | UK | Committee recommendation, November 18, 2026; no bill yet | Criminalize harmful misuse of AI models and allow action against sites that host them |
+| [Export controls on AI (draft)](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html) | China | Proposed October 16, 2026; no final version found | Ban exports of AI that writes malicious code on its own, and limit exports of AI that finds software flaws and of future models above set performance levels. Technology already released as open source is exempt. |
+
+### Legislation News
+
+- [TokenPost - China's Legislature Begins First Review of Draft AI Law - December 28, 2026](https://www.tokenpost.com/news/regulation/82806?utm_source=open-weight-ai-security-news)
+  - **China's draft AI law:** Outlines what the draft covers, including legal liability for conduct that creates safety risks.
+- [ThePrint - Under MeitY's proposed framework, AI models may face mandatory safety tests before India release - December 25, 2026](https://theprint.in/tech/under-meitys-proposed-framework-ai-models-may-face-mandatory-safety-tests-before-india-release/3135912/?utm_source=open-weight-ai-security-news)
+  - **India's consultation paper:** Warns that AI could speed up the discovery of software flaws.
+- [PPC Land - Hugging Face could face $50,000 fines over anonymous Chinese AI downloads - December 16, 2026](https://ppc.land/hugging-face-could-face-50-000-fines-over-anonymous-chinese-ai-downloads/?utm_source=open-weight-ai-security-news)
+  - **TRACE Act:** The bill's sponsors point to attacks with ARTEX, which attackers most often run on DeepSeek.
+- [Big Tech and AI - US draft bill would freeze open-weight releases of frontier AI models - December 10, 2026](https://bigtechandai.com/news/us-draft-bill-open-weight-models/?utm_source=open-weight-ai-security-news)
+  - **SAFE AI Act:** Explains when a regulator could stop a model's weights from being released.
+- [Tech Times - Japan AI Law Draft Would Make Providers Verify Identities of Cyber-Capable AI Users - November 26, 2026](https://www.techtimes.com/articles/331574/20261126/japan-ai-law-draft-would-make-providers-verify-identities-cyber-capable-ai-users.htm?utm_source=open-weight-ai-security-news)
+  - **Japan's amendment:** Says reports on the draft don't address downloadable models such as DeepSeek and Qwen.
+- [GovInfoSecurity - MPs: UK Government Should Be Able to Delay or Ban AI Models - November 18, 2026](https://www.govinfosecurity.com/mps-uk-government-should-be-able-to-delay-or-ban-ai-models-a-33432?utm_source=open-weight-ai-security-news)
+  - **UK committee report:** Notes that open-weight models can't be recalled once they're downloaded.
+- [Zaobao - Major Chinese AI firms curb new models' cyberattack capabilities - November 17, 2026](https://www.zaobao.com.sg/en/news/china/major-chinese-ai-firms-curb-new-models-cyberattack-capabilities?utm_source=open-weight-ai-security-news)
+  - **China's export controls:** Alibaba, Tencent and Moonshot AI reduced the cyberattack abilities of their new models. The article says DeepSeek's models have been used in attacks.
+- [CNAS Insights - A Closing Door on Open Weights? Implications for AI Sovereignty - October 26, 2026](https://www.cnas.org/publications/cnas-insights/cnas-insights-a-closing-door-on-open-weights-implications-for-ai-sovereignty?utm_source=open-weight-ai-security-news)
+  - **China's draft export controls:** Says China may restrict future open-weight models as they get better at hacking, and cites research that puts GLM-5.3 six to seven months behind the top US models in cyber skills.
+- [The Star (SCMP) - Congress advances new bill to give US edge in open-source AI race with China - September 6, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china?utm_source=open-weight-ai-security-news)
+  - **Open Source AI Leadership Act:** Says Chinese open-weight models are downloaded more than twice as often as US ones.
 
 ---
 
