@@ -112,6 +112,8 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** A running list of attacks on New Zealand organizations, including its two main supermarket groups and the police, with a warning from the country's cyber agency that AI is speeding up threats.
 - [Security Affairs - Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage - December 27, 2026](https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html?utm_source=open-weight-ai-security-news)
   - **No model named:** The Florida hospital system says it was attacked with ARTEX and shut down some systems on December 20, leaving staff to work on paper. It believes the attack is contained.
+- [ETNews - 전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아 - December 27, 2026](https://www.etnews.com/20261227000054?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** In tests with ARTEX by the Korean security firm Logpresso, DeepSeek broke in well at the lowest cost and had looser guardrails than the other models tested.
 
 ### 2026-12-26
 - [Caixin (China) - 黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元 - December 26, 2026](https://finance.caixin.com/2026-12-26/102519369.html?utm_source=open-weight-ai-security-news)
@@ -222,6 +224,8 @@ These sites are updated regularly and run by other people. They count different 
   - **No model named:** An unnamed government official says AI attacks hit US state unemployment systems over six days, forcing at least seven states to take their sites offline.
 - [Al Jazeera - Cyberattacks hit Australia's top grocer as AI-enabled hacks mount - December 9, 2026](https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?utm_source=open-weight-ai-security-news)
   - **No model named:** Woolworths and Australia Post were both breached, and Australia's home affairs minister says the attacks are part of a global rise in AI-enabled hacking.
+- [The Herald Business - NHN Cloud hack a warning: when cloud infrastructure fails, clients fall too - December 9, 2026](https://biz.heraldcorp.com/article/10963213?utm_source=open-weight-ai-security-news)
+  - **No model named:** Investigators say ARTEX may have been used in the NHN Cloud breach that exposed data on about 5.7 million Payco members.
 
 ### 2026-12-07
 - [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
