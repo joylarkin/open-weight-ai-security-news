@@ -599,6 +599,8 @@ Status as of December 27, 2026.
   - **DeepSeek V4 Flash, DeepSeek V4.1 Flash:** One Chinese-speaking attacker ran them alongside ARTEX to probe Japanese and Nigerian government sites and Chinese universities.
 - [TrendAI - Inside a Modified CyberStrikeAI: 44 AI Agents and Expanded Attack Capabilities - December 2, 2026](https://www.trendaisecurity.com/en/resources-insights/research/inside-a-modified-cyberstrikeai-44-ai-agents-and-expanded-attack-capabilities?utm_source=open-weight-ai-security-news)
   - **No model named:** Takes apart an altered version of CyberStrikeAI, found on an attacker's server, that can split work among 44 kinds of AI agents.
+- [MOXFIVE - Inside an AI-Assisted Cyber Attack: How an Attacker Used an LLM to Breach an AI Company - December 2, 2026](https://www.moxfive.com/blog/inside-an-ai-assisted-cyber-attack-how-an-attacker-used-an-llm-to-breach-an-ai-company?utm_source=open-weight-ai-security-news)
+  - **No model named:** An attacker used AI to break into an AI company over about two weeks and took 42 keys for AI services.
 - [Okta - Analyzing how attackers use agentic offensive frameworks - December 1, 2026](https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, plus abliterated DeepSeek v4.1 Flash and GLM 5.3:** Found in attackers' settings, which may not match what actually ran.
 - [Microsoft - Threat actors use AI-assisted framework to target Linux systems - December 1, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/?utm_source=open-weight-ai-security-news)
@@ -629,6 +631,8 @@ Status as of December 27, 2026.
   - **DeepSeek:** The company's CEO argues that ARTEX puts skilled hacking in anyone's hands, and cites research that found DeepSeek was the main model behind ARTEX attacks.
 - [Lupovis - Rehearsing CVE-2026-88771: inside a PentAGI operator's private NetScaler lab, exposed by its own load balancer - November 27, 2026](https://www.lupovis.io/blog/pentagi-netscaler-lab-cve-2026-88771?utm_source=open-weight-ai-security-news)
   - **GLM-5.3, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen3 Coder Next, MiMo V2.6 Flash:** Someone set up PentAGI on these models, all but Qwen with their refusals removed, on a server used to practice a NetScaler exploit. It was a private test lab, not a confirmed break-in.
+- [Josh Allman - GPT LOCK: inside a Chinese-language, LLM-agent-driven ransomware operation - November 27, 2026](https://joshallman.co.uk/posts/gpt-lock-llm-agent-ransomware?utm_source=open-weight-ai-security-news)
+  - **Model not identified:** Four AI agents, apparently running on DeepSeek's open-source agent software, broke into a server and launched ransomware in 27 minutes.
 - [Microsoft - What defenders need to know about ARTEX, the agentic AI framework threat actors abuse - November 25, 2026](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/?utm_source=open-weight-ai-security-news)
   - **Open-weight and abliterated models in general:** Says ARTEX can run on either.
 - [A Security - Chinese Open-Weight Models Make Better AI Attackers - November 25, 2026](https://a.security/blog/chinese-model-comparison?utm_source=open-weight-ai-security-news)
