@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **370+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **380+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -151,11 +151,21 @@ Status as of December 28, 2026.
 
 <!-- HEADLINES_START -->
 
+### 2026-12-29
+- [China Daily - China warns of AI-powered cyberattacks targeting corporate funds - December 29, 2026](https://www.chinadaily.com.cn/a/202612/29/WS6b339361e4b03ebf851a50a2.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** China's police ministry says hackers are using AI tools to break into companies' systems and send fake payment instructions to their banks.
+- [CNA (Taiwan) - MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載 - December 29, 2026](https://www.cna.com.tw/news/afe/202612290251.aspx?utm_source=open-weight-ai-security-news)
+  - **No model named:** Taiwan's digital ministry says hackers used AI tools to get past the identity check on a government data service, and the records of about 459,000 households may have been taken.
+- [Quotidiano Nazionale (Italy) - Attacco hacker al Consorzio Cse, bloccati 5 milioni di clienti online - December 29, 2026](https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g?utm_source=open-weight-ai-security-news)
+  - **No model named:** CSE, which provides IT services to 223 banks, says it blocked online banking as a precaution after an AI attack on Christmas Eve, and that no data or money was taken.
+
 ### 2026-12-28
 - [The Next Web - China's state banks plan up to 15% more for cybersecurity, Reuters reports - December 28, 2026](https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms?utm_source=open-weight-ai-security-news)
   - **No model named:** Three of China's biggest state banks plan to spend about 10% to 15% more in 2027, partly to fend off hackers who use AI. Security company 360 caught one attack platform built on ARTEX.
 - [The Next Web - Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned - December 28, 2026](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Geoffrey Hinton says he would ban the release of newer, more powerful ones, and that AI can now help people with little technical knowledge carry out effective cyberattacks.
+- [Wyoming Public Media - Gordon declares state of emergency over cyberattacks - December 28, 2026](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks?utm_source=open-weight-ai-security-news)
+  - **No model named:** The state says AI was used in attacks on its web servers on December 20 and 25, and that some personal information was taken.
 
 ### 2026-12-27
 - [South China Morning Post - AI hacks target Chinese corporate payment links to banks, causing millions in losses: report - December 27, 2026](https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report?utm_source=open-weight-ai-security-news)
@@ -393,6 +403,10 @@ Status as of December 28, 2026.
 - [Estadão (Brazil) - Operação criminosa atinge mais de 40 instituições financeiras no Brasil - November 4, 2026](https://www.estadao.com.br/tecmundo/ciberseguranca/open-ledger-operacao-criminosa-atinge-mais-de-40-instituicoes-financeiras-no-brasil/?utm_source=open-weight-ai-security-news)
   - **Kimi Code:** A criminal group used this AI agent for most of the work in attacks on at least 40 Brazilian financial institutions and other organizations.
 
+### 2026-10-30
+- [CSO Online - Mistral open-sources AI model despite warning it could aid cyberattacks - October 30, 2026](https://www.csoonline.com/article/4242648/mistral-releases-large-4-weights-despite-warning-of-cyberattack-uplift.html?utm_source=open-weight-ai-security-news)
+  - **Mistral Large 4:** Mistral made this model free to download while saying it could help attackers carry out real cyberattacks.
+
 ### 2026-10-29
 - [Khaleej Times (Reuters) - Chinese AI model carries out complex cyberattacks in controlled tests, researchers say - October 29, 2026](https://www.khaleejtimes.com/business/chinese-ai-model-carries-out-complex-cyberattacks-in-controlled-tests-researchers-say-2?utm_source=open-weight-ai-security-news)
   - **GLM-5.3:** Lab test: it completed 3 of 13 simulated attacks at least once, the best result Irregular has recorded for an open model.
@@ -453,8 +467,14 @@ Status as of December 28, 2026.
 
 ## Security Vendor Reports and Research
 
+- [Lupovis - “Make it no-refusal”: what five criminals typed into their AI agent - December 29, 2026](https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4.1 Flash, Qwen3-14B, Qwen3.6-35B-A3B, GLM-5.3, GLM-5.2, MiniMax:** Chat logs show criminals running the Hermes agent on these models, including copies with their refusals removed, for card theft and phishing.
+- [KELA - Agentic Offensive Frameworks (AOFs) explained - December 29, 2026](https://www.kelacyber.com/blog/agentic-offensive-frameworks-explained/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek, GLM, Qwen, Kimi:** A guide to AI attack tools such as ARTEX, which says criminal sellers offer versions of these models marketed as uncensored.
 - [Group-IB - CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours - December 28, 2026](https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/?utm_source=open-weight-ai-security-news)
   - **GLM-5.3, Qwen3-Coder:** One attacker used the open-source PentestCode agent, switching from Qwen to GLM just before launch, and logged access to 37 systems, including government and financial ones.
+- [Lupovis - F5 BIG-IP APM CVE-2026-145717: the crews that patch the hole behind them - December 28, 2026](https://www.lupovis.io/blog/f5-bigip-cve-2026-145717-self-patching-intruders?utm_source=open-weight-ai-security-news)
+  - **DeepSeek (jailbroken):** An attacker ran an AI agent called Decepticon on it for about three days against US F5 systems, including those of banks and insurers, and it stole nothing.
 - [Agentic IR - How a threat actor used CyberStrikeAI to commit financial fraud, Part 2 - December 27, 2026](https://agenticir.si/100daysofaofs/day-5?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** An attacker ran CyberStrikeAI on it to break into gambling sites, and it pushed one account to 152 million yuan in credit.
 - [Hudson Rock - How Infostealer Credentials Fuel ARTEX Attacks - December 25, 2026](https://www.infostealers.com/article/how-infostealer-credentials-fuel-artex-attacks/?utm_source=open-weight-ai-security-news)
