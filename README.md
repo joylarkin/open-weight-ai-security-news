@@ -107,7 +107,7 @@ These sites are updated regularly and run by other people. They count different 
 
 ## Legislation and Regulation
 
-Status as of December 27, 2026.
+Status as of December 28, 2026.
 
 ### Laws, Bills and Proposed Rules
 
@@ -124,7 +124,7 @@ Status as of December 27, 2026.
 | [AI Act](https://artificialintelligenceact.eu/en/cop-safety/) | EU | In force; enforcement for general-purpose models began August 2, 2026 | Make providers of the most advanced models assess and reduce the risk of large-scale cyberattacks. Open-source models are exempt from some duties, but not if they pose systemic risk. |
 | [Action Plan on Cybersecurity and AI](https://www.brusselstimes.com/2220955/eu-action-plan-targets-ai-misuse-while-leveraging-its-potential-for-cyber-defence) | EU | Published July 7, 2026; not a law | Set up EU testing of advanced models' cyber skills by 2027, and encourage the use of open-source models to find and fix flaws |
 
-### Legislation News
+### Legislative News
 
 - [TokenPost - China's Legislature Begins First Review of Draft AI Law - December 28, 2026](https://www.tokenpost.com/news/regulation/82806?utm_source=open-weight-ai-security-news)
   - **China's draft AI law:** Outlines what the draft covers, including legal liability for conduct that creates safety risks.
@@ -206,6 +206,8 @@ Status as of December 27, 2026.
   - **Unnamed open-weight models:** Lab test of two open-weight and two closed models. They completed 37% of their goals on their own, but about 20% when run through ARTEX.
 - [Global News (Canada) - HelloFresh says some customer information accessed in AI cyberattack - December 24, 2026](https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/?utm_source=open-weight-ai-security-news)
   - **No model named:** The meal-kit company says attackers used AI to get some customer information, which may include names, addresses and orders.
+- [The Pioneer (India) - Suspected AI cyberattack may have exposed data of 1.1 million Singapore residents - December 24, 2026](https://dailypioneer.com/technology/suspected-ai-cyberattack-may-have-exposed-data-of-11-million-singapore-residents?utm_source=open-weight-ai-security-news)
+  - **No model named:** Singapore's health minister says the attack on public healthcare group NHG Health may have been an opportunistic one using AI tools.
 
 ### 2026-12-23
 - [The Daily Star (Bangladesh) - AI-driven cyberattacks pound digital banking - December 23, 2026](https://www.thedailystar.net/news/crime-justice/news/ai-driven-cyberattacks-pound-digital-banking-4367506?utm_source=open-weight-ai-security-news)
