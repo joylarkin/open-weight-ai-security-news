@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **360+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **370+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -298,6 +298,8 @@ Status as of December 28, 2026.
   - **No model named:** Woolworths and Australia Post were both breached, and Australia's home affairs minister says the attacks are part of a global rise in AI-enabled hacking.
 - [The Herald Business - NHN Cloud hack a warning: when cloud infrastructure fails, clients fall too - December 9, 2026](https://biz.heraldcorp.com/article/10963213?utm_source=open-weight-ai-security-news)
   - **No model named:** Investigators say ARTEX may have been used in the NHN Cloud breach that exposed data on about 5.7 million Payco members.
+- [Impress Watch (Japan) - 個人情報漏えい6億件　被害は“異次元“、AIによる攻撃は“初級編” - December 9, 2026](https://www.watch.impress.co.jp/docs/news/2163273.html?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** Security company Macnica says this was the model used most in the AI attacks it studied, and ARTEX was the agent in 58% of the 157 cases where it could identify one.
 
 ### 2026-12-07
 - [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
@@ -459,6 +461,8 @@ Status as of December 28, 2026.
   - **No model named:** Two exposed servers show ARTEX being used to test stolen passwords, with logins working across 344 email domains.
 - [BI.ZONE (Russia) - Как злоумышленники используют ИИ в атаках на российские компании - December 25, 2026](https://bi.zone/expertise/blog/kak-zloumyshlenniki-ispolzuyut-ii-v-atakakh-na-rossiyskie-kompanii/?utm_source=open-weight-ai-security-news)
   - **No model named:** Attackers used Cairn to break into a Russian company and redirect payouts to their crypto wallets, and later used ARTEX against many others.
+- [Etugen - Inside an Exposed ARTEX Swarm: Six Days of Autonomous AI Attacks Across Finance and iGaming - December 25, 2026](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/?utm_source=open-weight-ai-security-news)
+  - **Uncensored DeepSeek V4.1 Flash:** An exposed server shows ARTEX running on this model for six days against lenders, payment companies and betting sites.
 - [Oasis Security - Evidence of FileMaker Server Exploitation at a U.S. Federal Agency and Separate AI-Assisted Reconnaissance - December 24, 2026](https://oasis-security.io/blog/AI-Assisted-Vulnerability-Research-and-FileMaker-Server-Exploitation-at-a-US-Federal-Agency?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash:** An AI agent on this model scouted a telecom company from a server that also held signs of a break-in at a US federal agency.
 - [SOCRadar - ARTEX Agents Against U.S. Government Networks - December 23, 2026](https://socradar.io/research/artex-agents-us-government-networks/?utm_source=open-weight-ai-security-news)
@@ -489,6 +493,8 @@ Status as of December 28, 2026.
   - **DeepSeek V4 Flash:** Attackers aimed CyberStrikeAI and Xalgorix at more than 160 web domains, including US trade policy groups and Taiwan-focused institutes. DeepSeek ran Xalgorix and a separate system that hunted for new software flaws.
 - [Forescout - Behind NemesIIS: Analysis of Attacker Arsenal Targeting IIS and Portainer - December 21, 2026](https://www.forescout.com/blog/behind-nemesiis-analysis-of-attacker-arsenal-targeting-iis-and-portainer/?utm_source=open-weight-ai-security-news)
   - **GLM:** Attackers used it with an ARTEX-based setup aimed at Kosovo government systems.
+- [Rapid7 - Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access - December 21, 2026](https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access/?utm_source=open-weight-ai-security-news)
+  - **Gemma 4 31B:** An attacker's working files show ARTEX set up to run on this model, along with 174 stolen credential records.
 - [Rohit Tamma - What Happens When Hackers Own the Model? The Rise of Open-Weight AI - December 20, 2026](https://rohittamma.substack.com/p/what-happens-when-hackers-own-the?r=1uqvhq&utm_source=open-weight-ai-security-news)
   - **Kimi K3.1 Pro, abliterated Llama 3.3 70B:** An explainer on why open-weight models appeal to attackers.
 - [Lupovis - An AI agent lost its foothold and left a ransomware detonation waiting as a cron job - December 19, 2026](https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron?utm_source=open-weight-ai-security-news)
@@ -503,6 +509,8 @@ Status as of December 28, 2026.
   - **GLM-5.3:** Lab test: researchers used it to build a working exploit for this Oracle bug for under $25.
 - [M&NTIS - AI Attacker vs AI Defender: Pi Against Pi in a M&NTIS Lab - December 18, 2026](https://mantis-platform.io/blog/mantis-bench-ai-duel.html?utm_source=open-weight-ai-security-news)
   - **Qwen3.8-27B, DeepSeek V4.1 Flash, GLM-5.3:** Lab test with AI agents attacking and defending the same network.
+- [SphereTI - TA-KDV: An AI Agent Threat Actor With Zero Exploit Wins - December 18, 2026](https://sphereti.com/research/ta-kdv-ai-agent-threat-actor?utm_source=open-weight-ai-security-news)
+  - **Mistral:** A Russian-speaking attacker used Mistral's API to search a stolen mailbox for passwords, while the open-source Cline agent wrote the attack scripts; at least ten organizations were breached.
 - [Flare - Meet LOLA: The AI Agent That Ran Storm-3358's ARTEX-Driven Bank Intrusions - December 17, 2026](https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4 Flash, some Grok:** A Hermes-based agent did most of the hands-on hacking of banks and payment firms.
 - [Okta - State-aligned ARTEX operator targets chipmakers and newsmakers - December 17, 2026](https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/?utm_source=open-weight-ai-security-news)
@@ -519,6 +527,10 @@ Status as of December 28, 2026.
   - **DeepSeek, Kimi, MiMo, Claude, GPT:** The Oktos attack tool can plug into any of these, and was used against Indonesian payment gateways.
 - [SafeDep - ARTEX in the Wild: AI Pentest Agents Are Now Running Supply Chain Attacks - December 16, 2026](https://safedep.io/blog/artex-in-the-wild?utm_source=open-weight-ai-security-news)
   - **No model named:** An ARTEX agent used stolen developer access to steal secret keys from PKU-Alignment, an AI safety project at Peking University, through GitHub.
+- [DEFION Security - Nueve meses dentro y un agente de IA para llevarse los datos - December 16, 2026](https://es.linkedin.com/pulse/nueve-meses-dentro-y-un-agente-de-ia-para-llevarse-vi00f?utm_source=open-weight-ai-security-news)
+  - **Kimi Code:** An attacker who had been in a company's network for about nine months used this coding agent to help collect its data, then demanded 3 bitcoin.
+- [Hive Pro - New Threat Actor KARTA SKIMMER Turned AI Pentest Agents Against the Global Hospitality Industry - December 16, 2026](https://www.hivepro.com/named-blog/new-threat-actor-karta-skimmer-turned-ai-pentest-agents-against-the-global-hospitality-industry?utm_source=open-weight-ai-security-news)
+  - **DeepSeek:** An attacker using PentAGI and ARTEX broke into at least 25 hotel software companies and stole about 51,600 payment card numbers.
 - [Cyderes - ARTEX Unpacked: When an AI Pentest Agent Becomes the Attacker - December 15, 2026](https://www.cyderes.com/howler-cell/artex?utm_source=open-weight-ai-security-news)
   - **DeepSeek, GLM, Grok:** Explains how ARTEX works, including a case where the attacker switched models after a Western one refused.
 - [Symantec - Machine Speed: AI-Assisted Attacks in the Wild - December 15, 2026](https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed?utm_source=open-weight-ai-security-news)
@@ -541,6 +553,8 @@ Status as of December 28, 2026.
   - **No model named:** A CyberStrikeAI agent decrypted 170,328 user records at one organization.
 - [Unit 42 Palo Alto Networks - Spectral: From PowerShell to .NET — An LLM-Orchestrated Agent Evolving Toward Explicit Evasion - December 14, 2026](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-14-Evolution-of-LLM-driven-agent-named-Spectral.txt?utm_source=open-weight-ai-security-news)
   - **Llama 3.1 70B:** Windows malware called Spectral asks this model, through the Groq service, which command to run next. A newer version tells it to shut down security software.
+- [Lupovis - Inside a Russian-language AI CVE farm: 60 agents, one goal, golden tickets - December 14, 2026](https://www.lupovis.io/blog/ai-cve-farm-60-agents-domain-admin-golden-tickets?utm_source=open-weight-ai-security-news)
+  - **Model not identified:** A Russian-speaking crew ran up to 60 OpenCode agents on a self-hosted model, and its files record 20 full network takeovers.
 - [SOCRadar - Global NemesIIS (CVE-2026-142748) Campaign: AI-Aided Operator Hits 532 IIS Servers in 56 Countries - December 12, 2026](https://socradar.io/blog/global-nemesiis-pandemic/?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash:** An attacker who planted malware on 532 Microsoft IIS web servers also ran ARTEX on this model to scout 43 organizations, including 20 US federal services.
 - [Infrawatch - ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers - December 11, 2026](https://infrawatch.com/blog/artex-us-government-servers-nemesiis?utm_source=open-weight-ai-security-news)
@@ -587,6 +601,8 @@ Status as of December 28, 2026.
   - **No model named:** Covers at least four likely ARTEX break-ins since November 15.
 - [Agentic IR - Inside Mizan Chain: The Fintech I Built for ARTEX to Attack (Part 1) - December 7, 2026](https://agenticir.si/research/artex-vs-mizan-chain?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash:** Lab test: a self-hosted copy running ARTEX broke into a mock financial company built for the test.
+- [Cypho - Inside Autonomous AI-Agent Operations: How ARTEX, AntiFox, CyberStrikeAI, and EkkoAI Workspaces Operate in the Wild - December 7, 2026](https://cypho.io/blogs/inside-exposed-artex-cyberstrikeai-operator-workspaces?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4.1 Flash, GLM-5.3, Kimi K3:** These were among the models mentioned most in files from attackers' exposed servers, though the files don't show which model ran each attack.
 - [Gambit Security - Inside a New Era of Cyberattacks: What I Learned From Investigating Hundreds of AI Attacks - December 6, 2026](https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents?utm_source=open-weight-ai-security-news)
   - **No model named:** An investigator explains how AI agents behave differently from human attackers.
 - [arXiv - AI Versus Hackers in Sustained Offensive Cyber Engagements - December 5, 2026](https://arxiv.org/abs/2612.08464?utm_source=open-weight-ai-security-news)
