@@ -151,6 +151,12 @@ Status as of December 27, 2026.
 
 <!-- HEADLINES_START -->
 
+### 2026-12-28
+- [The Next Web - China's state banks plan up to 15% more for cybersecurity, Reuters reports - December 28, 2026](https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms?utm_source=open-weight-ai-security-news)
+  - **No model named:** Three of China's biggest state banks plan to spend about 10% to 15% more in 2027, partly to fend off hackers who use AI. Security company 360 caught one attack platform built on ARTEX.
+- [The Next Web - Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned - December 28, 2026](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban?utm_source=open-weight-ai-security-news)
+  - **Open-weight models in general:** Geoffrey Hinton says he would ban the release of newer, more powerful ones, and that AI can now help people with little technical knowledge carry out effective cyberattacks.
+
 ### 2026-12-27
 - [South China Morning Post - AI hacks target Chinese corporate payment links to banks, causing millions in losses: report - December 27, 2026](https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report?utm_source=open-weight-ai-security-news)
   - **No model named:** Hackers using AI tools went after the systems that connect Chinese companies to their banks, and at least one company lost millions of yuan.
