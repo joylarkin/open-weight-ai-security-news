@@ -747,6 +747,8 @@ Status as of December 28, 2026.
   - **GLM:** An attacker used Cairn to publish a password-stealing version of a Microsoft AI package; Wiz found signs it ran on a GLM model.
 - [Google - GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - November 16, 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Google has seen several groups use open-source AI attack tools, including ARTEX, Cairn and PentAGI. It says CyberStrikeAI can run on commercial or open-weight models.
+- [Rapid7 - Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited - November 16, 2026](https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited?utm_source=open-weight-ai-security-news)
+  - **No model named:** An attacker used scripts that were likely AI-generated to search a company's Confluence server for passwords, keys and payment card numbers.
 - [PenTestIT - AI Pentesting Frameworks: Abuse, Lineage, Fingerprints - November 14, 2026](https://pentestit.com/ai-pentesting-frameworks-abuse-lineage-fingerprints/?utm_source=open-weight-ai-security-news)
   - **DeepSeek (mentioned once):** Compares 67 open-source AI hacking tools and finds seven already used in confirmed break-ins.
 - [SentinelOne - ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage - November 13, 2026](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/?utm_source=open-weight-ai-security-news)
