@@ -92,6 +92,8 @@ A collection of global government warnings, news articles and vendor reports abo
 
 These sites are updated regularly and run by other people. They count different things, so their numbers won't match.
 
+- [AI Hacking Incidents (Frank Ully)](https://www.ully.com/en/ai-hacking-incidents/?utm_source=open-weight-ai-security-news)
+  - **Timeline of real attacks:** Lists cases where a source says AI did part of the work, and can be searched by model or attack tool. Entries are written with AI agents and proofread by a person.
 - [AI Honeypot](https://ai-honeypot.reworr.com/?utm_source=open-weight-ai-security-news)
   - **Shows which models attackers use:** Decoy servers catch AI agents and get them to say which model they run on. The page lists the DeepSeek, Qwen, GLM and other models they named.
 - [AI Threat Watch (Sekoia)](https://ai-threat.watch/?utm_source=open-weight-ai-security-news)
@@ -100,8 +102,6 @@ These sites are updated regularly and run by other people. They count different 
   - **Catalog of AI attacks:** Can be filtered by attack tool, including ARTEX, Cairn, CyberStrikeAI and PentAGI. Some entries are research demos, not real attacks.
 - [AI Hacking Incidents](https://hackingincidents.ai/?utm_source=open-weight-ai-security-news)
   - **List of reported attacks:** Grades each one by how strong the evidence is that attackers used AI.
-- [AI Hacking Incidents (Frank Ully)](https://www.ully.com/en/ai-hacking-incidents/?utm_source=open-weight-ai-security-news)
-  - **Timeline of real attacks:** Lists cases where a source says AI did part of the work, and can be searched by model or attack tool. Entries are written with AI agents and proofread by a person.
 
 ---
 
