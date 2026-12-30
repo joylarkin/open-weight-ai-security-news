@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **380+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **390+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -31,6 +31,10 @@ A collection of global government warnings, news articles and vendor reports abo
   - **No model named:** Says AI attack tools have already been used in the EU, with several member states handling incidents.
 - [NÚKIB (Czech Republic) - Rizika autonomní AI - December 18, 2026](https://nukib.gov.cz/download/publikace/analyzy/Rizika-autonomni-AI-analyza.pdf?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** The Czech agency says attackers often connect ARTEX to cheaper Chinese models, mainly DeepSeek's.
+- [RIA (Estonia) - Agentic AI frameworks are accelerating cyberattacks - December 17, 2026](https://www.ria.ee/sites/default/files/documents/2026-12/Agentic-AI-frameworks-are-accelerating-cyberattacks-12-2026.pdf?utm_source=open-weight-ai-security-news)
+  - **Open-weight models in general:** Estonia says that cheap models, including these, let attackers keep trying to break in for longer, and that AI attack tools have already been used in incidents there.
+- [NCSC-HR (Croatia) - Objavljene Preporuke za smanjivanje rizika od kibernetičkih napada provedenih korištenjem agentske UI - December 17, 2026](https://ncsc.hr/hr/objavljene-preporuke-za-smanjivanje-rizika-od-kibernetickih-napada-provedenih-koristenjem-agentske-ui?utm_source=open-weight-ai-security-news)
+  - **No model named:** Croatia has confirmed AI agent attacks this year on public sector, financial and IT service organizations, and lists ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI as the main tools available.
 - [Swiss NCSC - AI agents are changing the cyberthreat situation: NCSC urges companies to act swiftly - December 16, 2026](https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk?utm_source=open-weight-ai-security-news)
   - **No model named:** Reports 1,000+ AI-agent incidents and 17 Swiss companies notified.
 - [Open Government Products (Singapore) - Parking.sg security incident: How did it actually happen? - December 15, 2026](https://opengovsg.substack.com/p/parkingsg-security-incident-how-did?r=1uqvhq&utm_source=open-weight-ai-security-news)
@@ -43,6 +47,8 @@ A collection of global government warnings, news articles and vendor reports abo
   - **GLM 5.2, DeepSeek V4:** Japan's AI security bulletin rounds up November cases, including Cairn, ARTEX and Railway.
 - [MyCERT (Malaysia) - Agentic AI Attack Frameworks Exploiting Vulnerabilities in Internet-Facing Products - December 10, 2026](https://www.mycert.org.my/portal/advisory?id=MA-1517.122026&utm_source=open-weight-ai-security-news)
   - **DeepSeek, DeepSeek V4.1 Flash:** Malaysia ties DeepSeek to the South Korean bank attacks and a VAPOR PANDA break-in, and lists V4.1 Flash among the traces Cairn leaves behind.
+- [URSIV (Slovenia) - Umetna inteligenca pospešuje kibernetske napade - December 9, 2026](https://www.gov.si/novice/2026-12-09-umetna-inteligenca-pospesuje-kibernetske-napade/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Slovenia says AI doesn't necessarily bring new kinds of attacks, but it can cut work that took attackers hours to a few minutes.
 - [UK AISI - Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges - December 8, 2026](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges?utm_source=open-weight-ai-security-news)
   - **Kimi K3.1 Pro:** The first open-weight model to reach this level in the UK's simulated attacks.
 - [FBI - Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector - December 5, 2026](https://www.ic3.gov/PSA/2026/PSA261205?utm_source=open-weight-ai-security-news)
@@ -53,6 +59,8 @@ A collection of global government warnings, news articles and vendor reports abo
   - **No model named:** In one case, an attacker took over two connected organizations' networks within minutes. ARTEX is the example tool.
 - [NICS (Taiwan) - AI工具加速掃描與漏洞利用，資安院籲企業縮減對外攻擊面、加快漏洞修補 - December 3, 2026](https://www.nics.nat.gov.tw/latest_news/announcements/News/81b50c09-1986-43c8-8f80-18c3bd1ef98d/?utm_source=open-weight-ai-security-news)
   - **No model named:** Says attackers have used AI tools since mid-2026 to scan and attack agencies and companies without picking targets first.
+- [National Cybersecurity Agency (Azerbaijan) - MKA təşkilatlara süni intellekt əsaslı kiberhücumlarla bağlı xəbərdarlıq edir - December 3, 2026](https://ncert.az/xeberdarliqlar/mka-teskilatlara-suni-intellekt-esasli-kiberhucumlarla-bagli-xeberdarliq-edir?utm_source=open-weight-ai-security-news)
+  - **No model named:** Azerbaijan says attackers mainly connect ARTEX to AI models, and that local organizations have recently had break-in attempts and incidents involving AI tools.
 - [CISA - Defending Against Malicious Use of Agentic Offensive Frameworks - November 30, 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks?utm_source=open-weight-ai-security-news)
   - **No model named:** Warns about ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI.
 - [SIS (Portugal) - Alerta de ciberameaça de IA - November 30, 2026](https://sis.sirp.pt/alerta-de-ciberameaca-de-ia/?utm_source=open-weight-ai-security-news)
