@@ -629,6 +629,8 @@ Status as of December 28, 2026.
   - **No model named:** How to spot ARTEX by the way it names files and test accounts.
 - [Recorded Future - AI-Enabled Cybercrime: The Race to Autonomy - December 9, 2026](https://www.recordedfuture.com/blog/ai-enabled-cybercrime?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** Attackers mostly use open-weight models, this one in particular, according to a study of 700+ operations.
+- [The DFIR Report - Inside a threat actor's AI-assisted intrusion and ransomware preparation - December 9, 2026](https://x.com/TheDFIRReport/status/2130738896015159333?utm_source=open-weight-ai-security-news)
+  - **GLM-5.4:** Files from a suspected attacker's server show an AI agent set up with this model working on break-ins at retail, automotive and manufacturing companies. It refused to install a program across one victim's whole network because the attacker had been asking about ransomware.
 - [Sophos - Agentic AI framework drives web application attack - December 8, 2026](https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack?utm_source=open-weight-ai-security-news)
   - **No model named:** The attacking server ran both Cairn and CyberStrikeAI.
 - [Silent Push - Tracking CyberStrikeAI Consoles Across Disposable Infrastructure - December 8, 2026](https://www.silentpush.com/blog/tracking-cyberstrikeai-consoles/?utm_source=open-weight-ai-security-news)
