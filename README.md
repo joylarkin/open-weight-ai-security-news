@@ -164,6 +164,10 @@ Status as of December 28, 2026.
   - **No model named:** South Korea's vice science minister says AI-assisted cyberattacks have been on a clearly different level since July, and that security officials around the world agree.
 - [Reuters - Spain arrests man suspected of AI-powered cyberattack on traffic authority - December 30, 2026](https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/?utm_source=open-weight-ai-security-news)
   - **No model named:** Spanish police arrested a man in Barcelona, a 21-year-old Chinese national according to Spanish media, who is suspected of using an AI tool to automate the cyberattack that disrupted the national traffic authority's website and app.
+- [The Independent - Banks reinstate manual checks and tighten cyber defenses after 'unprecedented' attacks - December 30, 2026](https://www.the-independent.com/tech/banks-cyberattacks-hackers-defences-manual-checks-b3110221.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** Banks across Asia and Europe are tightening their defenses amid growing concern about hackers using advanced AI tools. China's biggest banks are bringing back manual checks on corporate payments, and some Belgian and Dutch banks limited online services for a second day.
+- [Askanews (Italy) - Attacchi informatici in forte aumento, vertice a Palazzo Chigi - December 30, 2026](https://askanews.it/2026/12/30/attacchi-informatici-in-forte-aumento-vertice-a-palazzo-chigi/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Italy's government counted 1,422 confirmed cyber incidents from October 1 to December 28, up from 137 a year earlier. It says attackers now get in mostly through software flaws, partly because AI agents can find weak points in seconds.
 
 ### 2026-12-29
 - [China Daily - China warns of AI-powered cyberattacks targeting corporate funds - December 29, 2026](https://www.chinadaily.com.cn/a/202612/29/WS6b339361e4b03ebf851a50a2.html?utm_source=open-weight-ai-security-news)
