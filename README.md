@@ -211,7 +211,7 @@ Status as of December 28, 2026.
 - [South China Morning Post (Reuters) - South Korea flags suspected AI hack that exposed data of 860,000 travellers - December 25, 2026](https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers?utm_source=open-weight-ai-security-news)
   - **No model named:** South Korea's customs agency suspects AI was used to break into its online declaration system for travelers. It is still investigating how it happened.
 - [The Hacker News - Attacker Abuses University's Firewall in WordPress Campaign That Scanned Over 351,000 Sites - December 25, 2026](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html?utm_source=open-weight-ai-security-news)
-  - **DeepSeek V4 Flash:** Found on the attacker's server, hunting for new bugs in 22 open-source products.
+  - **DeepSeek V4 Flash:** Found on the attacker's server, trying to write exploits for 22 open-source products.
 
 ### 2026-12-24
 - [ABC7 New York - 'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - December 24, 2026](https://abc7ny.com/post/new-york-city-official-sounds-alarm-ai-fueled-cyberattacks/20193415/?utm_source=open-weight-ai-security-news)
@@ -491,6 +491,8 @@ Status as of December 28, 2026.
   - **DeepSeek V4.1 Flash, Qwen3-14B, Qwen3.6-35B-A3B, GLM-5.3, GLM-5.2, MiniMax:** Chat logs show criminals running the Hermes agent on these models, including copies with their refusals removed, for card theft and phishing.
 - [KELA - Agentic Offensive Frameworks (AOFs) explained - December 29, 2026](https://www.kelacyber.com/blog/agentic-offensive-frameworks-explained/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, GLM, Qwen, Kimi:** A guide to AI attack tools such as ARTEX, which says criminal sellers offer versions of these models marketed as uncensored.
+- [Acronis - Cinnabar Starling part 2: Inside an AI-assisted vulnerability exploitation pipeline - December 29, 2026](https://www.acronis.com/en/tru/posts/cinnabar-starling-part-2-inside-an-ai-assisted-vulnerability-exploitation-pipeline/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek V4 Flash, GLM-5.3-Flash:** The same attacker used AnyPoC, a university's open-source research tool, to turn bug reports into exploits. DeepSeek wrote them and GLM checked them. The attacker's logs report success on 11 open-source products.
 - [Group-IB - CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours - December 28, 2026](https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/?utm_source=open-weight-ai-security-news)
   - **GLM-5.3, Qwen3-Coder:** One attacker used the open-source PentestCode agent, switching from Qwen to GLM just before launch, and logged access to 37 systems, including government and financial ones.
 - [Lupovis - F5 BIG-IP APM CVE-2026-145717: the crews that patch the hole behind them - December 28, 2026](https://www.lupovis.io/blog/f5-bigip-cve-2026-145717-self-patching-intruders?utm_source=open-weight-ai-security-news)
@@ -532,7 +534,7 @@ Status as of December 28, 2026.
 - [Microsoft - Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks - December 21, 2026](https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/?utm_source=open-weight-ai-security-news)
   - **No model named:** Lessons from a break-in at an internet provider linked to CyberStrikeAI.
 - [Acronis - Cinnabar Starling: An AI-augmented intrusion campaign targeting U.S. policy organizations - December 21, 2026](https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/?utm_source=open-weight-ai-security-news)
-  - **DeepSeek V4 Flash:** Attackers aimed CyberStrikeAI and Xalgorix at more than 160 web domains, including US trade policy groups and Taiwan-focused institutes. DeepSeek ran Xalgorix and a separate system that hunted for new software flaws.
+  - **DeepSeek V4 Flash:** Attackers aimed CyberStrikeAI and Xalgorix at more than 160 web domains, including US trade policy groups and Taiwan-focused institutes. DeepSeek ran Xalgorix and a separate system that wrote exploits for software flaws.
 - [Forescout - Behind NemesIIS: Analysis of Attacker Arsenal Targeting IIS and Portainer - December 21, 2026](https://www.forescout.com/blog/behind-nemesiis-analysis-of-attacker-arsenal-targeting-iis-and-portainer/?utm_source=open-weight-ai-security-news)
   - **GLM:** Attackers used it with an ARTEX-based setup aimed at Kosovo government systems.
 - [Rapid7 - Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access - December 21, 2026](https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access/?utm_source=open-weight-ai-security-news)
