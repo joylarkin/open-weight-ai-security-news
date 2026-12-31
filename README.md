@@ -17,6 +17,8 @@ A collection of global government warnings, news articles and vendor reports abo
 
 ## Government Warnings
 
+- [Governor of Virginia - Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia - December 31, 2026](https://www.governor.virginia.gov//newsroom/news-releases/2026/december-releases/name-1131771-en.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** Virginia says attackers are using AI to target government systems, after a series of attacks on its state agencies. The order activates National Guard members to help.
 - [NCSC (Netherlands) - Cyberdreiging voor Nederlandse financiële sector - December 30, 2026](https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector?utm_source=open-weight-ai-security-news)
   - **No model named:** The Dutch cyber agency says attackers are using AI tools such as ARTEX to open fake customer accounts and look for ways into financial companies. Many attempts fail, but it warns that other sectors could be hit soon.
 - [NCSC (Nepal) - AI-Agent-Driven Cyber Attacks सँग सम्बन्धित साइबर सुरक्षा एडभाइजरी - December 29, 2026](https://giwmscdnone.gov.np/media/pdf_upload/NCSC%20Advisory%20AI%20Driven%20Attacks%20NCSC-1147-115-08_vgmvqya.pdf?utm_source=open-weight-ai-security-news)
@@ -308,6 +310,8 @@ Status as of December 31, 2026.
   - **No model named:** Australia's recent wave of attacks is believed to be linked to ARTEX, and the cyber minister expects more over the summer.
 - [Buffalo Toronto Public Media - Poloncarz: Erie County subjected to AI cyberattack over weekend, significant damage avoided - December 21, 2026](https://www.btpm.org/local/2026-12-21/poloncarz-erie-county-subjected-to-cyberattack-over-weekend-significant-damage-avoided?utm_source=open-weight-ai-security-news)
   - **No model named:** The New York county says an AI bot, not a person, reached about 20 of its servers.
+- [WIBW - KDOL: Personal information may have been accessed in AI-driven cyberattack - December 21, 2026](https://www.wibw.com/2026/12/21/kdol-personal-information-may-have-been-accessed-ai-driven-cyberattack/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Kansas confirmed that an AI agent took personal information from its unemployment system, which may include Social Security numbers and banking details.
 
 ### 2026-12-20
 - [SiliconReport - AI tool Artex is now a primary attack weapon, WSJ reports - December 20, 2026](https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports?utm_source=open-weight-ai-security-news)
