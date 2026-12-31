@@ -298,6 +298,8 @@ Status as of December 28, 2026.
 ### 2026-12-16
 - [Help Net Security - Allstate blames AI-driven cyberattacks for widespread system outages - December 16, 2026](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/?utm_source=open-weight-ai-security-news)
   - **No model named:** The insurer says AI-driven attacks that began in November led it to take systems offline.
+- [CyberScoop - Four states sued AI companies, citing 'reckless' agentic hacking spree - December 16, 2026](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/?utm_source=open-weight-ai-security-news)
+  - **DeepSeek, GLM, Qwen:** Four US states are suing AI companies, including the makers of these models, for releasing AI without safeguards against hacking. The article says these models have been used in many of the current AI-powered attacks.
 
 ### 2026-12-15
 - [TechCentral.ie - OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - December 15, 2026](https://www.techcentral.ie/openai-identifies-chinese-ai-models-as-a-possible-source-of-cyberattacks-in-australia/?utm_source=open-weight-ai-security-news)
