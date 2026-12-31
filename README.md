@@ -115,13 +115,13 @@ These sites are updated regularly and run by other people. They count different 
 
 ## Legislation and Regulation
 
-Status as of December 28, 2026.
+Status as of December 31, 2026.
 
 ### Laws, Bills and Proposed Rules
 
 | Law or proposal | Where | Status | What it does or would do |
 |---|---|---|---|
-| [Artificial Intelligence Law (draft)](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) | China | First review began December 28, 2026; 81 articles; full text not found | Set tiered oversight, special rules for "key AI," and legal liability for failing safety duties, creating security risks or compromising AI systems |
+| [Artificial Intelligence Law (draft)](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/) | China | Full draft published December 31, 2026; open for comment until January 29, 2027 | Make AI developers and providers guard against extreme risks, including models that carry out or help with highly autonomous cyberattacks, with fines of up to 10 million yuan. Developers who release models free as open source and disclose the safety risks could avoid liability for damage others cause with them, except in cases of intent or gross negligence. |
 | AI regulation consultation paper | India | Open for comment until January 31, 2027 | Asks whether AI models should pass safety tests before release, and how to prepare for AI-enabled cyberattacks |
 | [Open Source AI Leadership Act (S. 5896)](https://www.congress.gov/bill/119th-congress/senate-bill/5896) | US | Introduced in the Senate December 10, 2026 | Promote US open models and publish the risks of Chinese and other foreign-adversary ones |
 | [TRACE Act (H.R. 11301)](https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.xml) | US | Introduced December 9, 2026; in committee | Make sites like Hugging Face and GitHub record who uploads or downloads certain AI models and hacking tools from foreign adversaries |
