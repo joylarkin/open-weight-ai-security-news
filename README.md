@@ -172,6 +172,8 @@ Status as of December 31, 2026.
   - **No model named:** Singapore's health minister says AI tools have made attacks on healthcare providers faster and more powerful. Attackers demanded ransoms, and none were paid.
 - [Newsbytes.PH (Philippines) - CICC orders telcos to block AI-powered cyberattacks on banks - December 31, 2026](https://newsbytes.ph/2026/12/31/cicc-orders-telcos-to-block-ai-powered-cyberattacks-on-banks/?utm_source=open-weight-ai-security-news)
   - **No model named:** Philippine authorities are working with phone and internet companies to block AI-powered attacks on banks, at the central bank's request. They didn't say how AI was used.
+- [La Dépêche (France) - Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ? - December 31, 2026](https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php?utm_source=open-weight-ai-security-news)
+  - **No model named:** A hacker called 0xRuby claims a run of attacks on French government sites, including the passport and ID agency. The paper says AI is speeding up attacks in general, but not that 0xRuby used it.
 
 ### 2026-12-30
 - [Pressian (South Korea) - 과기정통부 "7월 이후 AI 활용 사이버공격 확연히 다른 차원" - December 30, 2026](https://www.pressian.com/pages/articles/2026122915025627348?utm_source=open-weight-ai-security-news)
@@ -206,6 +208,8 @@ Status as of December 31, 2026.
   - **No model named:** The state's cyber police chief says attacks on banks are shifting from human hackers to AI agents. The article doesn't say AI was used in the thefts he describes, at about 11 banks.
 - [Sachthemen-Blog (Germany) - Cyberangriff auf adesso: Versicherungsunternehmen betroffen – Angreifer nutzten KI - December 29, 2026](https://sachthemen.blog/2026/12/29/cyberangriff-auf-adesso-versicherungsunternehmen-betroffen-angreifer-nutzten-ki/?utm_source=open-weight-ai-security-news)
   - **No model named:** The German IT company adesso says it's certain that attackers used AI to exploit a flaw in its own software. Insurance companies are among the clients affected.
+- [DH (Belgium) - Cyberattaques en série : pourquoi les fêtes sont à haut risque ? "C'est le plus important à faire pour les citoyens" - December 29, 2026](https://www.dhnet.be/actu/belgique/2026/12/29/cyberattaques-en-serie-pourquoi-les-fetes-sont-a-haut-risque-cest-le-plus-important-a-faire-pour-les-citoyens-XVECXMIMPVC2ZK2QPDSF6DMWMI/?utm_source=open-weight-ai-security-news)
+  - **No model named:** As attacks pile up in Belgium, the national cyber agency says AI makes possible attacks that were once unimaginable and gets hackers into company systems almost instantly.
 
 ### 2026-12-28
 - [The Next Web - China's state banks plan up to 15% more for cybersecurity, Reuters reports - December 28, 2026](https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms?utm_source=open-weight-ai-security-news)
