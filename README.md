@@ -174,6 +174,8 @@ Status as of December 31, 2026.
   - **No model named:** Philippine authorities are working with phone and internet companies to block AI-powered attacks on banks, at the central bank's request. They didn't say how AI was used.
 - [La Dépêche (France) - Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ? - December 31, 2026](https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php?utm_source=open-weight-ai-security-news)
   - **No model named:** A hacker called 0xRuby claims a run of attacks on French government sites, including the passport and ID agency. The paper says AI is speeding up attacks in general, but not that 0xRuby used it.
+- [Sky TG24 (Italy) - Banche, stop ai servizi digitali per il rischio di attacchi hacker: gli istituti coinvolti - December 31, 2026](https://tg24.sky.it/cronaca/2026/12/31/banche-stop-servizi-hacker?utm_source=open-weight-ai-security-news)
+  - **No model named:** CSE, an IT provider for 223 Italian banks, turned off online banking again until January 4, days after an attack its CEO says used AI tools. It plans to use the time to fix weaknesses that AI makes easier to find and exploit.
 
 ### 2026-12-30
 - [Pressian (South Korea) - 과기정통부 "7월 이후 AI 활용 사이버공격 확연히 다른 차원" - December 30, 2026](https://www.pressian.com/pages/articles/2026122915025627348?utm_source=open-weight-ai-security-news)
