@@ -368,6 +368,8 @@ Status as of December 31, 2026.
   - **No model named:** A security expert says automated AI was behind attacks on three big retailers in Ireland: Harvey Norman, Woodie's and The Range. The retailers don't mention AI in their statements.
 - [The Canadian Press - Privacy commissioner investigating Bell cyberattack - December 17, 2026](https://ca.finance.yahoo.com/news/privacy-commissioner-investigating-bell-cyberattack-161400138.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Bell Canada says AI tools were used to get into its internal systems in November. Canada's privacy commissioner is now investigating.
+- [AAP on The Nightly (Australia) - How self-help tool was 'weaponised' in Woolworths hack - December 17, 2026](https://thenightly.com.au/business/how-self-help-tool-was-weaponised-in-woolworths-hack-c-23309516?utm_source=open-weight-ai-security-news)
+  - **No model named:** Cybersecurity professor Jill Slay says the attack on supermarket chain Woolworths, as Slay understands it, used the AI hacking tool ARTEX. Woolworths hasn't said how the attackers got in.
 
 ### 2026-12-16
 - [Help Net Security - Allstate blames AI-driven cyberattacks for widespread system outages - December 16, 2026](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/?utm_source=open-weight-ai-security-news)
