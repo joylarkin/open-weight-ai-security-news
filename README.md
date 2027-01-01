@@ -167,6 +167,10 @@ Status as of December 31, 2026.
 
 <!-- HEADLINES_START -->
 
+### 2027-01-01
+- [Financial Times - Why China is worried about AI's encryption threat - January 1, 2027](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?utm_source=open-weight-ai-security-news)
+  - **MiniMax, Kimi K3.1 Pro:** China faces a hard choice over its open-weight models, which hackers can use freely. Restricting them could make it harder to keep up with the US.
+
 ### 2026-12-31
 - [Fortune - A Christmas wave of AI-enabled cyberattacks hits Asia's banks, hospitals, and airports - December 31, 2026](https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/?utm_source=open-weight-ai-security-news)
   - **No model named:** Attacks hit banks, hospitals and an airport operator across Asia-Pacific. Fortune says tools like ARTEX help hackers attack with new speed and scale.
@@ -372,6 +376,8 @@ Status as of December 31, 2026.
   - **DeepSeek:** Attackers are using ARTEX and CyberStrikeAI, often with Chinese models; victims include Chainalysis and a South American lender.
 - [ForkLog - CrowdStrike Reports Nearly 100-Fold Increase in AI-Driven Hacks Since July - December 10, 2026](https://forklog.com/en/crowdstrike-reports-nearly-100-fold-increase-in-ai-driven-hacks-since-july?utm_source=open-weight-ai-security-news)
   - **No model named:** CrowdStrike counted 91 times as many AI-driven attacks in November as in July and says attackers adapted ARTEX, while Palo Alto Networks says more than 700 organizations have been targeted since September.
+- [The Star (Malaysia) - Restricted, closed-source AI may be needed amid encryption concerns, says China outfit MiniMax safety head - December 10, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-says-china-outfit-minimax-safety-head?utm_source=open-weight-ai-security-news)
+  - **MiniMax M4:** MiniMax limited the public version's hacking skills and delayed its open-weight release until safety checks are done, partly over fears of misuse.
 
 ### 2026-12-09
 - [WSB-TV (Associated Press) - AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - December 9, 2026](https://www.wsbtv.com/news/technology/ai-attacks-hit-least/L7OF25F7G44MPD7JEGWC4TU2SI/?utm_source=open-weight-ai-security-news)
