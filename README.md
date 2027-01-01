@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **430+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **440+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -180,6 +180,8 @@ Status as of December 31, 2026.
   - **No model named:** A hacker called 0xRuby claims a run of attacks on French government sites, including the passport and ID agency. The paper says AI is speeding up attacks in general, but not that 0xRuby used it.
 - [Sky TG24 (Italy) - Banche, stop ai servizi digitali per il rischio di attacchi hacker: gli istituti coinvolti - December 31, 2026](https://tg24.sky.it/cronaca/2026/12/31/banche-stop-servizi-hacker?utm_source=open-weight-ai-security-news)
   - **No model named:** CSE, an IT provider for 223 Italian banks, turned off online banking again until January 4, days after an attack its CEO says used AI tools. It plans to use the time to fix weaknesses that AI makes easier to find and exploit.
+- [NOS (Netherlands) - Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen - December 31, 2026](https://nos.nl/artikel/2646015-hoe-werkt-ai-tool-artex-bij-de-cyberaanvallen-op-banken-en-nog-drie-vragen?utm_source=open-weight-ai-security-news)
+  - **No model named:** ASN Bank stopped taking new customers after hackers tried to get into several Dutch banks, and the Dutch cyber agency says the attackers use tools such as ARTEX. A security expert says attackers prefer a Chinese model because it goes along with hacking requests more easily.
 
 ### 2026-12-30
 - [Pressian (South Korea) - 과기정통부 "7월 이후 AI 활용 사이버공격 확연히 다른 차원" - December 30, 2026](https://www.pressian.com/pages/articles/2026122915025627348?utm_source=open-weight-ai-security-news)
@@ -314,6 +316,8 @@ Status as of December 31, 2026.
   - **No model named:** The New York county says an AI bot, not a person, reached about 20 of its servers.
 - [WIBW - KDOL: Personal information may have been accessed in AI-driven cyberattack - December 21, 2026](https://www.wibw.com/2026/12/21/kdol-personal-information-may-have-been-accessed-ai-driven-cyberattack/?utm_source=open-weight-ai-security-news)
   - **No model named:** Kansas confirmed that an AI agent took personal information from its unemployment system, which may include Social Security numbers and banking details.
+- [Merchant Fraud Journal - CSG Forte Outage: Card and ACH Payments Down After Hack - December 21, 2026](https://www.merchantfraudjournal.com/csg-forte-outage-cyberattack/?utm_source=open-weight-ai-security-news)
+  - **No model named:** CSG, whose Forte service handles payments for about 175,000 merchants, says it believes an AI-assisted cyberattack forced it to take its systems offline.
 
 ### 2026-12-20
 - [SiliconReport - AI tool Artex is now a primary attack weapon, WSJ reports - December 20, 2026](https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports?utm_source=open-weight-ai-security-news)
@@ -344,6 +348,8 @@ Status as of December 31, 2026.
   - **No model named:** The insurer says AI-driven attacks that began in November led it to take systems offline.
 - [CyberScoop - Four states sued AI companies, citing 'reckless' agentic hacking spree - December 16, 2026](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/?utm_source=open-weight-ai-security-news)
   - **DeepSeek, GLM, Qwen:** Four US states are suing AI companies, including the makers of these models, for releasing AI without safeguards against hacking. The article says these models have been used in many of the current AI-powered attacks.
+- [CNBC - Principal CEO: Signs 'AI was involved' in cyberattack - December 16, 2026](https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** Principal Financial, one of the largest US retirement plan providers, says an AI cyberattack led to an outage of about 12 days, and that some customer information was likely compromised.
 
 ### 2026-12-15
 - [TechCentral.ie - OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - December 15, 2026](https://www.techcentral.ie/openai-identifies-chinese-ai-models-as-a-possible-source-of-cyberattacks-in-australia/?utm_source=open-weight-ai-security-news)
