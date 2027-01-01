@@ -350,6 +350,8 @@ Status as of December 31, 2026.
 ### 2026-12-17
 - [The Hacker News - Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - December 17, 2026](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Logs left on an ARTEX server exposed the breach.
+- [The Irish Times - Automated AI 'behind cyber attacks on Irish retailers', security expert says - December 17, 2026](https://www.irishtimes.com/crime-law/2026/12/17/automated-ai-behind-attacks-on-irish-retailers-cybersecurity-expert-says/?utm_source=open-weight-ai-security-news)
+  - **No model named:** A security expert says automated AI was behind attacks on three big retailers in Ireland: Harvey Norman, Woodie's and The Range. The retailers don't mention AI in their statements.
 
 ### 2026-12-16
 - [Help Net Security - Allstate blames AI-driven cyberattacks for widespread system outages - December 16, 2026](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/?utm_source=open-weight-ai-security-news)
