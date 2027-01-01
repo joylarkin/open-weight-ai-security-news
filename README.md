@@ -186,6 +186,8 @@ Status as of December 31, 2026.
   - **No model named:** CSE, an IT provider for 223 Italian banks, turned off online banking again until January 4, days after an attack its CEO says used AI tools. It plans to use the time to fix weaknesses that AI makes easier to find and exploit.
 - [NOS (Netherlands) - Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen - December 31, 2026](https://nos.nl/artikel/2646015-hoe-werkt-ai-tool-artex-bij-de-cyberaanvallen-op-banken-en-nog-drie-vragen?utm_source=open-weight-ai-security-news)
   - **No model named:** ASN Bank stopped taking new customers after hackers tried to get into several Dutch banks, and the Dutch cyber agency says the attackers use tools such as ARTEX. A security expert says attackers prefer a Chinese model because it goes along with hacking requests more easily.
+- [Plaud - Plaud Cybersecurity Incident: What You Need to Know - December 31, 2026](https://security.plaud.ai/notice?utm_source=open-weight-ai-security-news)
+  - **No model named:** An intruder accessed some customers' recordings, transcripts and AI summaries. Plaud says it added protections against "these increasingly common AI-driven attacks."
 
 ### 2026-12-30
 - [Pressian (South Korea) - 과기정통부 "7월 이후 AI 활용 사이버공격 확연히 다른 차원" - December 30, 2026](https://www.pressian.com/pages/articles/2026122915025627348?utm_source=open-weight-ai-security-news)
