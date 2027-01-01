@@ -45,6 +45,8 @@ A collection of global government warnings, news articles and vendor reports abo
   - **Open-weight models in general:** Estonia says that cheap models, including these, let attackers keep trying to break in for longer, and that AI attack tools have already been used in incidents there.
 - [NCSC-HR (Croatia) - Objavljene Preporuke za smanjivanje rizika od kibernetičkih napada provedenih korištenjem agentske UI - December 17, 2026](https://ncsc.hr/hr/objavljene-preporuke-za-smanjivanje-rizika-od-kibernetickih-napada-provedenih-koristenjem-agentske-ui?utm_source=open-weight-ai-security-news)
   - **No model named:** Croatia has confirmed AI agent attacks this year on public sector, financial and IT service organizations, and lists ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI as the main tools available.
+- [Autoriteit Persoonsgegevens (Netherlands) - AP: veel meer datalekken door cyberaanvallen - December 17, 2026](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen?utm_source=open-weight-ai-security-news)
+  - **No model named:** The Dutch privacy regulator counted more than 500 data breaches from cyberattacks in one week, compared with nearly 2,500 in all of 2025. In one attack, criminals used AI agents to steal data on nearly 3 million people.
 - [Swiss NCSC - AI agents are changing the cyberthreat situation: NCSC urges companies to act swiftly - December 16, 2026](https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk?utm_source=open-weight-ai-security-news)
   - **No model named:** Reports 1,000+ AI-agent incidents and 17 Swiss companies notified.
 - [Open Government Products (Singapore) - Parking.sg security incident: How did it actually happen? - December 15, 2026](https://opengovsg.substack.com/p/parkingsg-security-incident-how-did?r=1uqvhq&utm_source=open-weight-ai-security-news)
@@ -306,6 +308,8 @@ Status as of December 31, 2026.
   - **No model named:** Singapore raised its national cyber alert level after a surge in attacks likely fueled by AI, and told leaders to fix weak spots now.
 - [CommonWealth Magazine - Taiwan Becomes a Proving Ground for Autonomous AI Cyberattacks, With Its Chip Sector Now the Top Target - December 23, 2026](https://english.cw.com.tw/article/article.action?id=5220&utm_source=open-weight-ai-security-news)
   - **No model named:** Calls the open-source release of ARTEX in July the turning point, with attacks fully automated by September. Hardware and chip companies are now Taiwan's most-attacked industry.
+- [dpa on Schwäbische Zeitung (Germany) - Cyberattacke auf Finanzdienstleister Paycenter - December 23, 2026](https://www.schwaebische.de/regional/bayern/cyberattacke-auf-finanzdienstleister-paycenter-5108259?utm_source=open-weight-ai-security-news)
+  - **No model named:** Bavaria's interior ministry says an industry-wide attack carried out with the help of AI hit PayCenter, a German payment card company. Its cards stopped working for a time just before Christmas.
 
 ### 2026-12-22
 - [Tproger (Russia) - F6: 11 APT-групп применяли ИИ в атаках на Россию и СНГ в 2026 году - December 22, 2026](https://tproger.ru/news/f6-naschitala-11-apt-grupp-primenyavwih-ii-v-atakah-na-rossiyu-i-s?utm_source=open-weight-ai-security-news)
