@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **440+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **450+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -210,6 +210,8 @@ Status as of December 31, 2026.
   - **No model named:** SOCRadar says an attacker took over login sessions on 94 Citrix NetScaler devices in eight seconds. The speed and the attacker's own report suggest an AI agent may have been involved.
 - [The Express Tribune (Pakistan) - Not a single penny lost in over a dozen cyberattacks on banks, says SBP deputy governor - December 30, 2026](https://tribune.com.pk/story/2648156/not-a-single-penny-lost-in-over-a-dozen-cyberattacks-on-banks-says-sbp-deputy-governor?utm_source=open-weight-ai-security-news)
   - **No model named:** Pakistan's central bank counted 15 to 16 attacks on financial institutions in 12 days. Its deputy governor says AI lets hackers target several banks at once.
+- [Le HuffPost (France) - Pourquoi l'IA est le coupable tout désigné dans l'enchaînement de cyberattaques ? - December 30, 2026](https://fr.news.yahoo.com/sport/pourquoi-l-ia-coupable-designe-144623370.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** France's prime minister blames AI for the wave of attacks there. The article says ARTEX is suspected in the attack on the European Commission.
 
 ### 2026-12-29
 - [China Daily - China warns of AI-powered cyberattacks targeting corporate funds - December 29, 2026](https://www.chinadaily.com.cn/a/202612/29/WS6b339361e4b03ebf851a50a2.html?utm_source=open-weight-ai-security-news)
@@ -226,6 +228,10 @@ Status as of December 31, 2026.
   - **No model named:** The German IT company adesso says it's certain that attackers used AI to exploit a flaw in its own software. Insurance companies are among the clients affected.
 - [DH (Belgium) - Cyberattaques en série : pourquoi les fêtes sont à haut risque ? "C'est le plus important à faire pour les citoyens" - December 29, 2026](https://www.dhnet.be/actu/belgique/2026/12/29/cyberattaques-en-serie-pourquoi-les-fetes-sont-a-haut-risque-cest-le-plus-important-a-faire-pour-les-citoyens-XVECXMIMPVC2ZK2QPDSF6DMWMI/?utm_source=open-weight-ai-security-news)
   - **No model named:** As attacks pile up in Belgium, the national cyber agency says AI makes possible attacks that were once unimaginable and gets hackers into company systems almost instantly.
+- [Business Today (India) - How rising AI usage is adding to banking challenges - December 29, 2026](https://www.businesstoday.in/magazine/deep-dive/story/how-rising-ai-usage-is-adding-to-banking-challenges-576160-2026-12-29?utm_source=open-weight-ai-security-news)
+  - **Open-weight models in general:** An executive at a company that works with Indian banks says uncensored open-weight models give attackers the advantage.
+- [Money Today (South Korea) - 류제명 과기정통부 차관 "AI 해킹 엄중한 상황…클라우드 업계 긴급회의" - December 29, 2026](https://www.mt.co.kr/tech/2026/12/29/2026122910314363597?utm_source=open-weight-ai-security-news)
+  - **No model named:** South Korea's vice science minister says AI-driven attacks have reached a new level since July. The ministry called an emergency security meeting with cloud companies.
 
 ### 2026-12-28
 - [The Next Web - China's state banks plan up to 15% more for cybersecurity, Reuters reports - December 28, 2026](https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms?utm_source=open-weight-ai-security-news)
@@ -326,6 +332,10 @@ Status as of December 31, 2026.
   - **No model named:** Kansas confirmed that an AI agent took personal information from its unemployment system, which may include Social Security numbers and banking details.
 - [Merchant Fraud Journal - CSG Forte Outage: Card and ACH Payments Down After Hack - December 21, 2026](https://www.merchantfraudjournal.com/csg-forte-outage-cyberattack/?utm_source=open-weight-ai-security-news)
   - **No model named:** CSG, whose Forte service handles payments for about 175,000 merchants, says it believes an AI-assisted cyberattack forced it to take its systems offline.
+- [elDiario.es (Spain) - Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques - December 21, 2026](https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html?utm_source=open-weight-ai-security-news)
+  - **DeepSeek, GLM:** These were the two most used model families on 10 ARTEX systems that Check Point studied. The European Central Bank says safety limits can be removed completely from open models.
+- [AFP on EWN (South Africa) - AI-powered hacking kits supercharge cyber criminals - December 21, 2026](https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals?utm_source=open-weight-ai-security-news)
+  - **No model named:** Hackers are using security testing tools such as ARTEX, PentAGI and CyberStrikeAI to attack more targets, faster. An engineer who maintains a public version of ARTEX says taking down one copy won't stop attackers.
 
 ### 2026-12-20
 - [SiliconReport - AI tool Artex is now a primary attack weapon, WSJ reports - December 20, 2026](https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports?utm_source=open-weight-ai-security-news)
@@ -352,6 +362,8 @@ Status as of December 31, 2026.
   - **No model named:** Logs left on an ARTEX server exposed the breach.
 - [The Irish Times - Automated AI 'behind cyber attacks on Irish retailers', security expert says - December 17, 2026](https://www.irishtimes.com/crime-law/2026/12/17/automated-ai-behind-attacks-on-irish-retailers-cybersecurity-expert-says/?utm_source=open-weight-ai-security-news)
   - **No model named:** A security expert says automated AI was behind attacks on three big retailers in Ireland: Harvey Norman, Woodie's and The Range. The retailers don't mention AI in their statements.
+- [The Canadian Press - Privacy commissioner investigating Bell cyberattack - December 17, 2026](https://ca.finance.yahoo.com/news/privacy-commissioner-investigating-bell-cyberattack-161400138.html?utm_source=open-weight-ai-security-news)
+  - **No model named:** Bell Canada says AI tools were used to get into its internal systems in November. Canada's privacy commissioner is now investigating.
 
 ### 2026-12-16
 - [Help Net Security - Allstate blames AI-driven cyberattacks for widespread system outages - December 16, 2026](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/?utm_source=open-weight-ai-security-news)
