@@ -19,6 +19,8 @@ A collection of global government warnings, news articles and vendor reports abo
 
 - [Governor of Virginia - Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia - December 31, 2026](https://www.governor.virginia.gov//newsroom/news-releases/2026/december-releases/name-1131771-en.html?utm_source=open-weight-ai-security-news)
   - **No model named:** Virginia says attackers are using AI to target government systems, after a series of attacks on its state agencies. The order activates National Guard members to help.
+- [De Nederlandsche Bank (Netherlands) - DNB werkt nauw samen met betrokken partijen bij cyberincidenten - December 31, 2026](https://www.dnb.nl/algemeen-nieuws/nieuws-2026/dnb-werkt-nauw-samen-met-betrokken-partijen-bij-cyberincidenten?utm_source=open-weight-ai-security-news)
+  - **No model named:** The Dutch central bank says banks there face a sharp increase in cyber incidents. It hasn't found a common cause, but says AI's ability to launch attacks and exploit weaknesses quickly seems to play a role.
 - [NCSC (Netherlands) - Cyberdreiging voor Nederlandse financiële sector - December 30, 2026](https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector?utm_source=open-weight-ai-security-news)
   - **No model named:** The Dutch cyber agency says attackers are using AI tools such as ARTEX to open fake customer accounts and look for ways into financial companies. Many attempts fail, but it warns that other sectors could be hit soon.
 - [Hong Kong Monetary Authority - Navigating the Evolving Cyber Risk Landscape - December 30, 2026](https://www.hkma.gov.hk/eng/news-and-media/insight/2026/12/20261230/?utm_source=open-weight-ai-security-news)
@@ -390,6 +392,8 @@ Status as of December 31, 2026.
   - **No model named:** Investigators say ARTEX may have been used in the NHN Cloud breach that exposed data on about 5.7 million Payco members.
 - [Impress Watch (Japan) - 個人情報漏えい6億件　被害は“異次元“、AIによる攻撃は“初級編” - December 9, 2026](https://www.watch.impress.co.jp/docs/news/2163273.html?utm_source=open-weight-ai-security-news)
   - **DeepSeek:** Security company Macnica says this was the model used most in the AI attacks it studied, and ARTEX was the agent in 58% of the 157 cases where it could identify one.
+- [Platow Brief (Germany) - Bafin sorgt sich um wachsende Lücke in der Cyberabwehr der Banken - December 9, 2026](https://brief.platow.de/banken/bafin-sorgt-sich-um-wachsende-luecke-in-der-cyberabwehr-der-banken/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Germany's financial regulator says attackers now have the upper hand, because banks' defenses aren't keeping up with what AI lets attackers do.
 
 ### 2026-12-07
 - [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
