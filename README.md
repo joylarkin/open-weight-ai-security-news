@@ -174,6 +174,8 @@ Status as of December 31, 2026.
 ### 2027-01-01
 - [Financial Times - Why China is worried about AI's encryption threat - January 1, 2027](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?utm_source=open-weight-ai-security-news)
   - **MiniMax, Kimi K3.1 Pro:** China faces a hard choice over its open-weight models, which hackers can use freely. Restricting them could make it harder to keep up with the US.
+- [Reuters on KFGO - Italian utility A2A says customer data stolen in AI-assisted cyberattack - January 1, 2027](https://kfgo.com/2027/01/01/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/?utm_source=open-weight-ai-security-news)
+  - **No model named:** Italian utility A2A says hackers using AI stole names, tax numbers and contact details from some of its customers on December 24. It didn't say how AI was used.
 
 ### 2026-12-31
 - [Fortune - A Christmas wave of AI-enabled cyberattacks hits Asia's banks, hospitals, and airports - December 31, 2026](https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/?utm_source=open-weight-ai-security-news)
@@ -294,6 +296,8 @@ Status as of December 31, 2026.
   - **No model named:** The meal-kit company says attackers used AI to get some customer information, which may include names, addresses and orders.
 - [The Pioneer (India) - Suspected AI cyberattack may have exposed data of 1.1 million Singapore residents - December 24, 2026](https://dailypioneer.com/technology/suspected-ai-cyberattack-may-have-exposed-data-of-11-million-singapore-residents?utm_source=open-weight-ai-security-news)
   - **No model named:** Singapore's health minister says the attack on public healthcare group NHG Health may have been an opportunistic one using AI tools.
+- [Infobae (Spain) - Renfe, Redsys, DGT: expertos en ciberseguridad advierten de que detrás de la ola de ataques hay agentes de IA "implacables e imparables" que explican el aumento de ataques exitosos - December 24, 2026](https://www.infobae.com/espana/2026/12/24/renfe-redsys-dgt-expertos-en-ciberseguridad-advierten-de-que-detras-de-la-ola-de-ataques-hay-agentes-de-ia-implacables-e-imparables-que-explican-el-aumento-de-ataques-exitosos/?utm_source=open-weight-ai-security-news)
+  - **No model named:** More than 20 cyber incidents were detected in Spain in a week, including at its rail company, tax agency and main card payment processor. Security experts say AI agents are helping more attacks succeed.
 
 ### 2026-12-23
 - [The Daily Star (Bangladesh) - AI-driven cyberattacks pound digital banking - December 23, 2026](https://www.thedailystar.net/news/crime-justice/news/ai-driven-cyberattacks-pound-digital-banking-4367506?utm_source=open-weight-ai-security-news)
