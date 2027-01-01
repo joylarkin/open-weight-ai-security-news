@@ -585,6 +585,8 @@ Status as of December 31, 2026.
   - **No model named:** Attackers used Cairn to break into a Russian company and redirect payouts to their crypto wallets, and later used ARTEX against many others.
 - [Etugen - Inside an Exposed ARTEX Swarm: Six Days of Autonomous AI Attacks Across Finance and iGaming - December 25, 2026](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/?utm_source=open-weight-ai-security-news)
   - **Uncensored DeepSeek V4.1 Flash:** An exposed server shows ARTEX running on this model for six days against lenders, payment companies and betting sites.
+- [SOCRadar - OMPLocker: AI Agents Behind a Ransomware Attack on an Indian GovTech Supplier - December 25, 2026](https://socradar.io/research/omplocker-ai-agents-ransomware-indian-govtech-supplier/?utm_source=open-weight-ai-security-news)
+  - **No model named:** SOCRadar thinks AI agents did most of the work in a November ransomware attack that hit seven public bodies through one Indian government technology supplier. The agents likely ran on oh-my-pi, an open-source coding agent.
 - [Oasis Security - Evidence of FileMaker Server Exploitation at a U.S. Federal Agency and Separate AI-Assisted Reconnaissance - December 24, 2026](https://oasis-security.io/blog/AI-Assisted-Vulnerability-Research-and-FileMaker-Server-Exploitation-at-a-US-Federal-Agency?utm_source=open-weight-ai-security-news)
   - **DeepSeek V4.1 Flash:** An AI agent on this model scouted a telecom company from a server that also held signs of a break-in at a US federal agency.
 - [SOCRadar - ARTEX Agents Against U.S. Government Networks - December 23, 2026](https://socradar.io/research/artex-agents-us-government-networks/?utm_source=open-weight-ai-security-news)
