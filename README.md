@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/joylarkin/open-weight-ai-security-news) [![Use as an MCP Server](https://img.shields.io/badge/Use_as_an-MCP_Server-blue)](https://gitmcp.io/joylarkin/open-weight-ai-security-news) [![Last updated](https://img.shields.io/github/last-commit/joylarkin/open-weight-ai-security-news/main?label=last%20updated)](https://github.com/joylarkin/open-weight-ai-security-news/commits/main)
 
-A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **450+ items** listed so far.
+A collection of global government warnings, news articles and vendor reports about **open-weight and open-source AI models and tools used in cyberattacks**. It covers models such as DeepSeek, GLM, Kimi and Qwen, and attack tools such as ARTEX, Cairn, CyberStrikeAI and PentAGI. **460+ items** listed so far.
 
 🟥 **[Government Warnings](#government-warnings)** ··· **[Live Trackers](#live-trackers)** ··· **[Legislation and Regulation](#legislation-and-regulation)** ··· **[News Articles](#news-articles)** ··· **[Security Vendor Reports and Research](#security-vendor-reports-and-research)**    
 🗄️ [Browse the CSV File](open-weight-ai-security-news.csv)
@@ -194,6 +194,8 @@ Status as of December 31, 2026.
   - **No model named:** ASN Bank stopped taking new customers after hackers tried to get into several Dutch banks, and the Dutch cyber agency says the attackers use tools such as ARTEX. A security expert says attackers prefer a Chinese model because it goes along with hacking requests more easily.
 - [Plaud - Plaud Cybersecurity Incident: What You Need to Know - December 31, 2026](https://security.plaud.ai/notice?utm_source=open-weight-ai-security-news)
   - **No model named:** An intruder accessed some customers' recordings, transcripts and AI summaries. Plaud says it added protections against "these increasingly common AI-driven attacks."
+- [KUER - Utah hospitals are racing to keep up as AI changes the cybersecurity landscape - December 31, 2026](https://www.kuer.org/health/2026-12-31/utah-hospitals-ai-cybersecurity-threats?utm_source=open-weight-ai-security-news)
+  - **No model named:** The American Hospital Association's cybersecurity adviser says attackers now go after newly published software flaws within minutes. The speed and frequency of AI attacks are making Utah hospitals reluctant to discuss their defenses.
 
 ### 2026-12-30
 - [Pressian (South Korea) - 과기정통부 "7월 이후 AI 활용 사이버공격 확연히 다른 차원" - December 30, 2026](https://www.pressian.com/pages/articles/2026122915025627348?utm_source=open-weight-ai-security-news)
@@ -326,6 +328,8 @@ Status as of December 31, 2026.
   - **No model named:** Ivanti shut down a cloud service after an ARTEX attack exposed customers' credentials.
 - [Insurance Journal - AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients - December 22, 2026](https://www.insurancejournal.com/news/international/2026/12/22/896760.htm?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** Companies that help hacking victims are so busy with AI-powered attacks that they are turning clients away. The article says ARTEX can run on open-source or Chinese models, citing the FBI.
+- [WRGB - NY officials warn AI is speeding cyberattacks as software incidents surge 500% since 2022 - December 22, 2026](https://cbs6albany.com/news/local/ny-officials-warn-ai-is-speeding-cyberattacks-as-software-incidents-surge-500-since-2022?utm_source=open-weight-ai-security-news)
+  - **No model named:** New York state officials say AI is making cyberattacks on software faster and more efficient, leaving defenders only seconds to block them.
 
 ### 2026-12-21
 - [WPXI (Pittsburgh) - Carnegie Mellon University recovering from AI-based cyberattack - December 21, 2026](https://www.wpxi.com/news/local/carnegie-mellon-university-recovering-ai-based-cyberattack/WXJQNBFDKNA53LZD3TW4UOXZ7Y/?utm_source=open-weight-ai-security-news)
@@ -418,6 +422,10 @@ Status as of December 31, 2026.
   - **DeepSeek:** Security company Macnica says this was the model used most in the AI attacks it studied, and ARTEX was the agent in 58% of the 157 cases where it could identify one.
 - [Platow Brief (Germany) - Bafin sorgt sich um wachsende Lücke in der Cyberabwehr der Banken - December 9, 2026](https://brief.platow.de/banken/bafin-sorgt-sich-um-wachsende-luecke-in-der-cyberabwehr-der-banken/?utm_source=open-weight-ai-security-news)
   - **No model named:** Germany's financial regulator says attackers now have the upper hand, because banks' defenses aren't keeping up with what AI lets attackers do.
+
+### 2026-12-08
+- [WBUR - Boston hospitals see near-constant AI attacks. Here's what patients should know - December 8, 2026](https://www.wbur.org/news/2026/12/08/boston-hospitals-cyberattacks-ai-paul-biddinger?utm_source=open-weight-ai-security-news)
+  - **No model named:** The chief preparedness officer at Mass General Brigham, the largest hospital network in Massachusetts, says AI attacks are close to constant. Attackers now start using new software flaws almost right away, instead of days or weeks later.
 
 ### 2026-12-07
 - [The News Mill (ANI) - Centre alerts financial sector to AI-enabled cyber threats - December 7, 2026](https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/?utm_source=open-weight-ai-security-news)
