@@ -114,6 +114,8 @@ These sites are updated regularly and run by other people. They count different 
 
 - [AI Hacking Incidents (Frank Ully)](https://www.ully.com/en/ai-hacking-incidents/?utm_source=open-weight-ai-security-news)
   - **Timeline of real attacks:** Lists cases where a source says AI did part of the work, and can be searched by model or attack tool. Entries are written with AI agents and proofread by a person.
+- [StopARTEX (Have I Been Squatted)](https://stopartex.com/attacks?utm_source=open-weight-ai-security-news)
+  - **List of attacks tied to ARTEX and other AI tools:** Covers attacks since July 2026 and shows who made the AI link: the victim, officials, researchers or news reports. In some cases, the use of AI is only suspected.
 - [AI Honeypot](https://ai-honeypot.reworr.com/?utm_source=open-weight-ai-security-news)
   - **Shows which models attackers use:** Decoy servers catch AI agents and get them to say which model they run on. The page lists the DeepSeek, Qwen, GLM and other models they named.
 - [AI Threat Watch (Sekoia)](https://ai-threat.watch/?utm_source=open-weight-ai-security-news)
@@ -176,6 +178,8 @@ Status as of December 31, 2026.
   - **MiniMax, Kimi K3.1 Pro:** China faces a hard choice over its open-weight models, which hackers can use freely. Restricting them could make it harder to keep up with the US.
 - [Reuters on KFGO - Italian utility A2A says customer data stolen in AI-assisted cyberattack - January 1, 2027](https://kfgo.com/2027/01/01/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/?utm_source=open-weight-ai-security-news)
   - **No model named:** Italian utility A2A says hackers using AI stole names, tax numbers and contact details from some of its customers on December 24. It didn't say how AI was used.
+- [BNS (Lithuania) - Įsilaužus į Elektroninės valdžios vartus, pasisavinti 2,9 mln. gyventojų ir įmonių duomenys - January 1, 2027](https://bns.lt/naujiena/isilauzus-i-elektronines-valdzios-vartus-pasisavinti-29-mln-gyventoju-ir-imoniu-duomenys-atnaujintas-q2dsbsvq?utm_source=open-weight-ai-security-news)
+  - **No model named:** Attackers took data on 2.9 million users of Lithuania's e-government portal in up to 30 minutes. Early findings suggest they made heavy use of automated AI tools.
 
 ### 2026-12-31
 - [Fortune - A Christmas wave of AI-enabled cyberattacks hits Asia's banks, hospitals, and airports - December 31, 2026](https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/?utm_source=open-weight-ai-security-news)
@@ -196,6 +200,8 @@ Status as of December 31, 2026.
   - **No model named:** An intruder accessed some customers' recordings, transcripts and AI summaries. Plaud says it added protections against "these increasingly common AI-driven attacks."
 - [KUER - Utah hospitals are racing to keep up as AI changes the cybersecurity landscape - December 31, 2026](https://www.kuer.org/health/2026-12-31/utah-hospitals-ai-cybersecurity-threats?utm_source=open-weight-ai-security-news)
   - **No model named:** The American Hospital Association's cybersecurity adviser says attackers now go after newly published software flaws within minutes. The speed and frequency of AI attacks are making Utah hospitals reluctant to discuss their defenses.
+- [ERR News (Estonia) - Criminals access Holm Bank customer data in cyberattack - December 31, 2026](https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack?utm_source=open-weight-ai-security-news)
+  - **No model named:** Estonia's data protection regulator says AI is likely contributing to a surge in attacks. It received nearly 280 breach reports in December alone, compared with 251 in all of 2025.
 
 ### 2026-12-30
 - [Pressian (South Korea) - 과기정통부 "7월 이후 AI 활용 사이버공격 확연히 다른 차원" - December 30, 2026](https://www.pressian.com/pages/articles/2026122915025627348?utm_source=open-weight-ai-security-news)
@@ -268,6 +274,8 @@ Status as of December 31, 2026.
   - **No open model named:** Relays the Financial Times on AI-assisted attacks against banks, including ARTEX in South Korea.
 - [The Next Web - Reid Hoffman blames open-weight AI for a coming ‘cybersecurity apocalypse’ - December 26, 2026](https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai?utm_source=open-weight-ai-security-news)
   - **Open-weight models in general:** The LinkedIn co-founder says it has already started, and warns about copies with their safety training removed.
+- [LRT (Lithuania) - Lietuvos bankas: finansų sektoriuje šiemet fiksuotas 31 svarbus kibernetinis incidentas - December 26, 2026](https://www.lrt.lt/naujienos/mokslas-ir-it/11/3156037/lietuvos-bankas-finansu-sektoriuje-siemet-fiksuotas-31-svarbus-kibernetinis-incidentas?utm_source=open-weight-ai-security-news)
+  - **No model named:** Lithuania's National Cyber Security Centre expects attacks to get faster and larger in 2027. It says AI is increasingly used in attacks, and cheaper language models could spread it further.
 
 ### 2026-12-25
 - [Kashmir Life (India) - Video: AI-Assisted Cyberattacks Drain Rs 132 Cr from Government Accounts in India; Banks Asked To Stay Guarded - December 25, 2026](https://kashmirlife.net/video-ai-assisted-cyberattacks-drain-rs-132-cr-from-government-accounts-in-india-banks-asked-to-stay-guarded-467046/?utm_source=open-weight-ai-security-news)
@@ -881,6 +889,8 @@ Status as of December 31, 2026.
   - **DeepSeek:** A French-speaking attacker spent nine days targeting European banks, insurers and town governments by giving plain-language orders to a jailbroken Hermes Agent, and took data on about 1.2 million people in Belgium.
 - [Lupovis - Your open admin panel is on this list: 443,706 targets queued by a single exploitation factory - November 20, 2026](https://www.lupovis.io/blog/dadian1000-mass-exploitation-quota-honeypot-filter?utm_source=open-weight-ai-security-news)
   - **DeepSeek Flash, DeepSeek V4 Pro:** An attacker's server held a list of 443,706 targets and ran scheduled ARTEX jobs. These models were set up there too, but only test messages to them were found.
+- [Recorded Future - AI Joins the Industrial Attack Workflow - November 20, 2026](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow?utm_source=open-weight-ai-security-news)
+  - **No open model named:** Servers likely used by hackers tied to Iran's Revolutionary Guard had an open-source gateway to several AI models. The report also counted 2,978 servers running ARTEX on November 19, about double the number 30 days earlier.
 - [Bitrise - Anatomy of an AI-driven attack: What ARTEX looks like in action - November 19, 2026](https://bitrise.io/artex-incident-report?utm_source=open-weight-ai-security-news)
   - **No model named:** A victim's own step-by-step account of an ARTEX break-in.
 - [Cato Networks - Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks - November 19, 2026](https://www.catonetworks.com/blog/same-attacks-new-speed-the-rise-of-agentic-offensive-frameworks/?utm_source=open-weight-ai-security-news)
